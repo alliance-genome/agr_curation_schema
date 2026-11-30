@@ -17400,7 +17400,7 @@
                         "null"
                     ]
                 },
-                "complex_feature_type_curie": {
+                "complex_feature_type": {
                     "description": "PSI-MI feature type or PSI-MOD modification term.",
                     "type": [
                         "string",
@@ -17628,9 +17628,8 @@
                         "null"
                     ]
                 },
-                "complex_biological_role_curie": {
+                "complex_biological_role": {
                     "description": "Source PSI-MI participant biological role; no default assigned.",
-                    "pattern": "^MI:[0-9]+$",
                     "type": [
                         "string",
                         "null"
@@ -17942,7 +17941,6 @@
                 },
                 "relation_name": {
                     "description": "Name of VocabularyTerm representing relation of an Association",
-                    "pattern": "^has_component$",
                     "type": "string"
                 },
                 "updated_by_curie": {
@@ -18615,7 +18613,7 @@
                         "null"
                     ]
                 },
-                "complex_go_relation_curie": {
+                "complex_go_relation": {
                     "description": "Explicit source relation, for example enables or part_of; absent means not provided, never inferred from an annotation on a gene.",
                     "type": [
                         "string",
@@ -18803,6 +18801,10 @@
                         "null"
                     ]
                 },
+                "complex_molecule_set_name": {
+                    "description": "Source name of an alternative-molecule set.",
+                    "type": "string"
+                },
                 "created_by": {
                     "description": "The individual that created the entity.",
                     "type": [
@@ -18875,10 +18877,6 @@
                         "null"
                     ]
                 },
-                "name": {
-                    "description": "a human-readable name for an entity",
-                    "type": "string"
-                },
                 "obsolete": {
                     "description": "Entity is no longer current.",
                     "type": [
@@ -18922,7 +18920,7 @@
                 }
             },
             "required": [
-                "name",
+                "complex_molecule_set_name",
                 "data_provider",
                 "internal"
             ],
@@ -18942,6 +18940,10 @@
                         "array",
                         "null"
                     ]
+                },
+                "complex_molecule_set_name": {
+                    "description": "Source name of an alternative-molecule set.",
+                    "type": "string"
                 },
                 "created_by_curie": {
                     "description": "Curie of the Person object representing the individual that created the entity",
@@ -18997,10 +18999,6 @@
                         "null"
                     ]
                 },
-                "name": {
-                    "description": "a human-readable name for an entity",
-                    "type": "string"
-                },
                 "note_dtos": {
                     "items": {
                         "$ref": "#/$defs/NoteDTO"
@@ -19043,7 +19041,7 @@
                 }
             },
             "required": [
-                "name",
+                "complex_molecule_set_name",
                 "data_provider_dto",
                 "internal"
             ],
@@ -19054,19 +19052,18 @@
             "additionalProperties": false,
             "description": "A typed reference to a molecule, a nested assembly, a molecule set, or a protein component identified only by its encoding gene. The identifier retains isoform and processed-chain suffixes.",
             "properties": {
-                "complex_encoding_gene_identifiers": {
+                "complex_encoding_genes": {
                     "description": "Optional encoding-gene links accompanying molecular identity; do not replace the molecular identifier.",
                     "items": {
-                        "type": "string"
+                        "$ref": "#/$defs/Gene"
                     },
                     "type": [
                         "array",
                         "null"
                     ]
                 },
-                "complex_interactor_type_curie": {
+                "complex_interactor_type": {
                     "description": "Original PSI-MI interactor type; preserves RNA subtype and other source distinctions.",
-                    "pattern": "^MI:[0-9]+$",
                     "type": [
                         "string",
                         "null"
@@ -19190,7 +19187,6 @@
                 },
                 "complex_participant_kind_name": {
                     "description": "Participant identity category from Complex Participant Kind. protein_by_gene preserves gene-only evidence without inventing a protein isoform.",
-                    "pattern": "^(protein|protein_by_gene|rna|dna|small_molecule|complex|molecule_set)$",
                     "type": "string"
                 },
                 "complex_participant_label": {
@@ -19289,8 +19285,8 @@
                     "pattern": "^\\S+:\\S+$",
                     "type": "string"
                 },
-                "complex_xref_relation_curie": {
-                    "description": "Source relationship/qualifier CURIE, such as MI:0356 for identity.",
+                "complex_xref_relation": {
+                    "description": "Source relationship/qualifier term, such as MI:0356 for identity.",
                     "type": [
                         "string",
                         "null"
