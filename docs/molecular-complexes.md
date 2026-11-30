@@ -11,7 +11,7 @@ Retain **ProteinComplex** as the compatibility class name for a molecular
 assembly, including integral RNA, DNA and small molecules. Add a complete DTO
 and separate component-association ingest. Keep organizing **ComplexFamily**
 records and alternative **ComplexMoleculeSet** records distinct from assemblies.
-The model carries the names, descriptions, notes, references and gene-identified
+ProteinComplex now lives in molecularComplex.yaml so its domain fields resolve together. The model carries the names, descriptions, notes, references and gene-identified
 components requested by FlyBase for the first useful public release.
 
 This is a baseline for implementation and curator review. It preserves source
@@ -174,7 +174,11 @@ separate component associations.
 
 Owned evidence statements retain original source plus reference/ECO pairing;
 `data_provider` identifies the submitting authority. Keep multiple statements
-when sources differ. Source notes retain their own evidence through existing
+when sources differ. Persistent PSI-MI/RO/feature relations use OntologyTerm references, and encoding links use Gene references; DTOs carry CURIEs/identifiers. Runtime vocabularies validate kind and relation names in the loader, rather than schema regexes. An unsupported kind such as `gene` must fail that vocabulary validation.
+
+The inherited flat association evidence list is a reference-only form. When attributed statements are supplied, leave that flat list absent or equal to the deduplicated union of statement references; the statements remain authoritative. The association table requires explicit provider-scoped source-ID constraints and lifecycle handling; EvidenceAssociation inheritance does not implement them.
+
+Source notes retain their own evidence through existing
 note annotations. GO summary lists are navigational; a complex GO assertion
 has its own subject context, relation, negation and evidence. Do not manufacture
 an assertion from a bare source GO link: unknown relation/evidence stays absent.
@@ -247,7 +251,7 @@ they require **this proposed extension**, not unmodified released v2.21.0.
 A new release number is not assigned by this PR.
 
 Negative fixtures cover missing name, missing occurrence key, unqualified
-participant ID, unsupported `gene` kind, reversed relation and zero count.
+participant ID, missing participant kind, missing association provider and zero count.
 Some existing CI jobs run only positive fixtures; the negative fixtures remain
 registered for the repository's invalid-schema target and were checked locally.
 

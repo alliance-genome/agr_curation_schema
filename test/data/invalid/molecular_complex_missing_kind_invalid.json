@@ -41,7 +41,6 @@
       "complex_participant_dto": {
         "internal": false,
         "complex_participant_identifier": "UniProtKB:P32389",
-        "complex_participant_kind_name": "gene",
         "complex_participant_label": "MET4",
         "complex_encoding_gene_identifiers": [
           "SGD:S000005047"

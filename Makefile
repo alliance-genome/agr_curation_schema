@@ -231,8 +231,8 @@ SCHEMA_TEST_EXAMPLES := \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
 	molecular_complex_zero_stoichiometry_invalid \
-	molecular_complex_bad_relation_invalid \
-	molecular_complex_gene_is_not_molecule_invalid \
+	molecular_complex_missing_provider_invalid \
+	molecular_complex_missing_kind_invalid \
 	molecular_complex_unqualified_identifier_invalid \
 	molecular_complex_missing_name_invalid \
 	molecular_complex_missing_occurrence_invalid \

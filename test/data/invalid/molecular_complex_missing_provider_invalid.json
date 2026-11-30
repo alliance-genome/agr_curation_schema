@@ -30,14 +30,10 @@
   "complex_component_association_ingest_set": [
     {
       "internal": false,
-      "data_provider_dto": {
-        "internal": false,
-        "source_organization_abbreviation": "SGD"
-      },
       "mod_internal_id": "SGD:complex/CPX-1015/participant/P32389",
       "complex_identifier": "ComplexPortal:CPX-1015",
       "complex_participant_key": "P32389",
-      "relation_name": "part_of",
+      "relation_name": "has_component",
       "complex_participant_dto": {
         "internal": false,
         "complex_participant_identifier": "UniProtKB:P32389",

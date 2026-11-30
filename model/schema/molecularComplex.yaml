@@ -22,6 +22,35 @@ default_range: string
 
 classes:
 
+  ProteinComplex:
+    description: A molecular assembly of interacting macromolecules carrying out a biological function,
+      potentially including integral RNA, DNA or small-molecule components. ProteinComplex is retained as
+      the compatibility class name. A family of assemblies, transient interaction or GO class is not an
+      instance of this class.
+    is_a: BiologicalEntitySet
+    slots:
+      - proteins
+      - references
+      - complex_systematic_name
+      - complex_source_version
+      - complex_source_release
+      - complex_source_url
+      - complex_predicted
+      - complex_curation_evidence
+      - complex_qualified_cross_references
+      - complex_family_memberships
+      - complex_component_associations
+      - complex_go_annotations
+    notes:
+      - proteins is a read-only derived convenience projection of protein-kind component associations, never
+        independently submitted. Component associations are the authoritative composition; never infer an
+        isoform from an encoding gene.
+      - Inherited parent_sets is an assembly classification hierarchy, never physical subcomplex containment.
+        Use a complex-kind component for physical containment.
+    slot_usage:
+      parent_sets:
+        range: ProteinComplex
+
   ProteinComplexDTO:
     is_a: BiologicalEntitySetDTO
     description: Submission of an assembly with inherited names, synonyms, taxon, GO summaries, notes and
@@ -59,11 +88,11 @@ classes:
     description: A source-defined set of interchangeable candidate molecules for one participant position.
       Its alternatives are choices, not simultaneously present subunits.
     slots:
-      - name
+      - complex_molecule_set_name
       - complex_alternatives
       - references
     slot_usage:
-      name:
+      complex_molecule_set_name:
         required: true
     notes:
       - An unresolved source set may have no enumerated alternatives. Retain its identity and notes; do
@@ -74,11 +103,11 @@ classes:
     description: Submission of a reusable alternative-molecule set, with a source ID or provider-scoped
       internal ID.
     slots:
-      - name
+      - complex_molecule_set_name
       - complex_alternative_dtos
       - reference_curies
     slot_usage:
-      name:
+      complex_molecule_set_name:
         required: true
 
   ComplexParticipantReference:
@@ -89,9 +118,9 @@ classes:
       - complex_participant_identifier
       - complex_participant_kind
       - complex_participant_label
-      - complex_interactor_type_curie
+      - complex_interactor_type
       - taxon
-      - complex_encoding_gene_identifiers
+      - complex_encoding_genes
     slot_usage:
       taxon:
         required: false
@@ -116,7 +145,7 @@ classes:
       an unqualified cross-reference never automatically merges records.
     slots:
       - complex_xref_identifier
-      - complex_xref_relation_curie
+      - complex_xref_relation
       - complex_xref_relation_label
       - complex_original_source
 
@@ -126,7 +155,7 @@ classes:
       feature IDs and unconverted ranges when coordinate semantics are not confirmed.
     slots:
       - complex_feature_key
-      - complex_feature_type_curie
+      - complex_feature_type
       - complex_feature_name
       - complex_feature_ranges
       - complex_coordinate_system
@@ -148,7 +177,7 @@ classes:
       - complex_stoichiometry_min
       - complex_stoichiometry_max
       - complex_stoichiometry_description
-      - complex_biological_role_curie
+      - complex_biological_role
       - complex_binding_features
       - complex_curation_evidence
       - related_notes
@@ -165,6 +194,12 @@ classes:
       - Loader must enforce positive bounds with min <= max; absent bounds mean unknown, never zero or one.
         A known exact count has equal min and max. One populated bound means a genuine lower or upper bound,
         not an exact value.
+      - The inherited evidence/evidence_curies list is the simple reference-only submission form. When attributed
+        curation evidence is provided, its references are authoritative and the flat list must be absent
+        or equal their deduplicated union; never assign one statement's ECO codes to every reference.
+      - The persistence implementation must add provider-scoped source identity constraints to this association
+        table. Inheriting EvidenceAssociation alone does not supply SubmittedObject lifecycle or identifier
+        resolution.
 
   ComplexParticipantReferenceDTO:
     is_a: AuditedObjectDTO
@@ -243,7 +278,6 @@ classes:
         notes:
           - 'Complex Component Association Relation vocabulary: has_component. The subject is the assembly;
             the object is a participant reference.'
-        pattern: ^has_component$
     notes:
       - Use exactly one source association ID, or a provider-scoped key derived from stable source complex
         ID and participant occurrence key. Never derive identity from AGRKB IDs, stoichiometry, feature
@@ -251,6 +285,9 @@ classes:
       - Loader must enforce positive bounds with min <= max; absent bounds mean unknown, never zero or one.
         A known exact count has equal min and max. One populated bound means a genuine lower or upper bound,
         not an exact value.
+      - The inherited evidence/evidence_curies list is the simple reference-only submission form. When attributed
+        curation evidence is provided, its references are authoritative and the flat list must be absent
+        or equal their deduplicated union; never assign one statement's ECO codes to every reference.
 
   ComplexGOAnnotation:
     is_a: AuditedObject
@@ -258,7 +295,7 @@ classes:
       and must not substitute for this assertion.
     slots:
       - complex_go_term
-      - complex_go_relation_curie
+      - complex_go_relation
       - complex_go_negated
       - complex_curation_evidence
 
@@ -364,7 +401,6 @@ slots:
       gene-only evidence without inventing a protein isoform.
     range: string
     required: true
-    pattern: ^(protein|protein_by_gene|rna|dna|small_molecule|complex|molecule_set)$
 
   complex_participant_label:
     description: Source display label for the referenced participant.
@@ -541,4 +577,36 @@ slots:
     inlined: true
     inlined_as_list: true
     description: Submission of owned assembly-level GO annotations.
+
+  complex_molecule_set_name:
+    description: Source name of an alternative-molecule set.
+    range: string
+    required: true
+
+  complex_interactor_type:
+    description: Original PSI-MI interactor type; preserves RNA subtype and other source distinctions.
+    range: OntologyTerm
+
+  complex_biological_role:
+    description: Source PSI-MI participant biological role; no default assigned.
+    range: OntologyTerm
+
+  complex_feature_type:
+    description: PSI-MI feature type or PSI-MOD modification term.
+    range: OntologyTerm
+
+  complex_xref_relation:
+    description: Source relationship/qualifier term, such as MI:0356 for identity.
+    range: OntologyTerm
+
+  complex_go_relation:
+    description: Explicit source relation, for example enables or part_of; absent means not provided, never
+      inferred from an annotation on a gene.
+    range: OntologyTerm
+
+  complex_encoding_genes:
+    description: Optional encoding-gene links accompanying molecular identity; do not replace the molecular
+      identifier.
+    range: Gene
+    multivalued: true
 

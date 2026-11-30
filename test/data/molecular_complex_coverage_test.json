@@ -40,7 +40,6 @@
         "source_organization_abbreviation": "SGD"
       },
       "mod_internal_id": "SGD:example/set",
-      "name": "Synthetic alternatives",
       "complex_alternative_dtos": [
         {
           "internal": false,
@@ -52,7 +51,8 @@
           "complex_participant_identifier": "UniProtKB:Q12041",
           "complex_participant_kind_name": "protein"
         }
-      ]
+      ],
+      "complex_molecule_set_name": "Synthetic alternatives"
     }
   ],
   "complex_component_association_ingest_set": [
