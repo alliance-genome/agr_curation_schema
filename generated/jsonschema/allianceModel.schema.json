@@ -17358,6 +17358,2109 @@
             "title": "Company",
             "type": "object"
         },
+        "ComplexBindingFeature": {
+            "additionalProperties": false,
+            "description": "An owned feature of one participant occurrence. Preserve source feature identity, linked feature IDs and unconverted ranges when coordinate semantics are not confirmed.",
+            "properties": {
+                "complex_coordinate_system": {
+                    "description": "Declared coordinate convention and reference sequence/version, or explicitly source-native/unconfirmed. Never infer base or interval closure.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_feature_evidence": {
+                    "description": "Evidence for this feature rather than for the whole complex.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidence"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_feature_key": {
+                    "description": "Stable source feature identifier, or provider-defined feature key within the assembly.",
+                    "type": "string"
+                },
+                "complex_feature_name": {
+                    "description": "Source feature label, such as a named binding region.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_feature_ranges": {
+                    "description": "Source range expressions, including uncertain ends and discontinuous ranges; retain as text until conversion is agreed.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_feature_type_curie": {
+                    "description": "PSI-MI feature type or PSI-MOD modification term.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_linked_feature_keys": {
+                    "description": "Source feature keys for interacting features in the same assembly. Loader checks that referenced keys exist.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_feature_key",
+                "internal"
+            ],
+            "title": "ComplexBindingFeature",
+            "type": "object"
+        },
+        "ComplexBindingFeatureDTO": {
+            "additionalProperties": false,
+            "description": "An owned feature of one participant occurrence. Preserve source feature identity, linked feature IDs and unconverted ranges when coordinate semantics are not confirmed.",
+            "properties": {
+                "complex_coordinate_system": {
+                    "description": "Declared coordinate convention and reference sequence/version, or explicitly source-native/unconfirmed. Never infer base or interval closure.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_feature_evidence_dtos": {
+                    "description": "Evidence for this feature rather than for the whole complex.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_feature_key": {
+                    "description": "Stable source feature identifier, or provider-defined feature key within the assembly.",
+                    "type": "string"
+                },
+                "complex_feature_name": {
+                    "description": "Source feature label, such as a named binding region.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_feature_ranges": {
+                    "description": "Source range expressions, including uncertain ends and discontinuous ranges; retain as text until conversion is agreed.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_feature_type_curie": {
+                    "description": "PSI-MI feature type or PSI-MOD modification term.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_linked_feature_keys": {
+                    "description": "Source feature keys for interacting features in the same assembly. Loader checks that referenced keys exist.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_feature_key",
+                "internal"
+            ],
+            "title": "ComplexBindingFeatureDTO",
+            "type": "object"
+        },
+        "ComplexComponentAssociation": {
+            "additionalProperties": false,
+            "description": "An attributed participant occurrence in one assembly. Repeated binding rows are features, not extra subunits; explicit source copies may have distinct participant keys.",
+            "properties": {
+                "complex_association_object": {
+                    "$ref": "#/$defs/ComplexParticipantReference",
+                    "description": "Typed reference to the participant in the assembly."
+                },
+                "complex_association_subject": {
+                    "$ref": "#/$defs/ProteinComplex",
+                    "description": "The assembly containing this participant."
+                },
+                "complex_binding_features": {
+                    "description": "Owned features for this participant occurrence.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexBindingFeature"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_biological_role_curie": {
+                    "description": "Source PSI-MI participant biological role; no default assigned.",
+                    "pattern": "^MI:[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_curation_evidence": {
+                    "description": "Attributed evidence supporting the assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidence"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_participant_key": {
+                    "description": "Stable occurrence key within the provider and source assembly. Allows explicit copies while keeping repeated features on one occurrence.",
+                    "pattern": ".*\\S.*",
+                    "type": "string"
+                },
+                "complex_stoichiometry_description": {
+                    "description": "Source explanation for variable, nonnumeric or uncertain stoichiometry.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_stoichiometry_max": {
+                    "description": "Positive upper bound; equal bounds specify an exact count.",
+                    "minimum": 1,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "complex_stoichiometry_min": {
+                    "description": "Positive lower bound on copies of this participant occurrence; absent means unknown.",
+                    "minimum": 1,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "data_provider": {
+                    "$ref": "#/$defs/Organization",
+                    "description": "The organization (e.g. MOD) from which the data was sourced"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "evidence": {
+                    "description": "The evidence that supports some assertion.",
+                    "items": {
+                        "$ref": "#/$defs/Reference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "related_notes": {
+                    "description": "Holds between an object and a list of related Note objects.",
+                    "items": {
+                        "$ref": "#/$defs/Note"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "relation": {
+                    "description": "A high-level grouping for the relationship type. This is analogous to category for nodes. In RDF, this corresponds to rdf:predicate and in Neo4j this corresponds to the relationship type.",
+                    "type": "string"
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_association_subject",
+                "complex_association_object",
+                "complex_participant_key",
+                "relation",
+                "data_provider",
+                "internal"
+            ],
+            "title": "ComplexComponentAssociation",
+            "type": "object"
+        },
+        "ComplexComponentAssociationDTO": {
+            "additionalProperties": false,
+            "description": "An attributed participant occurrence in one assembly. Repeated binding rows are features, not extra subunits; explicit source copies may have distinct participant keys.",
+            "properties": {
+                "complex_binding_feature_dtos": {
+                    "description": "Owned features for this participant occurrence.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexBindingFeatureDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_biological_role_curie": {
+                    "description": "Source PSI-MI participant biological role; no default assigned.",
+                    "pattern": "^MI:[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_curation_evidence_dtos": {
+                    "description": "Attributed evidence supporting the submitted assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_identifier": {
+                    "description": "Resolvable ProteinComplex source identifier; ComplexFamily is not an eligible subject.",
+                    "type": "string"
+                },
+                "complex_participant_dto": {
+                    "$ref": "#/$defs/ComplexParticipantReferenceDTO",
+                    "description": "Typed participant identity; inline in its owning association."
+                },
+                "complex_participant_key": {
+                    "description": "Stable occurrence key within the provider and source assembly. Allows explicit copies while keeping repeated features on one occurrence.",
+                    "pattern": ".*\\S.*",
+                    "type": "string"
+                },
+                "complex_stoichiometry_description": {
+                    "description": "Source explanation for variable, nonnumeric or uncertain stoichiometry.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_stoichiometry_max": {
+                    "description": "Positive upper bound; equal bounds specify an exact count.",
+                    "minimum": 1,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "complex_stoichiometry_min": {
+                    "description": "Positive lower bound on copies of this participant occurrence; absent means unknown.",
+                    "minimum": 1,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "data_provider_dto": {
+                    "$ref": "#/$defs/DataProviderDTO",
+                    "description": "Ingest object representing the organization (e.g. MOD) from which the data was sourced and a CrossReference to that organisation's site"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "evidence_curies": {
+                    "description": "Curies of Reference objects given as evidence",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "note_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/NoteDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "relation_name": {
+                    "description": "Name of VocabularyTerm representing relation of an Association",
+                    "pattern": "^has_component$",
+                    "type": "string"
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_identifier",
+                "complex_participant_dto",
+                "complex_participant_key",
+                "relation_name",
+                "data_provider_dto",
+                "internal"
+            ],
+            "title": "ComplexComponentAssociationDTO",
+            "type": "object"
+        },
+        "ComplexCurationEvidence": {
+            "additionalProperties": false,
+            "description": "One attributed evidence statement. Keep original curator separate from delivery provider and retain reference/ECO pairing.",
+            "properties": {
+                "complex_evidence_description": {
+                    "description": "Source explanation of the evidence or inference, without converting an inference into direct experiment.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_original_source": {
+                    "description": "Original curating organization or resource as named by the source. Separate from the delivering data_provider; retained as source text pending organization-registry mappings.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "evidence_codes": {
+                    "description": "ECO term IDs",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "references": {
+                    "description": "holds between an object and a list of references",
+                    "items": {
+                        "$ref": "#/$defs/Reference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "internal"
+            ],
+            "title": "ComplexCurationEvidence",
+            "type": "object"
+        },
+        "ComplexCurationEvidenceDTO": {
+            "additionalProperties": false,
+            "description": "One attributed evidence statement. Keep original curator separate from delivery provider and retain reference/ECO pairing.",
+            "properties": {
+                "complex_evidence_description": {
+                    "description": "Source explanation of the evidence or inference, without converting an inference into direct experiment.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_original_source": {
+                    "description": "Original curating organization or resource as named by the source. Separate from the delivering data_provider; retained as source text pending organization-registry mappings.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "evidence_code_curies": {
+                    "description": "List of ECOTerm curies",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "reference_curies": {
+                    "description": "External reference curies used for ingest",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "internal"
+            ],
+            "title": "ComplexCurationEvidenceDTO",
+            "type": "object"
+        },
+        "ComplexFamily": {
+            "additionalProperties": false,
+            "description": "An organizing family of related molecular assemblies, not a physical assembly. Preserves FlyBase complex-group families without routing them to FunctionalGeneSet.",
+            "properties": {
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "cross_references": {
+                    "description": "Holds between an object and its CrossReferences.",
+                    "items": {
+                        "$ref": "#/$defs/CrossReference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "curie": {
+                    "description": "A unique identifier for a thing. Must be either a CURIE shorthand for a URI or a complete URI",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "data_provider": {
+                    "$ref": "#/$defs/Organization",
+                    "description": "The organization (e.g. MOD) from which the data was sourced"
+                },
+                "data_provider_cross_reference": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/CrossReference"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "CrossReference to the organization from which the data was sourced"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "full_name": {
+                    "description": "The full name of the entity",
+                    "type": "string"
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "parent_sets": {
+                    "description": "Parent set(s) of which this set is a subset.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexFamily"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "references": {
+                    "description": "holds between an object and a list of references",
+                    "items": {
+                        "$ref": "#/$defs/Reference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "related_notes": {
+                    "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
+                    "items": {
+                        "$ref": "#/$defs/Note"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "related_sets": {
+                    "description": "Other related sets.",
+                    "items": {
+                        "$ref": "#/$defs/BiologicalEntitySet"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "secondary_identifiers": {
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_bp_terms": {
+                    "description": "Key Gene Ontology Biological Process terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_cc_terms": {
+                    "description": "Key Gene Ontology Cellular Component terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_mf_terms": {
+                    "description": "Key Gene Ontology Molecular Function terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_synonyms": {
+                    "description": "Synonyms for the biological entity set.",
+                    "items": {
+                        "$ref": "#/$defs/BiologicalEntitySetSynonymSlotAnnotation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "symbol": {
+                    "description": "The free text symbol (human-readable) for an entity or record",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "taxon": {
+                    "description": "This slot is optional - it should not be used if multiple taxa are represented in the set.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "full_name",
+                "data_provider",
+                "internal"
+            ],
+            "title": "ComplexFamily",
+            "type": "object"
+        },
+        "ComplexFamilyDTO": {
+            "additionalProperties": false,
+            "description": "Submission of a complex family; parent_set_identifiers must resolve to ComplexFamily records.",
+            "properties": {
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "cross_reference_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/CrossReferenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "data_provider_dto": {
+                    "$ref": "#/$defs/DataProviderDTO",
+                    "description": "Ingest object representing the organization (e.g. MOD) from which the data was sourced and a CrossReference to that organisation's site"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "full_name": {
+                    "description": "The full name of the entity",
+                    "type": "string"
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "note_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/NoteDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "parent_set_identifiers": {
+                    "description": "Identifiers (curie/primary_external_id/mod_internal_id) of parent set(s) of which this set is a subset.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reference_curies": {
+                    "description": "External reference curies used for ingest",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "related_set_identifiers": {
+                    "description": "Identifiers (curie/primary_external_id/mod_internal_id) of other related sets.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "secondary_identifiers": {
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_bp_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Biological Process terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_cc_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Cellular Component terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_mf_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Molecular Function terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_synonym_dtos": {
+                    "description": "Synonyms for the biological entity set.",
+                    "items": {
+                        "$ref": "#/$defs/NameSlotAnnotationDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "symbol": {
+                    "description": "The free text symbol (human-readable) for an entity or record",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "taxon_curie": {
+                    "description": "This slot is optional - it should not be used if multiple taxa are represented in the set.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "full_name",
+                "data_provider_dto",
+                "internal"
+            ],
+            "title": "ComplexFamilyDTO",
+            "type": "object"
+        },
+        "ComplexGOAnnotation": {
+            "additionalProperties": false,
+            "description": "An evidence-bearing GO assertion about the whole assembly. Inherited set GO lists are summaries and must not substitute for this assertion.",
+            "properties": {
+                "complex_curation_evidence": {
+                    "description": "Attributed evidence supporting the assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidence"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_go_negated": {
+                    "description": "Explicit source negation; no default.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "complex_go_relation_curie": {
+                    "description": "Explicit source relation, for example enables or part_of; absent means not provided, never inferred from an annotation on a gene.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_go_term": {
+                    "description": "GO term asserted about the assembly.",
+                    "type": "string"
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_go_term",
+                "internal"
+            ],
+            "title": "ComplexGOAnnotation",
+            "type": "object"
+        },
+        "ComplexGOAnnotationDTO": {
+            "additionalProperties": false,
+            "description": "An evidence-bearing GO assertion about the whole assembly. Inherited set GO lists are summaries and must not substitute for this assertion.",
+            "properties": {
+                "complex_curation_evidence_dtos": {
+                    "description": "Attributed evidence supporting the submitted assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_go_negated": {
+                    "description": "Explicit source negation; no default.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "complex_go_relation_curie": {
+                    "description": "Explicit source relation, for example enables or part_of; absent means not provided, never inferred from an annotation on a gene.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_go_term_curie": {
+                    "description": "GO term CURIE asserted about the assembly.",
+                    "pattern": "^GO:[0-9]+$",
+                    "type": "string"
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_go_term_curie",
+                "internal"
+            ],
+            "title": "ComplexGOAnnotationDTO",
+            "type": "object"
+        },
+        "ComplexMoleculeSet": {
+            "additionalProperties": false,
+            "description": "A source-defined set of interchangeable candidate molecules for one participant position. Its alternatives are choices, not simultaneously present subunits.",
+            "properties": {
+                "complex_alternatives": {
+                    "description": "Candidate alternatives; do not multiply them into simultaneous components.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexParticipantReference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "curie": {
+                    "description": "A unique identifier for a thing. Must be either a CURIE shorthand for a URI or a complete URI",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "data_provider": {
+                    "$ref": "#/$defs/Organization",
+                    "description": "The organization (e.g. MOD) from which the data was sourced"
+                },
+                "data_provider_cross_reference": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/CrossReference"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "CrossReference to the organization from which the data was sourced"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "a human-readable name for an entity",
+                    "type": "string"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "references": {
+                    "description": "holds between an object and a list of references",
+                    "items": {
+                        "$ref": "#/$defs/Reference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "related_notes": {
+                    "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
+                    "items": {
+                        "$ref": "#/$defs/Note"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "name",
+                "data_provider",
+                "internal"
+            ],
+            "title": "ComplexMoleculeSet",
+            "type": "object"
+        },
+        "ComplexMoleculeSetDTO": {
+            "additionalProperties": false,
+            "description": "Submission of a reusable alternative-molecule set, with a source ID or provider-scoped internal ID.",
+            "properties": {
+                "complex_alternative_dtos": {
+                    "description": "Candidate alternatives; nested molecule sets are allowed only with acyclic resolution.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexParticipantReferenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "data_provider_dto": {
+                    "$ref": "#/$defs/DataProviderDTO",
+                    "description": "Ingest object representing the organization (e.g. MOD) from which the data was sourced and a CrossReference to that organisation's site"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "a human-readable name for an entity",
+                    "type": "string"
+                },
+                "note_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/NoteDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reference_curies": {
+                    "description": "External reference curies used for ingest",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "name",
+                "data_provider_dto",
+                "internal"
+            ],
+            "title": "ComplexMoleculeSetDTO",
+            "type": "object"
+        },
+        "ComplexParticipantReference": {
+            "additionalProperties": false,
+            "description": "A typed reference to a molecule, a nested assembly, a molecule set, or a protein component identified only by its encoding gene. The identifier retains isoform and processed-chain suffixes.",
+            "properties": {
+                "complex_encoding_gene_identifiers": {
+                    "description": "Optional encoding-gene links accompanying molecular identity; do not replace the molecular identifier.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_interactor_type_curie": {
+                    "description": "Original PSI-MI interactor type; preserves RNA subtype and other source distinctions.",
+                    "pattern": "^MI:[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_participant_identifier": {
+                    "description": "Namespace-qualified stable source identifier. For protein_by_gene this identifies the encoding gene; for a set it identifies the set, even when the source label resembles a UniProt accession.",
+                    "pattern": "^\\S+:\\S+$",
+                    "type": "string"
+                },
+                "complex_participant_kind": {
+                    "description": "Participant identity category. Vocabulary Complex Participant Kind: protein, protein_by_gene, rna, dna, small_molecule, complex, molecule_set.",
+                    "type": "string"
+                },
+                "complex_participant_label": {
+                    "description": "Source display label for the referenced participant.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "taxon": {
+                    "description": "The taxon from which the biological entity derives.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_participant_identifier",
+                "complex_participant_kind",
+                "internal"
+            ],
+            "title": "ComplexParticipantReference",
+            "type": "object"
+        },
+        "ComplexParticipantReferenceDTO": {
+            "additionalProperties": false,
+            "description": "A typed reference to a molecule, a nested assembly, a molecule set, or a protein component identified only by its encoding gene. The identifier retains isoform and processed-chain suffixes.",
+            "properties": {
+                "complex_encoding_gene_identifiers": {
+                    "description": "Optional encoding-gene links accompanying molecular identity; do not replace the molecular identifier.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_interactor_type_curie": {
+                    "description": "Original PSI-MI interactor type; preserves RNA subtype and other source distinctions.",
+                    "pattern": "^MI:[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_participant_identifier": {
+                    "description": "Namespace-qualified stable source identifier. For protein_by_gene this identifies the encoding gene; for a set it identifies the set, even when the source label resembles a UniProt accession.",
+                    "pattern": "^\\S+:\\S+$",
+                    "type": "string"
+                },
+                "complex_participant_kind_name": {
+                    "description": "Participant identity category from Complex Participant Kind. protein_by_gene preserves gene-only evidence without inventing a protein isoform.",
+                    "pattern": "^(protein|protein_by_gene|rna|dna|small_molecule|complex|molecule_set)$",
+                    "type": "string"
+                },
+                "complex_participant_label": {
+                    "description": "Source display label for the referenced participant.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "taxon_curie": {
+                    "description": "Curie of the NCBITaxonTerm representing the taxon from which the biological entity derives",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_participant_identifier",
+                "complex_participant_kind_name",
+                "internal"
+            ],
+            "title": "ComplexParticipantReferenceDTO",
+            "type": "object"
+        },
+        "ComplexQualifiedCrossReference": {
+            "additionalProperties": false,
+            "description": "A source-qualified link retaining identity versus subset, orthology or other relationships; an unqualified cross-reference never automatically merges records.",
+            "properties": {
+                "complex_original_source": {
+                    "description": "Original curating organization or resource as named by the source. Separate from the delivering data_provider; retained as source text pending organization-registry mappings.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_xref_identifier": {
+                    "description": "Qualified external identifier, retaining source version if explicitly part of the external reference.",
+                    "pattern": "^\\S+:\\S+$",
+                    "type": "string"
+                },
+                "complex_xref_relation_curie": {
+                    "description": "Source relationship/qualifier CURIE, such as MI:0356 for identity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_xref_relation_label": {
+                    "description": "Source relationship label, retained when no mapped ontology term is available.",
+                    "pattern": ".*\\S.*",
+                    "type": "string"
+                },
+                "created_by": {
+                    "description": "The individual that created the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by": {
+                    "description": "The individual that last modified the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_xref_identifier",
+                "complex_xref_relation_label",
+                "internal"
+            ],
+            "title": "ComplexQualifiedCrossReference",
+            "type": "object"
+        },
+        "ComplexQualifiedCrossReferenceDTO": {
+            "additionalProperties": false,
+            "description": "A source-qualified link retaining identity versus subset, orthology or other relationships; an unqualified cross-reference never automatically merges records.",
+            "properties": {
+                "complex_original_source": {
+                    "description": "Original curating organization or resource as named by the source. Separate from the delivering data_provider; retained as source text pending organization-registry mappings.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_xref_identifier": {
+                    "description": "Qualified external identifier, retaining source version if explicitly part of the external reference.",
+                    "pattern": "^\\S+:\\S+$",
+                    "type": "string"
+                },
+                "complex_xref_relation_curie": {
+                    "description": "Source relationship/qualifier CURIE, such as MI:0356 for identity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_xref_relation_label": {
+                    "description": "Source relationship label, retained when no mapped ontology term is available.",
+                    "pattern": ".*\\S.*",
+                    "type": "string"
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "complex_xref_identifier",
+                "complex_xref_relation_label",
+                "internal"
+            ],
+            "title": "ComplexQualifiedCrossReferenceDTO",
+            "type": "object"
+        },
         "ConditionRelation": {
             "additionalProperties": false,
             "description": "A pairing of an experimental condition relation (i.e. has_condition) with a list of 1 or more ExperimentalCondition objects. Annotation objects can connect directly to a set of 0 or more of these ConditionRelation objects via a 'condition_relations' slot to express the experimental conditions relevant to the annotation.",
@@ -34240,6 +36343,36 @@
                         "null"
                     ]
                 },
+                "complex_component_association_ingest_set": {
+                    "description": "Submission of ComplexComponentAssociation records.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexComponentAssociationDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_family_ingest_set": {
+                    "description": "Submission of ComplexFamily records.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexFamilyDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_molecule_set_ingest_set": {
+                    "description": "Submission of ComplexMoleculeSet records.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexMoleculeSetDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
                 "construct_cassette_association_ingest_set": {
                     "items": {
                         "$ref": "#/$defs/ConstructCassetteAssociationDTO"
@@ -34499,6 +36632,16 @@
                     "description": "Submission collection of PrimerPairDTO records.",
                     "items": {
                         "$ref": "#/$defs/PrimerPairDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "protein_complex_ingest_set": {
+                    "description": "Submission of ProteinComplex records.",
+                    "items": {
+                        "$ref": "#/$defs/ProteinComplexDTO"
                     },
                     "type": [
                         "array",
@@ -45270,8 +47413,94 @@
         },
         "ProteinComplex": {
             "additionalProperties": false,
-            "description": "A set of proteins that assemble into a stable complex to carry out a biological function.",
+            "description": "A molecular assembly of interacting macromolecules carrying out a biological function, potentially including integral RNA, DNA or small-molecule components. ProteinComplex is retained as the compatibility class name. A family of assemblies, transient interaction or GO class is not an instance of this class.",
             "properties": {
+                "complex_component_associations": {
+                    "description": "Authoritative composition, including evidence and per-occurrence features.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexComponentAssociation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_curation_evidence": {
+                    "description": "Attributed evidence supporting the assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidence"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_family_memberships": {
+                    "description": "Organizing families containing this assembly; does not assert physical containment.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexFamily"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_go_annotations": {
+                    "description": "Evidence-bearing GO annotations on the assembly.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexGOAnnotation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_predicted": {
+                    "description": "Explicit source prediction status. Absence is unknown, not false.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "complex_qualified_cross_references": {
+                    "description": "Qualified external relationships, including source-asserted identity.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexQualifiedCrossReference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_source_release": {
+                    "description": "Pinned source release used for this record.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_source_url": {
+                    "description": "Retrievable source record or archived full-format record.",
+                    "format": "uri",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_source_version": {
+                    "description": "Version of the source record; separate from its stable accession and from the file release.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_systematic_name": {
+                    "description": "Source systematic composition name, distinct from the preferred display name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "created_by": {
                     "description": "The individual that created the entity.",
                     "type": [
@@ -45391,6 +47620,16 @@
                         "null"
                     ]
                 },
+                "references": {
+                    "description": "holds between an object and a list of references",
+                    "items": {
+                        "$ref": "#/$defs/Reference"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
                 "related_notes": {
                     "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
                     "items": {
@@ -45488,6 +47727,285 @@
                 "internal"
             ],
             "title": "ProteinComplex",
+            "type": "object"
+        },
+        "ProteinComplexDTO": {
+            "additionalProperties": false,
+            "description": "Submission of an assembly with inherited names, synonyms, taxon, GO summaries, notes and identifiers. Component associations are submitted separately.",
+            "properties": {
+                "complex_curation_evidence_dtos": {
+                    "description": "Attributed evidence supporting the submitted assembly or component.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexCurationEvidenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_family_identifiers": {
+                    "description": "Identifiers of organizing ComplexFamily records.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_go_annotation_dtos": {
+                    "description": "Submission of owned assembly-level GO annotations.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexGOAnnotationDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_predicted": {
+                    "description": "Explicit source prediction status. Absence is unknown, not false.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "complex_qualified_cross_reference_dtos": {
+                    "description": "Qualified external relationships; terms are PSI-MI CURIEs where available.",
+                    "items": {
+                        "$ref": "#/$defs/ComplexQualifiedCrossReferenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "complex_source_release": {
+                    "description": "Pinned source release used for this record.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_source_url": {
+                    "description": "Retrievable source record or archived full-format record.",
+                    "format": "uri",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_source_version": {
+                    "description": "Version of the source record; separate from its stable accession and from the file release.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "complex_systematic_name": {
+                    "description": "Source systematic composition name, distinct from the preferred display name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "cross_reference_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/CrossReferenceDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "data_provider_dto": {
+                    "$ref": "#/$defs/DataProviderDTO",
+                    "description": "Ingest object representing the organization (e.g. MOD) from which the data was sourced and a CrossReference to that organisation's site"
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "full_name": {
+                    "description": "The full name of the entity",
+                    "type": "string"
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "mod_internal_id": {
+                    "description": "The model organism database (MOD) internal identifier for the object",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "note_dtos": {
+                    "items": {
+                        "$ref": "#/$defs/NoteDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "parent_set_identifiers": {
+                    "description": "Identifiers (curie/primary_external_id/mod_internal_id) of parent set(s) of which this set is a subset.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "primary_external_id": {
+                    "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reference_curies": {
+                    "description": "External reference curies used for ingest",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "related_set_identifiers": {
+                    "description": "Identifiers (curie/primary_external_id/mod_internal_id) of other related sets.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "secondary_identifiers": {
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_bp_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Biological Process terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_cc_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Cellular Component terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_go_mf_term_curies": {
+                    "description": "CURIEs of key Gene Ontology Molecular Function terms associated with this set.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "set_synonym_dtos": {
+                    "description": "Synonyms for the biological entity set.",
+                    "items": {
+                        "$ref": "#/$defs/NameSlotAnnotationDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "symbol": {
+                    "description": "The free text symbol (human-readable) for an entity or record",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "taxon_curie": {
+                    "description": "This slot is optional - it should not be used if multiple taxa are represented in the set.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "full_name",
+                "data_provider_dto",
+                "internal"
+            ],
+            "title": "ProteinComplexDTO",
             "type": "object"
         },
         "ProteinDTO": {
@@ -58296,6 +60814,36 @@
                 "null"
             ]
         },
+        "complex_component_association_ingest_set": {
+            "description": "Submission of ComplexComponentAssociation records.",
+            "items": {
+                "$ref": "#/$defs/ComplexComponentAssociationDTO"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "complex_family_ingest_set": {
+            "description": "Submission of ComplexFamily records.",
+            "items": {
+                "$ref": "#/$defs/ComplexFamilyDTO"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "complex_molecule_set_ingest_set": {
+            "description": "Submission of ComplexMoleculeSet records.",
+            "items": {
+                "$ref": "#/$defs/ComplexMoleculeSetDTO"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
         "construct_cassette_association_ingest_set": {
             "items": {
                 "$ref": "#/$defs/ConstructCassetteAssociationDTO"
@@ -58555,6 +61103,16 @@
             "description": "Submission collection of PrimerPairDTO records.",
             "items": {
                 "$ref": "#/$defs/PrimerPairDTO"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "protein_complex_ingest_set": {
+            "description": "Submission of ProteinComplex records.",
+            "items": {
+                "$ref": "#/$defs/ProteinComplexDTO"
             },
             "type": [
                 "array",
