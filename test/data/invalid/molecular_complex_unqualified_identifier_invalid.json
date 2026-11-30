@@ -1,0 +1,95 @@
+{
+  "linkml_version": "2.21.0",
+  "protein_complex_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "primary_external_id": "ComplexPortal:CPX-1015",
+      "full_name": "MET4-MET28-MET32 sulfur metabolism transcription factor complex",
+      "secondary_identifiers": [
+        "SGD:S000217642",
+        "IntAct:EBI-13641758"
+      ],
+      "taxon_curie": "NCBITaxon:559292",
+      "complex_systematic_name": "MET4:MET28:MET32",
+      "complex_curation_evidence_dtos": [
+        {
+          "internal": false,
+          "complex_original_source": "IntAct",
+          "evidence_code_curies": [
+            "ECO:0005547"
+          ]
+        }
+      ],
+      "complex_source_url": "https://www.ebi.ac.uk/complexportal/complex/CPX-1015"
+    }
+  ],
+  "complex_component_association_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:complex/CPX-1015/participant/P32389",
+      "complex_identifier": "ComplexPortal:CPX-1015",
+      "complex_participant_key": "P32389",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "P32389",
+        "complex_participant_kind_name": "protein",
+        "complex_participant_label": "MET4",
+        "complex_encoding_gene_identifiers": [
+          "SGD:S000005047"
+        ],
+        "complex_interactor_type_curie": "MI:0326"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:complex/CPX-1015/participant/P40573",
+      "complex_identifier": "ComplexPortal:CPX-1015",
+      "complex_participant_key": "P40573",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "UniProtKB:P40573",
+        "complex_participant_kind_name": "protein",
+        "complex_participant_label": "MET28",
+        "complex_encoding_gene_identifiers": [
+          "SGD:S000001456"
+        ],
+        "complex_interactor_type_curie": "MI:0326"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:complex/CPX-1015/participant/Q12041",
+      "complex_identifier": "ComplexPortal:CPX-1015",
+      "complex_participant_key": "Q12041",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "UniProtKB:Q12041",
+        "complex_participant_kind_name": "protein",
+        "complex_participant_label": "MET32",
+        "complex_encoding_gene_identifiers": [
+          "SGD:S000002661"
+        ],
+        "complex_interactor_type_curie": "MI:0326"
+      }
+    }
+  ]
+}

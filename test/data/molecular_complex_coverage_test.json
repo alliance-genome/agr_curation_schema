@@ -1,0 +1,186 @@
+{
+  "linkml_version": "2.21.0",
+  "protein_complex_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/complex",
+      "full_name": "Synthetic schema coverage assembly",
+      "complex_predicted": false,
+      "complex_go_annotation_dtos": [
+        {
+          "internal": false,
+          "complex_go_term_curie": "GO:0032991"
+        }
+      ],
+      "complex_family_identifiers": [
+        "SGD:example/family"
+      ]
+    }
+  ],
+  "complex_family_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/family",
+      "full_name": "Synthetic complex family"
+    }
+  ],
+  "complex_molecule_set_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/set",
+      "name": "Synthetic alternatives",
+      "complex_alternative_dtos": [
+        {
+          "internal": false,
+          "complex_participant_identifier": "UniProtKB:P32389",
+          "complex_participant_kind_name": "protein"
+        },
+        {
+          "internal": false,
+          "complex_participant_identifier": "UniProtKB:Q12041",
+          "complex_participant_kind_name": "protein"
+        }
+      ]
+    }
+  ],
+  "complex_component_association_ingest_set": [
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/0",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "0",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "UniProtKB:P32389",
+        "complex_participant_kind_name": "protein"
+      },
+      "complex_stoichiometry_min": 2,
+      "complex_stoichiometry_max": 2,
+      "complex_binding_feature_dtos": [
+        {
+          "internal": false,
+          "complex_feature_key": "example-feature",
+          "complex_feature_name": "Synthetic uncertain feature",
+          "complex_feature_type_curie": "MI:0117",
+          "complex_feature_ranges": [
+            "?-120"
+          ],
+          "complex_coordinate_system": "source-native; convention unconfirmed"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/1",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "1",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "SGD:S000005047",
+        "complex_participant_kind_name": "protein_by_gene"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/2",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "2",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "RNAcentral:URS0000000001",
+        "complex_participant_kind_name": "rna"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/3",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "3",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "CHEBI:16991",
+        "complex_participant_kind_name": "dna"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/4",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "4",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "CHEBI:18420",
+        "complex_participant_kind_name": "small_molecule"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/5",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "5",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "ComplexPortal:CPX-1015",
+        "complex_participant_kind_name": "complex"
+      }
+    },
+    {
+      "internal": false,
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "mod_internal_id": "SGD:example/association/6",
+      "complex_identifier": "SGD:example/complex",
+      "complex_participant_key": "6",
+      "relation_name": "has_component",
+      "complex_participant_dto": {
+        "internal": false,
+        "complex_participant_identifier": "SGD:example/set",
+        "complex_participant_kind_name": "molecule_set"
+      }
+    }
+  ]
+}

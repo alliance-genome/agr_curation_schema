@@ -204,11 +204,29 @@ classes:
 
   ProteinComplex:
     description: >-
-      A set of proteins that assemble into a stable complex to carry out a
-      biological function.
+      A molecular assembly of interacting macromolecules carrying out a biological
+      function, potentially including integral RNA, DNA or small-molecule components.
+      ProteinComplex is retained as the compatibility class name. A family of
+      assemblies, transient interaction or GO class is not an instance of this class.
     is_a: BiologicalEntitySet
     slots:
       - proteins
+      - references
+      - complex_systematic_name
+      - complex_source_version
+      - complex_source_release
+      - complex_source_url
+      - complex_predicted
+      - complex_curation_evidence
+      - complex_qualified_cross_references
+      - complex_family_memberships
+      - complex_component_associations
+      - complex_go_annotations
+    notes:
+      - proteins is a legacy convenience projection; component associations are the
+        authoritative composition. Never infer an isoform from an encoding gene.
+      - Inherited parent_sets is an assembly classification hierarchy, never physical
+        subcomplex containment. Use a complex-kind component for physical containment.
     slot_usage:
       parent_sets:
         range: ProteinComplex

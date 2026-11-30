@@ -32,6 +32,7 @@ imports:
   - agent
   - allele
   - allianceMember
+  - molecularComplex
   - biologicalEntitySet
   - bulkload
   - controlledVocabulary

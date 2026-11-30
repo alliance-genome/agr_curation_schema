@@ -49,6 +49,34 @@ emit_prefixes:
   - owl
 
 slots:
+
+  complex_component_association_ingest_set:
+    description: Submission of ComplexComponentAssociation records.
+    range: ComplexComponentAssociationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  complex_molecule_set_ingest_set:
+    description: Submission of ComplexMoleculeSet records.
+    range: ComplexMoleculeSetDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  complex_family_ingest_set:
+    description: Submission of ComplexFamily records.
+    range: ComplexFamilyDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  protein_complex_ingest_set:
+    description: Submission of ProteinComplex records.
+    range: ProteinComplexDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
   linkml_version:
     description: >-
       Version of LinkML schema used for submitted file in the format n.n.n
@@ -514,6 +542,10 @@ classes:
   Ingest:
     tree_root: true
     slots:
+      - protein_complex_ingest_set
+      - complex_family_ingest_set
+      - complex_molecule_set_ingest_set
+      - complex_component_association_ingest_set
       - linkml_version
       - alliance_member_release_version
       - allele_ingest_set
