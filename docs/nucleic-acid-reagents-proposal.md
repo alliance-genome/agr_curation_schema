@@ -414,3 +414,43 @@ A generic ZFIN unknown value needs its source field identified before mapping.
 Leyla Ruzicka's #110/#113 clarifications retain the specified EST/mRNA interpretation
 and direct clone references for expression detection; exporters must not invent
 separate preparation identities when ZFIN does not distinguish them.
+
+
+## Pooled library biological sources (December 2026 follow-up)
+
+`NucleicAcidLibrary.nucleic_acid_sources` and the submission field
+`NucleicAcidLibraryDTO.nucleic_acid_source_dtos` reuse the existing multivalued
+`NucleicAcidSource` / `NucleicAcidSourceDTO` structure used by clones. Each entry
+keeps a tissue paired with its stage; source-specific age, genetic background and
+references can stay with that entry. These are owned details, not separately
+identified source records or a new ingest set. Library identity, shared vector
+information and clone-to-library references remain unchanged.
+
+Gil dos Santos reports pooled samples in 10 FlyBase libraries covering approximately
+220,000 clones. His example, EK_EP_cDNA (`FB:FBlc0000005`), contains these sources:
+
+| Tissue | Developmental stage |
+|---|---|
+| adult head | adult stage |
+| imaginal disc | larval stage |
+| organism (whole body) | embryonic stage |
+
+The submission example in `test/data/nucleic_acid_library_sources_test.json`
+retains these curator-provided labels in free-text fields; it does not guess
+ontology identifiers. Where mappings are known, each entry can instead use
+`source_tissue_curie` and `source_stage_curie`. Each tissue/stage field remains
+single-valued and optional within an entry; unknown values need not be invented.
+Independent tissue and stage arrays would lose the observed pairings.
+
+For compatibility, the existing library-level tissue, stage, age and genetic
+background fields remain accepted for single-source submissions. Prefer the source
+list for new submissions, particularly pooled libraries. When moving a record to
+the list, move its source-specific values together and omit the corresponding
+legacy fields; do not duplicate or mix representations. This convention is not
+an additional schema-level mutual-exclusion constraint. A loader should not
+silently combine legacy fields with pooled entries.
+
+No per-clone duplication of the library's pooled sources is needed. Existing
+single-source library submissions remain valid. Curation persistence, editors and
+loaders will need to handle the new owned list; this schema change does not deploy
+those software changes.

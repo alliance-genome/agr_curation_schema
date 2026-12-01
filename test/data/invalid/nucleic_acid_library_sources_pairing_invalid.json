@@ -1,0 +1,35 @@
+{
+  "linkml_version": "2.21.0",
+  "nucleic_acid_library_ingest_set": [
+    {
+      "internal": false,
+      "primary_external_id": "FB:FBlc0000005",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "name": "EK_EP_cDNA",
+      "taxon_curie": "NCBITaxon:7227",
+      "nucleic_acid_source_dtos": [
+        {
+          "internal": false,
+          "source_tissue_free_text": "adult head",
+          "source_stage_free_text": [
+            "adult stage",
+            "larval stage"
+          ]
+        },
+        {
+          "internal": false,
+          "source_tissue_free_text": "imaginal disc",
+          "source_stage_free_text": "larval stage"
+        },
+        {
+          "internal": false,
+          "source_tissue_free_text": "organism (whole body)",
+          "source_stage_free_text": "embryonic stage"
+        }
+      ]
+    }
+  ]
+}

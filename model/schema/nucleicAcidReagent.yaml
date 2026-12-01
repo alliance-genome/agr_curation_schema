@@ -462,6 +462,7 @@ classes:
       publication information. Includes assay libraries without asserting that all members are
       physical clones.
     slots:
+      - nucleic_acid_sources
       - name
       - taxon
       - references
@@ -478,6 +479,12 @@ classes:
       - source_age
       - source_genetic_background
     slot_usage:
+      nucleic_acid_sources:
+        description: >-
+          Biological sources pooled into this library. Each entry retains one tissue/stage
+          pairing and any source-specific age, genetic background or references. Do not
+          flatten pooled tissues and stages into independent lists. Use these entries for
+          pooled libraries rather than the legacy single-source fields on the library.
       name:
         required: false
       taxon:
@@ -489,6 +496,7 @@ classes:
       Submission of a reusable source library. Inline NucleicAcidSourceDTO remains available when no
       separate library identity is supplied.
     slots:
+      - nucleic_acid_source_dtos
       - name
       - taxon_curie
       - reference_curies
@@ -505,6 +513,12 @@ classes:
       - source_age
       - source_genetic_background_identifier
     slot_usage:
+      nucleic_acid_source_dtos:
+        description: >-
+          Biological sources pooled into this library. Each entry retains one tissue/stage
+          pairing and any source-specific age, genetic background or references. Do not
+          flatten pooled tissues and stages into independent lists. Use these entries for
+          pooled libraries rather than the legacy single-source fields on the library.
       name:
         required: false
       taxon_curie:
