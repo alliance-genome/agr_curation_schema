@@ -191,6 +191,7 @@ SCHEMA_TEST_EXAMPLES := \
 	molecular_complex_coverage_test \
 	nucleic_acid_amplification_outcome_test \
 	nucleic_acid_reagent_test \
+	nucleic_acid_library_sources_test \
 	nucleic_acid_flybase_feedback_test \
 	nucleic_acid_wormbase_feedback_test \
 	agm_association_ingest_test \
@@ -236,6 +237,8 @@ SCHEMA_TEST_EXAMPLES_INVALID := \
 	molecular_complex_unqualified_identifier_invalid \
 	molecular_complex_missing_name_invalid \
 	molecular_complex_missing_occurrence_invalid \
+	nucleic_acid_library_sources_cardinality_invalid \
+	nucleic_acid_library_sources_pairing_invalid \
 	nucleic_acid_amplification_integer_invalid \
 	nucleic_acid_amplification_zero_invalid \
 	nucleic_acid_amplification_string_invalid \

@@ -40062,6 +40062,16 @@
                         "null"
                     ]
                 },
+                "nucleic_acid_sources": {
+                    "description": "Biological sources pooled into this library. Each entry retains one tissue/stage pairing and any source-specific age, genetic background or references. Do not flatten pooled tissues and stages into independent lists. Use these entries for pooled libraries rather than the legacy single-source fields on the library.",
+                    "items": {
+                        "$ref": "#/$defs/NucleicAcidSource"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
                 "obsolete": {
                     "description": "Entity is no longer current.",
                     "type": [
@@ -40279,6 +40289,16 @@
                 "note_dtos": {
                     "items": {
                         "$ref": "#/$defs/NoteDTO"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "nucleic_acid_source_dtos": {
+                    "description": "Biological sources pooled into this library. Each entry retains one tissue/stage pairing and any source-specific age, genetic background or references. Do not flatten pooled tissues and stages into independent lists. Use these entries for pooled libraries rather than the legacy single-source fields on the library.",
+                    "items": {
+                        "$ref": "#/$defs/NucleicAcidSourceDTO"
                     },
                     "type": [
                         "array",
