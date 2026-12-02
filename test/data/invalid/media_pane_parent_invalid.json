@@ -1,0 +1,14 @@
+{
+  "linkml_version": "2.21.0",
+  "image_pane_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_PANE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_region_scope": "unspecified"
+    }
+  ]
+}

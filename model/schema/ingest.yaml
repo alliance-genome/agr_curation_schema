@@ -49,6 +49,63 @@ emit_prefixes:
   - owl
 
 slots:
+
+  figure_ingest_set:
+    description: Submission of FigureDTO records.
+    range: FigureDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  image_ingest_set:
+    description: Submission of ImageDTO records.
+    range: ImageDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  image_pane_ingest_set:
+    description: Submission of ImagePaneDTO records.
+    range: ImagePaneDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  movie_ingest_set:
+    description: Submission of MovieDTO records.
+    range: MovieDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  movie_segment_ingest_set:
+    description: Submission of MovieSegmentDTO records.
+    range: MovieSegmentDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  media_file_ingest_set:
+    description: Submission of MediaFileDTO records.
+    range: MediaFileDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  media_collection_ingest_set:
+    description: Submission of MediaCollectionDTO records.
+    range: MediaCollectionDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  media_entity_association_ingest_set:
+    description: Submission of MediaEntityAssociationDTO records.
+    range: MediaEntityAssociationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
   linkml_version:
     description: >-
       Version of LinkML schema used for submitted file in the format n.n.n
@@ -514,6 +571,14 @@ classes:
   Ingest:
     tree_root: true
     slots:
+      - figure_ingest_set
+      - image_ingest_set
+      - image_pane_ingest_set
+      - movie_ingest_set
+      - movie_segment_ingest_set
+      - media_file_ingest_set
+      - media_collection_ingest_set
+      - media_entity_association_ingest_set
       - linkml_version
       - alliance_member_release_version
       - allele_ingest_set

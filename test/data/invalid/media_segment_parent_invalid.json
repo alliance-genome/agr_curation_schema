@@ -1,0 +1,15 @@
+{
+  "linkml_version": "2.21.0",
+  "movie_segment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_SEGMENT",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_start_seconds": 2,
+      "media_end_seconds": 8
+    }
+  ]
+}

@@ -7,6 +7,7 @@ default_prefix: alliance
 default_range: string
 
 imports:
+  - image
   - linkml:types
   - reference
   - core
@@ -175,6 +176,7 @@ classes:
     description: >-
       An annotation asserting an association between a biological entity and a phenotype supported by evidence.
     slots:
+      - media_evidence
       - phenotype_annotation_subject
       - phenotype_terms
       - cross_reference
@@ -234,6 +236,7 @@ classes:
     description: >-
       Ingest class for association between a biological entity and a phenotype
     slots:
+      - media_evidence_dtos
       - phenotype_statement
       - phenotype_term_curies
       - cross_reference_dto
