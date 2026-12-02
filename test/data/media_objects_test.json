@@ -21,7 +21,7 @@
         "internal": false,
         "source_organization_abbreviation": "MGI"
       },
-      "media_related_figure_identifier": "MGI:EXAMPLE_FIG",
+      "related_figure_identifier": "MGI:EXAMPLE_FIG",
       "media_caption": "Illustrative stub: no file or geometry is known."
     },
     {
@@ -31,7 +31,7 @@
         "internal": false,
         "source_organization_abbreviation": "MGI"
       },
-      "media_cropped_from_identifier": "MGI:EXAMPLE_IMAGE",
+      "cropped_from_identifier": "MGI:EXAMPLE_IMAGE",
       "media_file_usage_dtos": [
         {
           "internal": false,
@@ -78,7 +78,7 @@
         "internal": false,
         "source_organization_abbreviation": "MGI"
       },
-      "media_from_image_identifier": "MGI:EXAMPLE_IMAGE",
+      "from_image_identifier": "MGI:EXAMPLE_IMAGE",
       "media_region_scope": "unspecified"
     },
     {
@@ -88,7 +88,7 @@
         "internal": false,
         "source_organization_abbreviation": "MGI"
       },
-      "media_from_image_identifier": "MGI:EXAMPLE_CROP",
+      "from_image_identifier": "MGI:EXAMPLE_CROP",
       "label": "B",
       "width": 80,
       "height": 60,

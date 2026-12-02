@@ -4,7 +4,7 @@
     {
       "internal": false,
       "mod_internal_id": "MGI:EXAMPLE_IMAGE",
-      "media_related_figure_identifier": "MGI:EXAMPLE_FIG",
+      "related_figure_identifier": "MGI:EXAMPLE_FIG",
       "media_caption": "Illustrative stub: no file or geometry is known."
     }
   ]

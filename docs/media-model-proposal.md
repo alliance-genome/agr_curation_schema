@@ -16,13 +16,13 @@ SubmittedObject
     ImagePane
     MovieSegment
     MediaCollection
-File
+SubmittedObject
   MediaFile (provider-identified file/version)
 SubmittedObject
   MediaEntityAssociation (depiction/illustration, not annotation evidence)
 ```
 
-MediaFile retains the existing File superclass and adds source/provider identity. All independently submitted media records have entity and DTO forms. New DTOs require exactly one public primary_external_id or provider-qualified mod_internal_id, in addition to the inherited data provider. Do not use a filename, label, URL or checksum as a replacement for a stable scientific source identity.
+MediaFile and its DTO use SubmittedObject / SubmittedObjectDTO for matching source/provider identity. Legacy File and the fixed Image file slots remain available for compatibility; new file usages reference MediaFile. All independently submitted media records have entity and DTO forms. New DTOs require exactly one public primary_external_id or provider-qualified mod_internal_id, in addition to the inherited data provider. Do not use a filename, label, URL or checksum as a replacement for a stable scientific source identity.
 
 ## Records and relationships
 
@@ -94,7 +94,7 @@ Use eight standard, separate file types across every MOD: figure_ingest_set, ima
 
 Create/resolve references and biological targets; resolve media/file identities; then resolve parent/crop/poster/thumbnail/membership links and region references; attach annotation/experiment evidence afterwards. Cross-linked source records may require coordinated reference resolution. This describes model dependencies, not an implementation plan.
 
-New DTO identifier aliases map explicitly: ImageDTO.media_related_figure_identifier → Image.related_figure; media_cropped_from_identifier → Image.cropped_from; ImagePaneDTO.media_from_image_identifier → ImagePane.from_image. Other media-prefixed identifier slots map to the correspondingly named typed entity slot. File and pane source identities must not be synthesized from mutable captions or coordinates.
+New DTO identifier aliases map explicitly: ImageDTO.related_figure_identifier → Image.related_figure; cropped_from_identifier → Image.cropped_from; ImagePaneDTO.from_image_identifier → ImagePane.from_image. Movie uses the same related_figure pair. Other media-prefixed identifier slots map to the correspondingly named typed entity slot. File and pane source identities must not be synthesized from mutable captions or coordinates.
 
 ## Validation and remaining decisions
 
@@ -103,3 +103,11 @@ The proposal has valid/invalid Ingest examples for all eight sets, stubs without
 Cross-record validation must also check typed identifier resolution, no self/cyclic figure/crop/collection relations, coordinate ownership/bounds, time end >= start and movie bounds, and source ownership on updates. These are semantic requirements beyond JSON Schema; they are documented, not claimed to be enforced by the schema.
 
 Open decisions do not prevent this baseline proposal: MGI coordinate convention/pane key and exact phenotype-pane usage; ZFIN movie grouping and series meaning; SGD/RGD source scope and stable resource identity; Xenbase multi-locator context; delivery/rights inventories and supported runtime identity namespaces. Binary files, playback, source-file completeness and licenses were not audited. No Java/curation implementation assessment is included.
+
+## Scope of structural decisions
+
+The hierarchy changes are deliberate LinkML proposals: images/figures/panes need provider-qualified source identity, and image-to-figure optionality is needed for standalone ZFIN images and source stubs. No software-team approval or implementation is claimed. MediaEntityAssociation uses SubmittedObject to retain independently submitted provider-owned association identity; it does not inherit the existing generic Association relation contract. This choice is open to model review.
+
+Enums define the proposed exchange meanings for rendition roles, rights states, group kinds and evidence roles. They are not a claim that source vocabularies already agree. Free-text view/method/orientation/sex/depth-unit values preserve source wording pending shared vocabulary mapping. Anatomy and developmental ranges use AnatomicalTerm and StageTerm; cellular components use GOTerm with the cellular_component aspect constraint. General depicted terms remain OntologyTerm because their domain can vary.
+
+DTO identity rules enforce one submitted identifier field structurally. Identifiers must also be nonempty, provider-qualified and resolvable under the source contract; null/blank identifiers, cycles, references and cross-field geometry need semantic validation. Shared SubmittedObject conventions are not changed for unrelated domains.
