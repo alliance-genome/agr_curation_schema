@@ -1,0 +1,27 @@
+{
+  "linkml_version": "2.21.0",
+  "movie_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_MOVIE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_poster_image_identifier": "MGI:EXAMPLE_IMAGE",
+      "media_duration_seconds": -1,
+      "media_file_usage_dtos": [
+        {
+          "internal": false,
+          "media_file_identifier": "MGI:EXAMPLE_MP4",
+          "media_file_role": "playback"
+        },
+        {
+          "internal": false,
+          "media_file_identifier": "MGI:EXAMPLE_WEBM",
+          "media_file_role": "playback"
+        }
+      ]
+    }
+  ]
+}

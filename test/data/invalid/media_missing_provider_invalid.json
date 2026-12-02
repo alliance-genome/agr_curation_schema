@@ -1,0 +1,11 @@
+{
+  "linkml_version": "2.21.0",
+  "image_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_IMAGE",
+      "media_related_figure_identifier": "MGI:EXAMPLE_FIG",
+      "media_caption": "Illustrative stub: no file or geometry is known."
+    }
+  ]
+}

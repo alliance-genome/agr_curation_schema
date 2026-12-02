@@ -1,0 +1,17 @@
+{
+  "linkml_version": "2.21.0",
+  "media_entity_association_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_ALLELE_LINK",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_subject_identifier": "MGI:EXAMPLE_PANE",
+      "media_depicted_entity_identifier": "MGI:EXAMPLE_ALLELE",
+      "media_depiction_relation": "depicts",
+      "media_depicted_term_curie": "UBERON:0000955"
+    }
+  ]
+}

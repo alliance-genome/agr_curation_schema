@@ -57,6 +57,7 @@ classes:
       Specimens are defined by their AGM (or gel lane at MGI).
       This entity is originally specific to WB and MGI.
     slots:
+      - media_evidence
       - unique_id
       - cross_references
       - single_reference
@@ -114,6 +115,7 @@ classes:
       aspects of this object comprise all slots (possibly excepting figure and
       image information).
     slots:
+      - media_evidence
       - expression_pattern
       - when_expressed_stage_name
       - where_expressed_statement
@@ -363,6 +365,7 @@ classes:
       provided inline via expression_annotation_dtos so submitters do not need
       to back-reference the parent experiment by identifier.
     slots:
+      - media_evidence_dtos
       - cross_reference_dtos
       - reference_curie
       - gene_identifier
@@ -405,6 +408,7 @@ classes:
       when_expressed_free_text and where_expressed_free_text values submitted
       here.
     slots:
+      - media_evidence_dtos
       - expression_pattern_dto
       - when_expressed_free_text
       - where_expressed_free_text

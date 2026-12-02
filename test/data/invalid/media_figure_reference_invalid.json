@@ -1,0 +1,15 @@
+{
+  "linkml_version": "2.21.0",
+  "figure_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_FIG",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "label": "Figure 2",
+      "media_figure_kind": "figure"
+    }
+  ]
+}

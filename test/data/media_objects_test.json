@@ -1,0 +1,223 @@
+{
+  "linkml_version": "2.21.0",
+  "figure_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_FIG",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "reference_curie": "PMID:123456",
+      "label": "Figure 2",
+      "media_figure_kind": "figure"
+    }
+  ],
+  "image_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_IMAGE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_related_figure_identifier": "MGI:EXAMPLE_FIG",
+      "media_caption": "Illustrative stub: no file or geometry is known."
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_CROP",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_cropped_from_identifier": "MGI:EXAMPLE_IMAGE",
+      "media_file_usage_dtos": [
+        {
+          "internal": false,
+          "media_file_identifier": "MGI:EXAMPLE_FILE",
+          "media_file_role": "original"
+        }
+      ],
+      "media_rights_dtos": [
+        {
+          "internal": false,
+          "media_permission_status": "unknown",
+          "media_rights_inherited_from_identifier": "MGI:EXAMPLE_IMAGE"
+        }
+      ],
+      "media_attribution_dtos": [
+        {
+          "internal": false,
+          "media_attribution_role": "creator",
+          "media_attribution_name": "Illustrative contributor"
+        }
+      ],
+      "media_source_context_dtos": [
+        {
+          "internal": false,
+          "media_context_record_type": "source experiment",
+          "media_context_identifier": "MGI:EXAMPLE_EXPERIMENT",
+          "media_context_relation": "illustrates"
+        }
+      ],
+      "media_depiction_context_dtos": [
+        {
+          "internal": false,
+          "media_stage_text": "Source stage interval",
+          "media_taxon_curie": "NCBITaxon:10090"
+        }
+      ]
+    }
+  ],
+  "image_pane_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_PANE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_from_image_identifier": "MGI:EXAMPLE_IMAGE",
+      "media_region_scope": "unspecified"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_RECTANGLE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_from_image_identifier": "MGI:EXAMPLE_CROP",
+      "label": "B",
+      "width": 80,
+      "height": 60,
+      "image_x_origin": 10,
+      "image_y_origin": 20,
+      "media_coordinate_file_identifier": "MGI:EXAMPLE_FILE",
+      "media_coordinate_origin": "top_left",
+      "media_coordinate_index": "zero_based",
+      "media_coordinate_unit": "pixel"
+    }
+  ],
+  "media_file_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_FILE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_file_name": "example.jpg",
+      "media_availability": "withheld",
+      "media_width": 100,
+      "media_height": 100
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_MP4",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_file_name": "example.mp4",
+      "media_mime_type": "video/mp4",
+      "media_availability": "unknown"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_WEBM",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_file_name": "example.webm",
+      "media_mime_type": "video/webm",
+      "media_availability": "unknown"
+    }
+  ],
+  "movie_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_MOVIE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_poster_image_identifier": "MGI:EXAMPLE_IMAGE",
+      "media_duration_seconds": 12,
+      "media_file_usage_dtos": [
+        {
+          "internal": false,
+          "media_file_identifier": "MGI:EXAMPLE_MP4",
+          "media_file_role": "playback"
+        },
+        {
+          "internal": false,
+          "media_file_identifier": "MGI:EXAMPLE_WEBM",
+          "media_file_role": "playback"
+        }
+      ]
+    }
+  ],
+  "movie_segment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_SEGMENT",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_from_movie_identifier": "MGI:EXAMPLE_MOVIE",
+      "media_start_seconds": 2,
+      "media_end_seconds": 8
+    }
+  ],
+  "media_collection_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_GROUP",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_collection_kind": "expression_evidence_group",
+      "media_collection_member_dtos": [
+        {
+          "internal": false,
+          "media_member_identifier": "MGI:EXAMPLE_FIG",
+          "media_sequence_index": 0
+        },
+        {
+          "internal": false,
+          "media_member_identifier": "MGI:EXAMPLE_PANE",
+          "media_sequence_index": 1
+        }
+      ]
+    }
+  ],
+  "media_entity_association_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_ALLELE_LINK",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_subject_identifier": "MGI:EXAMPLE_PANE",
+      "media_depicted_entity_identifier": "MGI:EXAMPLE_ALLELE",
+      "media_depiction_relation": "depicts"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_ANATOMY_LINK",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_subject_identifier": "MGI:EXAMPLE_CROP",
+      "media_depicted_term_curie": "UBERON:0000955",
+      "media_depiction_relation": "depicts"
+    }
+  ]
+}

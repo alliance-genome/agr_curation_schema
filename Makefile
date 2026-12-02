@@ -187,6 +187,9 @@ deploy-testpypi:
 
 # datasets used test/validate the schema
 SCHEMA_TEST_EXAMPLES := \
+	media_objects_test \
+	media_expression_evidence_test \
+	media_phenotype_evidence_test \
 	nucleic_acid_amplification_outcome_test \
 	nucleic_acid_reagent_test \
 	nucleic_acid_library_sources_test \
@@ -229,6 +232,19 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+	media_missing_identity_invalid \
+	media_duplicate_identity_invalid \
+	media_missing_provider_invalid \
+	media_figure_reference_invalid \
+	media_pane_parent_invalid \
+	media_file_dimensions_invalid \
+	media_movie_duration_invalid \
+	media_file_role_invalid \
+	media_depiction_target_invalid \
+	media_missing_depiction_target_invalid \
+	media_permission_invalid \
+	media_segment_parent_invalid \
+	media_evidence_target_invalid \
 	nucleic_acid_library_sources_cardinality_invalid \
 	nucleic_acid_library_sources_pairing_invalid \
 	nucleic_acid_amplification_integer_invalid \
