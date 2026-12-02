@@ -25125,7 +25125,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -25142,7 +25142,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -25157,7 +25157,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -25170,7 +25170,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -25185,10 +25185,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media figure kind."
+                    "description": "Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts."
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -25203,7 +25203,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Containing publication Figure for an explicitly modeled figure part; must not create a hierarchy cycle."
                 },
                 "media_rights": {
                     "description": "Media rights.",
@@ -25226,21 +25226,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -25399,7 +25399,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -25416,7 +25416,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -25431,7 +25431,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -25444,7 +25444,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -25459,17 +25459,17 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media figure kind."
+                    "description": "Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts."
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_parent_figure_identifier": {
-                    "description": "Source identifier resolving to Figure. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to Figure. Containing publication Figure for an explicitly modeled figure part; must not create a hierarchy cycle.",
                     "type": [
                         "string",
                         "null"
@@ -25496,21 +25496,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -34400,7 +34400,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Another larger image from which this image was cropped."
+                    "description": "Larger Image from which this separately identified Image was cropped. No rectangle is required."
                 },
                 "cross_references": {
                     "description": "Holds between an object and its CrossReferences.",
@@ -34533,7 +34533,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -34550,7 +34550,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -34565,10 +34565,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_coordinate_description": {
-                    "description": "Media coordinate description.",
+                    "description": "Source explanation of spatial coordinate conventions, transforms or unresolved frame details. Does not establish a transformation that was not performed.",
                     "type": [
                         "string",
                         "null"
@@ -34583,7 +34583,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Exact MediaFile version against which coordinates were recorded. Replacing pixels does not preserve old geometry."
                 },
                 "media_coordinate_index": {
                     "anyOf": [
@@ -34594,7 +34594,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate index."
+                    "description": "Whether source pixel positions are zero- or one-based; no convention is inferred."
                 },
                 "media_coordinate_origin": {
                     "anyOf": [
@@ -34605,7 +34605,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate origin."
+                    "description": "Corner from which source spatial coordinates are measured. Unknown must not default to bottom-left or top-left."
                 },
                 "media_coordinate_unit": {
                     "anyOf": [
@@ -34616,7 +34616,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate unit."
+                    "description": "Units of source spatial coordinates: pixels or source_native with its convention described. Fractional geometry requires a future richer representation, not rounding into integer pixels."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -34629,7 +34629,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -34646,21 +34646,21 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
@@ -34687,21 +34687,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
@@ -34716,17 +34716,17 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Independently source-identified thumbnail Image. Generated thumbnails without their own scientific identity belong in file usages."
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -34772,7 +34772,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Holds between an entity and a single Figure. Singular version of related_figures."
+                    "description": "Publication figure associated with this Image or Movie; optional for standalone media."
                 },
                 "related_notes": {
                     "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
@@ -34837,6 +34837,13 @@
             "properties": {
                 "created_by_curie": {
                     "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "cropped_from_identifier": {
+                    "description": "Identifier resolving to Image. Larger Image from which this separately identified Image was cropped. No rectangle is required.",
                     "type": [
                         "string",
                         "null"
@@ -34921,7 +34928,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -34938,7 +34945,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -34953,17 +34960,17 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_coordinate_description": {
-                    "description": "Media coordinate description.",
+                    "description": "Source explanation of spatial coordinate conventions, transforms or unresolved frame details. Does not establish a transformation that was not performed.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_coordinate_file_identifier": {
-                    "description": "Source identifier resolving to MediaFile. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaFile. Exact MediaFile version against which coordinates were recorded. Replacing pixels does not preserve old geometry.",
                     "type": [
                         "string",
                         "null"
@@ -34978,7 +34985,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate index."
+                    "description": "Whether source pixel positions are zero- or one-based; no convention is inferred."
                 },
                 "media_coordinate_origin": {
                     "anyOf": [
@@ -34989,7 +34996,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate origin."
+                    "description": "Corner from which source spatial coordinates are measured. Unknown must not default to bottom-left or top-left."
                 },
                 "media_coordinate_unit": {
                     "anyOf": [
@@ -35000,14 +35007,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate unit."
-                },
-                "media_cropped_from_identifier": {
-                    "description": "Source identifier resolving to Image. Source image from which the independently identified crop was made. Coordinates optional, including for WormBase.",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
+                    "description": "Units of source spatial coordinates: pixels or source_native with its convention described. Fractional geometry requires a future richer representation, not rounding into integer pixels."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -35020,7 +35020,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -35037,28 +35037,21 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "media_related_figure_identifier": {
-                    "description": "Source identifier resolving to Figure. Publication figure associated with this asset. Optional for standalone media.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
@@ -35085,42 +35078,42 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_thumbnail_image_identifier": {
-                    "description": "Source identifier resolving to Image. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to Image. Independently source-identified thumbnail Image. Generated thumbnails without their own scientific identity belong in file usages.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -35163,6 +35156,13 @@
                     },
                     "type": [
                         "array",
+                        "null"
+                    ]
+                },
+                "related_figure_identifier": {
+                    "description": "Identifier resolving to Figure. Publication figure associated with this Image or Movie; optional for standalone media.",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -35302,7 +35302,7 @@
                 },
                 "from_image": {
                     "$ref": "#/$defs/Image",
-                    "description": "Holds between an ImagePane and an Image."
+                    "description": "Image containing this named or unnamed pane; required even when the image has no attached file."
                 },
                 "height": {
                     "description": "The height of the image (pixels).",
@@ -35338,7 +35338,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -35355,7 +35355,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -35370,10 +35370,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_coordinate_description": {
-                    "description": "Media coordinate description.",
+                    "description": "Source explanation of spatial coordinate conventions, transforms or unresolved frame details. Does not establish a transformation that was not performed.",
                     "type": [
                         "string",
                         "null"
@@ -35388,7 +35388,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Exact MediaFile version against which coordinates were recorded. Replacing pixels does not preserve old geometry."
                 },
                 "media_coordinate_index": {
                     "anyOf": [
@@ -35399,7 +35399,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate index."
+                    "description": "Whether source pixel positions are zero- or one-based; no convention is inferred."
                 },
                 "media_coordinate_origin": {
                     "anyOf": [
@@ -35410,7 +35410,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate origin."
+                    "description": "Corner from which source spatial coordinates are measured. Unknown must not default to bottom-left or top-left."
                 },
                 "media_coordinate_unit": {
                     "anyOf": [
@@ -35421,7 +35421,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate unit."
+                    "description": "Units of source spatial coordinates: pixels or source_native with its convention described. Fractional geometry requires a future richer representation, not rounding into integer pixels."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -35434,14 +35434,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -35456,7 +35456,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media region scope."
+                    "description": "Whether the pane explicitly covers the whole image, a region, or an unspecified scope. Missing geometry alone cannot determine this value."
                 },
                 "media_rights": {
                     "description": "Media rights.",
@@ -35479,21 +35479,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -35637,6 +35637,10 @@
                         "null"
                     ]
                 },
+                "from_image_identifier": {
+                    "description": "Identifier resolving to Image. Image containing this named or unnamed pane; required even when the image has no attached file.",
+                    "type": "string"
+                },
                 "height": {
                     "description": "The height of the image (pixels).",
                     "minimum": 1,
@@ -35671,7 +35675,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -35688,7 +35692,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -35703,17 +35707,17 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_coordinate_description": {
-                    "description": "Media coordinate description.",
+                    "description": "Source explanation of spatial coordinate conventions, transforms or unresolved frame details. Does not establish a transformation that was not performed.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_coordinate_file_identifier": {
-                    "description": "Source identifier resolving to MediaFile. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaFile. Exact MediaFile version against which coordinates were recorded. Replacing pixels does not preserve old geometry.",
                     "type": [
                         "string",
                         "null"
@@ -35728,7 +35732,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate index."
+                    "description": "Whether source pixel positions are zero- or one-based; no convention is inferred."
                 },
                 "media_coordinate_origin": {
                     "anyOf": [
@@ -35739,7 +35743,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate origin."
+                    "description": "Corner from which source spatial coordinates are measured. Unknown must not default to bottom-left or top-left."
                 },
                 "media_coordinate_unit": {
                     "anyOf": [
@@ -35750,7 +35754,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media coordinate unit."
+                    "description": "Units of source spatial coordinates: pixels or source_native with its convention described. Fractional geometry requires a future richer representation, not rounding into integer pixels."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -35763,18 +35767,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
-                "media_from_image_identifier": {
-                    "description": "Source identifier resolving to Image. The image of which this pane is a part; required even when the image has no file.",
-                    "type": "string"
-                },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -35789,7 +35789,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media region scope."
+                    "description": "Whether the pane explicitly covers the whole image, a region, or an unspecified scope. Missing geometry alone cannot determine this value."
                 },
                 "media_rights_dtos": {
                     "description": "Media rights dtos.",
@@ -35812,21 +35812,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -35898,7 +35898,7 @@
                 }
             },
             "required": [
-                "media_from_image_identifier",
+                "from_image_identifier",
                 "data_provider_dto",
                 "internal"
             ],
@@ -38451,7 +38451,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -38468,7 +38468,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -38483,7 +38483,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -38496,7 +38496,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -38513,21 +38513,21 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
@@ -38554,35 +38554,35 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -38721,7 +38721,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -38738,7 +38738,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -38753,7 +38753,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -38766,7 +38766,7 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
@@ -38783,21 +38783,21 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
@@ -38824,35 +38824,35 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -38970,7 +38970,7 @@
                     "type": "boolean"
                 },
                 "media_attribution_identifier": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Source identifier of the credited person, laboratory or organization, when supplied; a name alone does not establish an Agent identity.",
                     "type": [
                         "string",
                         "null"
@@ -38982,10 +38982,10 @@
                 },
                 "media_attribution_role": {
                     "$ref": "#/$defs/MediaAttributionRoleEnum",
-                    "description": "Media attribution role."
+                    "description": "Role of the credited party in this media record, distinct from permission status."
                 },
                 "media_attribution_statement": {
-                    "description": "Media attribution statement.",
+                    "description": "Original credit or acknowledgment wording accompanying this media and credited party.",
                     "type": [
                         "string",
                         "null"
@@ -39072,7 +39072,7 @@
                     "type": "boolean"
                 },
                 "media_attribution_identifier": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Source identifier of the credited person, laboratory or organization, when supplied; a name alone does not establish an Agent identity.",
                     "type": [
                         "string",
                         "null"
@@ -39084,10 +39084,10 @@
                 },
                 "media_attribution_role": {
                     "$ref": "#/$defs/MediaAttributionRoleEnum",
-                    "description": "Media attribution role."
+                    "description": "Role of the credited party in this media record, distinct from permission status."
                 },
                 "media_attribution_statement": {
-                    "description": "Media attribution statement.",
+                    "description": "Original credit or acknowledgment wording accompanying this media and credited party.",
                     "type": [
                         "string",
                         "null"
@@ -39249,7 +39249,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -39266,7 +39266,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -39281,7 +39281,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_collection_kind": {
                     "anyOf": [
@@ -39292,7 +39292,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media collection kind."
+                    "description": "Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries."
                 },
                 "media_collection_members": {
                     "description": "Media collection members.",
@@ -39315,14 +39315,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -39349,21 +39349,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -39510,7 +39510,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -39527,7 +39527,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -39542,7 +39542,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_collection_kind": {
                     "anyOf": [
@@ -39553,7 +39553,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media collection kind."
+                    "description": "Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries."
                 },
                 "media_collection_member_dtos": {
                     "description": "Media collection members dtos.",
@@ -39576,14 +39576,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -39610,21 +39610,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -39776,14 +39776,14 @@
                     "type": "boolean"
                 },
                 "media_depth_position": {
-                    "description": "Media depth position.",
+                    "description": "Source depth/plane position of this collection member; retain its unit and do not infer spacing from order.",
                     "type": [
                         "number",
                         "null"
                     ]
                 },
                 "media_depth_unit": {
-                    "description": "Media depth unit.",
+                    "description": "Source-supplied unit for media_depth_position, such as micrometre or plane index; no unit conversion is implied.",
                     "type": [
                         "string",
                         "null"
@@ -39791,17 +39791,17 @@
                 },
                 "media_member": {
                     "$ref": "#/$defs/MediaObject",
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Scientific MediaObject included in this source-defined collection; preserve member identity and avoid membership cycles."
                 },
                 "media_member_label": {
-                    "description": "Media member label.",
+                    "description": "Source label for this member within the collection, distinct from the member record title.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_sequence_index": {
-                    "description": "Media sequence index.",
+                    "description": "Zero-based presentation order assigned from an explicit source ordering, not database retrieval order.",
                     "minimum": 0,
                     "type": [
                         "integer",
@@ -39809,7 +39809,7 @@
                     ]
                 },
                 "media_time_seconds": {
-                    "description": "Media time seconds.",
+                    "description": "Time coordinate of a collection member in seconds relative to the source series origin; retain a nonnumeric source label separately when needed.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -39886,32 +39886,32 @@
                     "type": "boolean"
                 },
                 "media_depth_position": {
-                    "description": "Media depth position.",
+                    "description": "Source depth/plane position of this collection member; retain its unit and do not infer spacing from order.",
                     "type": [
                         "number",
                         "null"
                     ]
                 },
                 "media_depth_unit": {
-                    "description": "Media depth unit.",
+                    "description": "Source-supplied unit for media_depth_position, such as micrometre or plane index; no unit conversion is implied.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_member_identifier": {
-                    "description": "Source identifier resolving to MediaObject. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaObject. Scientific MediaObject included in this source-defined collection; preserve member identity and avoid membership cycles.",
                     "type": "string"
                 },
                 "media_member_label": {
-                    "description": "Media member label.",
+                    "description": "Source label for this member within the collection, distinct from the member record title.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_sequence_index": {
-                    "description": "Media sequence index.",
+                    "description": "Zero-based presentation order assigned from an explicit source ordering, not database retrieval order.",
                     "minimum": 0,
                     "type": [
                         "integer",
@@ -39919,7 +39919,7 @@
                     ]
                 },
                 "media_time_seconds": {
-                    "description": "Media time seconds.",
+                    "description": "Time coordinate of a collection member in seconds relative to the source series origin; retain a nonnumeric source label separately when needed.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -39984,7 +39984,6 @@
             "description": "",
             "enum": [
                 "pixel",
-                "normalized_fraction",
                 "source_native"
             ],
             "title": "MediaCoordinateUnitEnum",
@@ -40045,21 +40044,21 @@
                     ]
                 },
                 "media_anatomy_text": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Original description of depicted anatomy when a suitable ontology mapping is unavailable.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_cellular_component": {
-                    "description": "Source-supplied depiction context, not an expression/phenotype assertion. Keep a source stage interval together.",
+                    "description": "GO cellular-component term describing depicted context; restrict the selected GOTerm to the cellular_component aspect. Not an inferred localization annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_sex": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Source-recorded sex of the depicted specimen or specimen group; absence does not imply a particular sex.",
                     "type": [
                         "string",
                         "null"
@@ -40080,7 +40079,7 @@
                     ]
                 },
                 "media_stage_text": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Original developmental stage or interval wording when no complete ontology mapping is available.",
                     "type": [
                         "string",
                         "null"
@@ -40179,7 +40178,7 @@
                     ]
                 },
                 "media_anatomy_text": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Original description of depicted anatomy when a suitable ontology mapping is unavailable.",
                     "type": [
                         "string",
                         "null"
@@ -40193,7 +40192,7 @@
                     ]
                 },
                 "media_sex": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Source-recorded sex of the depicted specimen or specimen group; absence does not imply a particular sex.",
                     "type": [
                         "string",
                         "null"
@@ -40214,7 +40213,7 @@
                     ]
                 },
                 "media_stage_text": {
-                    "description": "Source wording or identifier retained without inferred ontology mapping.",
+                    "description": "Original developmental stage or interval wording when no complete ontology mapping is available.",
                     "type": [
                         "string",
                         "null"
@@ -40354,10 +40353,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "BiologicalEntity depicted or illustrated, such as a gene, allele, construct or genotype; distinct from an annotation target."
                 },
                 "media_depicted_term": {
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Ontology term identifying depicted anatomy, stage or other descriptive concept; not automatically an annotation.",
                     "type": [
                         "string",
                         "null"
@@ -40365,11 +40364,11 @@
                 },
                 "media_depiction_relation": {
                     "$ref": "#/$defs/MediaDepictionRelationEnum",
-                    "description": "Media depiction relation."
+                    "description": "Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation."
                 },
                 "media_subject": {
                     "$ref": "#/$defs/MediaObject",
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Scientific media object described by this entity/term association."
                 },
                 "mod_internal_id": {
                     "description": "The model organism database (MOD) internal identifier for the object",
@@ -40563,7 +40562,7 @@
                     "type": "boolean"
                 },
                 "media_depicted_entity_identifier": {
-                    "description": "Source identifier resolving to BiologicalEntity. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to BiologicalEntity. BiologicalEntity depicted or illustrated, such as a gene, allele, construct or genotype; distinct from an annotation target.",
                     "type": [
                         "string",
                         "null"
@@ -40578,10 +40577,10 @@
                 },
                 "media_depiction_relation": {
                     "$ref": "#/$defs/MediaDepictionRelationEnum",
-                    "description": "Media depiction relation."
+                    "description": "Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation."
                 },
                 "media_subject_identifier": {
-                    "description": "Source identifier resolving to MediaObject. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaObject. Scientific media object described by this entity/term association.",
                     "type": "string"
                 },
                 "mod_internal_id": {
@@ -40697,7 +40696,7 @@
                     "type": "boolean"
                 },
                 "media_evidence_locator": {
-                    "description": "Media evidence locator.",
+                    "description": "Literal source figure/table/panel locator, e.g. fig.6, Table 4. It need not identify one rectangle or one separately modeled Figure.",
                     "type": [
                         "string",
                         "null"
@@ -40705,7 +40704,7 @@
                 },
                 "media_evidence_role": {
                     "$ref": "#/$defs/MediaEvidenceRoleEnum",
-                    "description": "Media evidence role."
+                    "description": "Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation."
                 },
                 "media_reference": {
                     "anyOf": [
@@ -40727,7 +40726,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Exact scientific media object or region/group supporting this annotation/experiment; must resolve to MediaObject."
                 },
                 "obsolete": {
                     "description": "Entity is no longer current.",
@@ -40829,7 +40828,7 @@
                     "type": "boolean"
                 },
                 "media_evidence_locator": {
-                    "description": "Media evidence locator.",
+                    "description": "Literal source figure/table/panel locator, e.g. fig.6, Table 4. It need not identify one rectangle or one separately modeled Figure.",
                     "type": [
                         "string",
                         "null"
@@ -40837,7 +40836,7 @@
                 },
                 "media_evidence_role": {
                     "$ref": "#/$defs/MediaEvidenceRoleEnum",
-                    "description": "Media evidence role."
+                    "description": "Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation."
                 },
                 "media_reference_curie": {
                     "description": "Reference CURIE supporting a text-only locator or provenance statement.",
@@ -40847,7 +40846,7 @@
                     ]
                 },
                 "media_target_identifier": {
-                    "description": "Source identifier resolving to MediaObject. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaObject. Exact scientific media object or region/group supporting this annotation/experiment; must resolve to MediaObject.",
                     "type": [
                         "string",
                         "null"
@@ -40921,7 +40920,7 @@
         },
         "MediaFile": {
             "additionalProperties": false,
-            "description": "One source-identified file/version, not scientific image identity. A PIX ID belongs here. A locator can be absent for a withheld or unavailable file.",
+            "description": "A source-identified file/version with SubmittedObject identity, separate from scientific image identity. A PIX ID belongs here. A locator may be absent for withheld/unavailable files. Legacy File remains unchanged for older fixed Image file slots.",
             "properties": {
                 "created_by": {
                     "description": "The individual that created the entity.",
@@ -40930,9 +40929,27 @@
                         "null"
                     ]
                 },
+                "curie": {
+                    "description": "A unique identifier for a thing. Must be either a CURIE shorthand for a URI or a complete URI",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "data_provider": {
                     "$ref": "#/$defs/Organization",
                     "description": "The organization (e.g. MOD) from which the data was sourced"
+                },
+                "data_provider_cross_reference": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/CrossReference"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "CrossReference to the organization from which the data was sourced"
                 },
                 "date_created": {
                     "description": "The date on which an entity was created. This can be applied to nodes or edges.",
@@ -40979,10 +40996,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media availability."
+                    "description": "Source-reported access/availability state of the file; this does not independently grant permission to display it."
                 },
                 "media_byte_size": {
-                    "description": "Media byte size.",
+                    "description": "Size of the file in bytes, when measured or supplied; zero is not a synonym for unknown.",
                     "minimum": 0,
                     "type": [
                         "integer",
@@ -40990,21 +41007,21 @@
                     ]
                 },
                 "media_checksum": {
-                    "description": "Media checksum.",
+                    "description": "Digest of the exact file bytes, paired with media_checksum_algorithm. Do not infer a digest without reading the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_checksum_algorithm": {
-                    "description": "Media checksum algorithm.",
+                    "description": "Algorithm used to compute media_checksum, e.g. SHA-256; required by the submission contract when a checksum is supplied.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_download_url": {
-                    "description": "Media download url.",
+                    "description": "Direct URL to the file bytes, when supplied and appropriate; not an interactive viewer or collection page.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -41012,7 +41029,7 @@
                     ]
                 },
                 "media_duration_seconds": {
-                    "description": "Media duration seconds.",
+                    "description": "Duration of the movie or exact playback file in seconds, retaining the scope on which it is recorded.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -41020,28 +41037,28 @@
                     ]
                 },
                 "media_file_format": {
-                    "description": "Media file format.",
+                    "description": "Original file/container format designation where MIME type alone is insufficient or unavailable.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_file_name": {
-                    "description": "Media file name.",
+                    "description": "Filename supplied by the source, preserved independently of hosting URL and scientific identity.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_file_version": {
-                    "description": "Media file version.",
+                    "description": "Source-supplied version of this file. Omit for unversioned replace-in-place resources rather than invent a source revision.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_frame_count": {
-                    "description": "Media frame count.",
+                    "description": "Number of frames in the movie or exact playback file, when supplied.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41049,7 +41066,7 @@
                     ]
                 },
                 "media_frame_rate": {
-                    "description": "Media frame rate.",
+                    "description": "Source-reported frames per second; omit if unknown or not meaningfully constant.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -41057,7 +41074,7 @@
                     ]
                 },
                 "media_height": {
-                    "description": "Media height.",
+                    "description": "Height in pixels of this exact file representation; omit when unknown.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41065,7 +41082,7 @@
                     ]
                 },
                 "media_landing_url": {
-                    "description": "Media landing url.",
+                    "description": "URL of a viewer, source record or collection landing page; does not assert that it serves file bytes.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -41073,14 +41090,14 @@
                     ]
                 },
                 "media_mime_type": {
-                    "description": "Media mime type.",
+                    "description": "Source-reported MIME media type, such as image/jpeg or video/mp4.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_retrieved_at": {
-                    "description": "Media retrieved at.",
+                    "description": "Timestamp when these file bytes or metadata were actually retrieved by the submitting provider.",
                     "format": "date-time",
                     "type": [
                         "string",
@@ -41098,14 +41115,14 @@
                     ]
                 },
                 "media_source_locator": {
-                    "description": "Media source locator.",
+                    "description": "Original repository path or file-store locator when no public download URL is supplied. Not an embedded credential or access token.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_width": {
-                    "description": "Media width.",
+                    "description": "Width in pixels of this exact file representation; omit when unknown.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41134,7 +41151,7 @@
                     ]
                 },
                 "related_notes": {
-                    "description": "Holds between an object and a list of related Note objects.",
+                    "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
                     "items": {
                         "$ref": "#/$defs/Note"
                     },
@@ -41160,7 +41177,7 @@
         },
         "MediaFileDTO": {
             "additionalProperties": false,
-            "description": "One source-identified file/version, not scientific image identity. A PIX ID belongs here. A locator can be absent for a withheld or unavailable file.",
+            "description": "A source-identified file/version with SubmittedObject identity, separate from scientific image identity. A PIX ID belongs here. A locator may be absent for withheld/unavailable files. Legacy File remains unchanged for older fixed Image file slots.",
             "if": {
                 "properties": {
                     "internal": {}
@@ -41226,10 +41243,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media availability."
+                    "description": "Source-reported access/availability state of the file; this does not independently grant permission to display it."
                 },
                 "media_byte_size": {
-                    "description": "Media byte size.",
+                    "description": "Size of the file in bytes, when measured or supplied; zero is not a synonym for unknown.",
                     "minimum": 0,
                     "type": [
                         "integer",
@@ -41237,21 +41254,21 @@
                     ]
                 },
                 "media_checksum": {
-                    "description": "Media checksum.",
+                    "description": "Digest of the exact file bytes, paired with media_checksum_algorithm. Do not infer a digest without reading the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_checksum_algorithm": {
-                    "description": "Media checksum algorithm.",
+                    "description": "Algorithm used to compute media_checksum, e.g. SHA-256; required by the submission contract when a checksum is supplied.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_download_url": {
-                    "description": "Media download url.",
+                    "description": "Direct URL to the file bytes, when supplied and appropriate; not an interactive viewer or collection page.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -41259,7 +41276,7 @@
                     ]
                 },
                 "media_duration_seconds": {
-                    "description": "Media duration seconds.",
+                    "description": "Duration of the movie or exact playback file in seconds, retaining the scope on which it is recorded.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -41267,28 +41284,28 @@
                     ]
                 },
                 "media_file_format": {
-                    "description": "Media file format.",
+                    "description": "Original file/container format designation where MIME type alone is insufficient or unavailable.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_file_name": {
-                    "description": "Media file name.",
+                    "description": "Filename supplied by the source, preserved independently of hosting URL and scientific identity.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_file_version": {
-                    "description": "Media file version.",
+                    "description": "Source-supplied version of this file. Omit for unversioned replace-in-place resources rather than invent a source revision.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_frame_count": {
-                    "description": "Media frame count.",
+                    "description": "Number of frames in the movie or exact playback file, when supplied.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41296,7 +41313,7 @@
                     ]
                 },
                 "media_frame_rate": {
-                    "description": "Media frame rate.",
+                    "description": "Source-reported frames per second; omit if unknown or not meaningfully constant.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -41304,7 +41321,7 @@
                     ]
                 },
                 "media_height": {
-                    "description": "Media height.",
+                    "description": "Height in pixels of this exact file representation; omit when unknown.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41312,7 +41329,7 @@
                     ]
                 },
                 "media_landing_url": {
-                    "description": "Media landing url.",
+                    "description": "URL of a viewer, source record or collection landing page; does not assert that it serves file bytes.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -41320,14 +41337,14 @@
                     ]
                 },
                 "media_mime_type": {
-                    "description": "Media mime type.",
+                    "description": "Source-reported MIME media type, such as image/jpeg or video/mp4.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_retrieved_at": {
-                    "description": "Media retrieved at.",
+                    "description": "Timestamp when these file bytes or metadata were actually retrieved by the submitting provider.",
                     "format": "date-time",
                     "type": [
                         "string",
@@ -41345,14 +41362,14 @@
                     ]
                 },
                 "media_source_locator": {
-                    "description": "Media source locator.",
+                    "description": "Original repository path or file-store locator when no public download URL is supplied. Not an embedded credential or access token.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_width": {
-                    "description": "Media width.",
+                    "description": "Width in pixels of this exact file representation; omit when unknown.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -41489,11 +41506,11 @@
                 },
                 "media_file": {
                     "$ref": "#/$defs/MediaFile",
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "MediaFile used in this rendition; role is supplied separately on MediaFileUsage."
                 },
                 "media_file_role": {
                     "$ref": "#/$defs/MediaFileRoleEnum",
-                    "description": "Media file role."
+                    "description": "Role of this file rendition for its owning Image or Movie. Preserve the source distinction between original, standard, supplemental and generated sizes."
                 },
                 "obsolete": {
                     "description": "Entity is no longer current.",
@@ -41566,12 +41583,12 @@
                     "type": "boolean"
                 },
                 "media_file_identifier": {
-                    "description": "Source identifier resolving to MediaFile. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaFile. MediaFile used in this rendition; role is supplied separately on MediaFileUsage.",
                     "type": "string"
                 },
                 "media_file_role": {
                     "$ref": "#/$defs/MediaFileRoleEnum",
-                    "description": "Media file role."
+                    "description": "Role of this file rendition for its owning Image or Movie. Preserve the source distinction between original, standard, supplemental and generated sizes."
                 },
                 "obsolete": {
                     "description": "Entity is no longer current.",
@@ -41683,7 +41700,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -41700,7 +41717,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -41715,7 +41732,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -41728,14 +41745,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -41762,21 +41779,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -41915,7 +41932,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -41932,7 +41949,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -41947,7 +41964,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -41960,14 +41977,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -41994,21 +42011,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -42157,21 +42174,21 @@
                     "type": "boolean"
                 },
                 "media_license_identifier": {
-                    "description": "Media license identifier.",
+                    "description": "Source-supplied license identifier, such as a Creative Commons designation; do not infer it from the hosting site.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_license_source_identifier": {
-                    "description": "Media license source identifier.",
+                    "description": "Identifier of the source permission record or other evidence supporting this rights statement.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_license_url": {
-                    "description": "Media license url.",
+                    "description": "URL of the applicable license terms for this media/file, when explicitly supplied.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -42179,7 +42196,7 @@
                     ]
                 },
                 "media_permission_date": {
-                    "description": "Media permission date.",
+                    "description": "Timestamp of the source-recorded permission decision, if supplied; do not invent a time for a date-only statement.",
                     "format": "date-time",
                     "type": [
                         "string",
@@ -42187,14 +42204,14 @@
                     ]
                 },
                 "media_permission_grantee": {
-                    "description": "Media permission grantee.",
+                    "description": "Party to whom permission was granted; permission to a MOD does not automatically grant permission to Alliance.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_permission_scope": {
-                    "description": "Media permission scope.",
+                    "description": "Original wording defining the limits of a permission, including territory, purpose, media or other restrictions.",
                     "type": [
                         "string",
                         "null"
@@ -42209,10 +42226,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media permission status."
+                    "description": "Explicit source status of permission under the recorded grantee/scope. Missing permission is unknown, never presumed permitted."
                 },
                 "media_permitted_uses": {
-                    "description": "Media permitted uses.",
+                    "description": "Uses explicitly covered by this permission statement, not inferred from a credit or website license.",
                     "items": {
                         "$ref": "#/$defs/MediaPermittedUseEnum"
                     },
@@ -42230,10 +42247,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Source media object whose permission explicitly applies to this record; do not infer inheritance from crop ancestry alone."
                 },
                 "media_rights_statement": {
-                    "description": "Media rights statement.",
+                    "description": "Original copyright/license/permission statement, retained even when structured interpretation is incomplete.",
                     "type": [
                         "string",
                         "null"
@@ -42318,21 +42335,21 @@
                     "type": "boolean"
                 },
                 "media_license_identifier": {
-                    "description": "Media license identifier.",
+                    "description": "Source-supplied license identifier, such as a Creative Commons designation; do not infer it from the hosting site.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_license_source_identifier": {
-                    "description": "Media license source identifier.",
+                    "description": "Identifier of the source permission record or other evidence supporting this rights statement.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_license_url": {
-                    "description": "Media license url.",
+                    "description": "URL of the applicable license terms for this media/file, when explicitly supplied.",
                     "format": "uri",
                     "type": [
                         "string",
@@ -42340,7 +42357,7 @@
                     ]
                 },
                 "media_permission_date": {
-                    "description": "Media permission date.",
+                    "description": "Timestamp of the source-recorded permission decision, if supplied; do not invent a time for a date-only statement.",
                     "format": "date-time",
                     "type": [
                         "string",
@@ -42348,14 +42365,14 @@
                     ]
                 },
                 "media_permission_grantee": {
-                    "description": "Media permission grantee.",
+                    "description": "Party to whom permission was granted; permission to a MOD does not automatically grant permission to Alliance.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_permission_scope": {
-                    "description": "Media permission scope.",
+                    "description": "Original wording defining the limits of a permission, including territory, purpose, media or other restrictions.",
                     "type": [
                         "string",
                         "null"
@@ -42370,10 +42387,10 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media permission status."
+                    "description": "Explicit source status of permission under the recorded grantee/scope. Missing permission is unknown, never presumed permitted."
                 },
                 "media_permitted_uses": {
-                    "description": "Media permitted uses.",
+                    "description": "Uses explicitly covered by this permission statement, not inferred from a credit or website license.",
                     "items": {
                         "$ref": "#/$defs/MediaPermittedUseEnum"
                     },
@@ -42383,14 +42400,14 @@
                     ]
                 },
                 "media_rights_inherited_from_identifier": {
-                    "description": "Source identifier resolving to MediaObject. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to MediaObject. Source media object whose permission explicitly applies to this record; do not infer inheritance from crop ancestry alone.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_rights_statement": {
-                    "description": "Media rights statement.",
+                    "description": "Original copyright/license/permission statement, retained even when structured interpretation is incomplete.",
                     "type": [
                         "string",
                         "null"
@@ -42475,7 +42492,7 @@
                     "type": "boolean"
                 },
                 "media_context_description": {
-                    "description": "Media context description.",
+                    "description": "Source wording describing how this media relates to the referenced source experiment or analysis.",
                     "type": [
                         "string",
                         "null"
@@ -42491,7 +42508,7 @@
                 },
                 "media_context_relation": {
                     "$ref": "#/$defs/MediaContextRelationEnum",
-                    "description": "Media context relation."
+                    "description": "Relationship of this media to the source experiment/analysis record. A source RNAi link is not a direct phenotype association."
                 },
                 "obsolete": {
                     "description": "Entity is no longer current.",
@@ -42575,7 +42592,7 @@
                     "type": "boolean"
                 },
                 "media_context_description": {
-                    "description": "Media context description.",
+                    "description": "Source wording describing how this media relates to the referenced source experiment or analysis.",
                     "type": [
                         "string",
                         "null"
@@ -42591,7 +42608,7 @@
                 },
                 "media_context_relation": {
                     "$ref": "#/$defs/MediaContextRelationEnum",
-                    "description": "Media context relation."
+                    "description": "Relationship of this media to the source experiment/analysis record. A source RNAi link is not a direct phenotype association."
                 },
                 "obsolete": {
                     "description": "Entity is no longer current.",
@@ -43558,7 +43575,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -43575,7 +43592,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -43590,7 +43607,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -43603,14 +43620,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_duration_seconds": {
-                    "description": "Media duration seconds.",
+                    "description": "Duration of the movie or exact playback file in seconds, retaining the scope on which it is recorded.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -43628,7 +43645,7 @@
                     ]
                 },
                 "media_frame_count": {
-                    "description": "Media frame count.",
+                    "description": "Number of frames in the movie or exact playback file, when supplied.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -43636,7 +43653,7 @@
                     ]
                 },
                 "media_frame_rate": {
-                    "description": "Media frame rate.",
+                    "description": "Source-reported frames per second; omit if unknown or not meaningfully constant.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -43644,21 +43661,21 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
@@ -43673,18 +43690,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
-                },
-                "media_related_figure": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/Figure"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
-                    "description": "Publication figure associated with this asset. Optional for standalone media."
+                    "description": "Still Image used as a movie poster/preview; shared poster identity alone does not establish identical movie content."
                 },
                 "media_rights": {
                     "description": "Media rights.",
@@ -43707,35 +43713,35 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -43771,6 +43777,17 @@
                         "array",
                         "null"
                     ]
+                },
+                "related_figure": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Figure"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Publication figure associated with this Image or Movie; optional for standalone media."
                 },
                 "related_notes": {
                     "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
@@ -43882,7 +43899,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -43899,7 +43916,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -43914,7 +43931,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -43927,14 +43944,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_duration_seconds": {
-                    "description": "Media duration seconds.",
+                    "description": "Duration of the movie or exact playback file in seconds, retaining the scope on which it is recorded.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -43952,7 +43969,7 @@
                     ]
                 },
                 "media_frame_count": {
-                    "description": "Media frame count.",
+                    "description": "Number of frames in the movie or exact playback file, when supplied.",
                     "minimum": 1,
                     "type": [
                         "integer",
@@ -43960,7 +43977,7 @@
                     ]
                 },
                 "media_frame_rate": {
-                    "description": "Media frame rate.",
+                    "description": "Source-reported frames per second; omit if unknown or not meaningfully constant.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -43968,35 +43985,28 @@
                     ]
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_observation_method": {
-                    "description": "Media observation method.",
+                    "description": "Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not the biological assay result.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_orientation": {
-                    "description": "Media orientation.",
+                    "description": "Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_poster_image_identifier": {
-                    "description": "Source identifier resolving to Image. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "media_related_figure_identifier": {
-                    "description": "Source identifier resolving to Figure. Publication figure associated with this asset. Optional for standalone media.",
+                    "description": "Identifier resolving to Image. Still Image used as a movie poster/preview; shared poster identity alone does not establish identical movie content.",
                     "type": [
                         "string",
                         "null"
@@ -44023,35 +44033,35 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_specimen_preparation": {
-                    "description": "Media specimen preparation.",
+                    "description": "Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation record.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_view": {
-                    "description": "Media view.",
+                    "description": "Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping is approved.",
                     "type": [
                         "string",
                         "null"
@@ -44094,6 +44104,13 @@
                     },
                     "type": [
                         "array",
+                        "null"
+                    ]
+                },
+                "related_figure_identifier": {
+                    "description": "Identifier resolving to Figure. Publication figure associated with this Image or Movie; optional for standalone media.",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -44228,7 +44245,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -44245,7 +44262,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -44260,7 +44277,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_contexts": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -44273,14 +44290,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_end_seconds": {
-                    "description": "Media end seconds.",
+                    "description": "End time of the segment in its parent movie, in seconds; must not precede the start or exceed known duration.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -44288,7 +44305,7 @@
                     ]
                 },
                 "media_frame_label": {
-                    "description": "Media frame label.",
+                    "description": "Original label identifying a movie frame or segment when exact numeric bounds are unavailable.",
                     "type": [
                         "string",
                         "null"
@@ -44296,10 +44313,10 @@
                 },
                 "media_from_movie": {
                     "$ref": "#/$defs/Movie",
-                    "description": "Preserve source identity and scope; do not infer equivalence from shared labels or URLs."
+                    "description": "Parent Movie of this segment; must resolve to a Movie, not its poster Image."
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -44326,21 +44343,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_start_seconds": {
-                    "description": "Media start seconds.",
+                    "description": "Start time of the segment in its parent movie, in seconds from the start; optional when only a label is supplied.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -44348,7 +44365,7 @@
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
@@ -44496,7 +44513,7 @@
                     ]
                 },
                 "media_alt_text": {
-                    "description": "Media alt text.",
+                    "description": "Text alternative intended to describe the visible content to users who cannot view it.",
                     "type": [
                         "string",
                         "null"
@@ -44513,7 +44530,7 @@
                     ]
                 },
                 "media_caption": {
-                    "description": "Media caption.",
+                    "description": "Caption or legend scoped to this media record. A crop can have its own panel-specific caption.",
                     "type": [
                         "string",
                         "null"
@@ -44528,7 +44545,7 @@
                             "type": "null"
                         }
                     ],
-                    "description": "Media caption format."
+                    "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_depiction_context_dtos": {
                     "description": "Grouped descriptive context of the depicted specimen; does not replace experimental annotations.",
@@ -44541,14 +44558,14 @@
                     ]
                 },
                 "media_description": {
-                    "description": "Media description.",
+                    "description": "Source description of the scientific content or purpose, not a filename or inferred biological annotation.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_end_seconds": {
-                    "description": "Media end seconds.",
+                    "description": "End time of the segment in its parent movie, in seconds; must not precede the start or exceed known duration.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -44556,18 +44573,18 @@
                     ]
                 },
                 "media_frame_label": {
-                    "description": "Media frame label.",
+                    "description": "Original label identifying a movie frame or segment when exact numeric bounds are unavailable.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_from_movie_identifier": {
-                    "description": "Source identifier resolving to Movie. Preserve source identity and scope; do not infer equivalence from shared labels or URLs.",
+                    "description": "Identifier resolving to Movie. Parent Movie of this segment; must resolve to a Movie, not its poster Image.",
                     "type": "string"
                 },
                 "media_label_visibility": {
-                    "description": "Media label visibility.",
+                    "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
                     "type": [
                         "string",
                         "null"
@@ -44594,21 +44611,21 @@
                     ]
                 },
                 "media_source_record_type": {
-                    "description": "Media source record type.",
+                    "description": "Original source category, such as an MGI image class or ZFIN image form, retained without forcing equivalence to another MOD category.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_source_release": {
-                    "description": "Media source release.",
+                    "description": "Source release or snapshot identifier for this submitted record; not the Alliance schema version.",
                     "type": [
                         "string",
                         "null"
                     ]
                 },
                 "media_start_seconds": {
-                    "description": "Media start seconds.",
+                    "description": "Start time of the segment in its parent movie, in seconds from the start; optional when only a label is supplied.",
                     "minimum": 0,
                     "type": [
                         "number",
@@ -44616,7 +44633,7 @@
                     ]
                 },
                 "media_title": {
-                    "description": "Media title.",
+                    "description": "Source-supplied title of a scientific media record, distinct from a publication figure label.",
                     "type": [
                         "string",
                         "null"
