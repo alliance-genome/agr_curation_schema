@@ -25177,15 +25177,11 @@
                     ]
                 },
                 "media_figure_kind": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/MediaFigureKindEnum"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
-                    "description": "Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts."
+                    "description": "Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts. Proposed runtime vocabulary: Media Figure Kind.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "media_label_visibility": {
                     "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
@@ -25450,16 +25446,12 @@
                         "null"
                     ]
                 },
-                "media_figure_kind": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/MediaFigureKindEnum"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
-                    "description": "Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts."
+                "media_figure_kind_name": {
+                    "description": "Name of the Media Figure Kind VocabularyTerm. Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified parts. Proposed runtime vocabulary: Media Figure Kind.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "media_label_visibility": {
                     "description": "Source display intent for the label, e.g. public or curator_only. This applies to the label, not redistribution permission for the file.",
@@ -25607,7 +25599,7 @@
         },
         "File": {
             "additionalProperties": false,
-            "description": "Base file record. MediaFile adds source identity and file metadata without conflating file identity with scientific image identity.",
+            "description": "A dummy object.",
             "properties": {
                 "created_by": {
                     "description": "The individual that created the entity.",
@@ -38981,8 +38973,8 @@
                     "type": "string"
                 },
                 "media_attribution_role": {
-                    "$ref": "#/$defs/MediaAttributionRoleEnum",
-                    "description": "Role of the credited party in this media record, distinct from permission status."
+                    "description": "Role of the credited party in this media record, distinct from permission status. Proposed runtime vocabulary: Media Attribution Role.",
+                    "type": "string"
                 },
                 "media_attribution_statement": {
                     "description": "Original credit or acknowledgment wording accompanying this media and credited party.",
@@ -39082,9 +39074,9 @@
                     "description": "Source-supplied person, organization or acknowledgment text.",
                     "type": "string"
                 },
-                "media_attribution_role": {
-                    "$ref": "#/$defs/MediaAttributionRoleEnum",
-                    "description": "Role of the credited party in this media record, distinct from permission status."
+                "media_attribution_role_name": {
+                    "description": "Name of the Media Attribution Role VocabularyTerm. Role of the credited party in this media record, distinct from permission status. Proposed runtime vocabulary: Media Attribution Role.",
+                    "type": "string"
                 },
                 "media_attribution_statement": {
                     "description": "Original credit or acknowledgment wording accompanying this media and credited party.",
@@ -39119,25 +39111,12 @@
                 }
             },
             "required": [
-                "media_attribution_role",
+                "media_attribution_role_name",
                 "media_attribution_name",
                 "internal"
             ],
             "title": "MediaAttributionDTO",
             "type": "object"
-        },
-        "MediaAttributionRoleEnum": {
-            "description": "",
-            "enum": [
-                "creator",
-                "contributor",
-                "copyright_holder",
-                "publisher",
-                "source",
-                "acknowledgment"
-            ],
-            "title": "MediaAttributionRoleEnum",
-            "type": "string"
         },
         "MediaAvailabilityEnum": {
             "description": "",
@@ -39284,15 +39263,11 @@
                     "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
                 "media_collection_kind": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/MediaCollectionKindEnum"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
-                    "description": "Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries."
+                    "description": "Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries. Proposed runtime vocabulary: Media Collection Kind.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "media_collection_members": {
                     "description": "Media collection members.",
@@ -39544,16 +39519,12 @@
                     ],
                     "description": "Markup format of the supplied media caption; preserve source markup safely without treating it as executable HTML."
                 },
-                "media_collection_kind": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/MediaCollectionKindEnum"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
-                    "description": "Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries."
+                "media_collection_kind_name": {
+                    "description": "Name of the Media Collection Kind VocabularyTerm. Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries. Proposed runtime vocabulary: Media Collection Kind.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "media_collection_member_dtos": {
                     "description": "Media collection members dtos.",
@@ -39713,20 +39684,6 @@
             },
             "title": "MediaCollectionDTO",
             "type": "object"
-        },
-        "MediaCollectionKindEnum": {
-            "description": "",
-            "enum": [
-                "optical_series",
-                "time_series",
-                "image_series",
-                "expression_evidence_group",
-                "phenotype_evidence_group",
-                "gallery",
-                "other"
-            ],
-            "title": "MediaCollectionKindEnum",
-            "type": "string"
         },
         "MediaCollectionMember": {
             "additionalProperties": false,
@@ -40257,16 +40214,6 @@
             "title": "MediaDepictionContextDTO",
             "type": "object"
         },
-        "MediaDepictionRelationEnum": {
-            "description": "",
-            "enum": [
-                "depicts",
-                "illustrates",
-                "associated_with"
-            ],
-            "title": "MediaDepictionRelationEnum",
-            "type": "string"
-        },
         "MediaEntityAssociation": {
             "additionalProperties": false,
             "description": "A source-supported media-to-biological-entity or ontology-term depiction/illustration link. It is not evidence for a phenotype or expression result.",
@@ -40363,8 +40310,8 @@
                     ]
                 },
                 "media_depiction_relation": {
-                    "$ref": "#/$defs/MediaDepictionRelationEnum",
-                    "description": "Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation."
+                    "description": "Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation. Proposed runtime vocabulary: Media Depiction Relation.",
+                    "type": "string"
                 },
                 "media_subject": {
                     "$ref": "#/$defs/MediaObject",
@@ -40575,9 +40522,9 @@
                         "null"
                     ]
                 },
-                "media_depiction_relation": {
-                    "$ref": "#/$defs/MediaDepictionRelationEnum",
-                    "description": "Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation."
+                "media_depiction_relation_name": {
+                    "description": "Name of the Media Depiction Relation VocabularyTerm. Source-supported descriptive relationship to a biological entity or ontology term; none of these values asserts support for a phenotype/expression annotation. Proposed runtime vocabulary: Media Depiction Relation.",
+                    "type": "string"
                 },
                 "media_subject_identifier": {
                     "description": "Identifier resolving to MediaObject. Scientific media object described by this entity/term association.",
@@ -40633,7 +40580,7 @@
             },
             "required": [
                 "media_subject_identifier",
-                "media_depiction_relation",
+                "media_depiction_relation_name",
                 "data_provider_dto",
                 "internal"
             ],
@@ -40703,8 +40650,8 @@
                     ]
                 },
                 "media_evidence_role": {
-                    "$ref": "#/$defs/MediaEvidenceRoleEnum",
-                    "description": "Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation."
+                    "description": "Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation. Proposed runtime vocabulary: Media Evidence Role.",
+                    "type": "string"
                 },
                 "media_reference": {
                     "anyOf": [
@@ -40834,9 +40781,9 @@
                         "null"
                     ]
                 },
-                "media_evidence_role": {
-                    "$ref": "#/$defs/MediaEvidenceRoleEnum",
-                    "description": "Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation."
+                "media_evidence_role_name": {
+                    "description": "Name of the Media Evidence Role VocabularyTerm. Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate experiment-level media automatically to every annotation. Proposed runtime vocabulary: Media Evidence Role.",
+                    "type": "string"
                 },
                 "media_reference_curie": {
                     "description": "Reference CURIE supporting a text-only locator or provenance statement.",
@@ -40868,7 +40815,7 @@
                 }
             },
             "required": [
-                "media_evidence_role",
+                "media_evidence_role_name",
                 "internal"
             ],
             "then": {
@@ -40895,28 +40842,6 @@
             },
             "title": "MediaEvidenceDTO",
             "type": "object"
-        },
-        "MediaEvidenceRoleEnum": {
-            "description": "",
-            "enum": [
-                "supports_annotation",
-                "illustrates_experiment"
-            ],
-            "title": "MediaEvidenceRoleEnum",
-            "type": "string"
-        },
-        "MediaFigureKindEnum": {
-            "description": "",
-            "enum": [
-                "figure",
-                "table",
-                "supplementary_figure",
-                "supplementary_table",
-                "figure_part",
-                "other"
-            ],
-            "title": "MediaFigureKindEnum",
-            "type": "string"
         },
         "MediaFile": {
             "additionalProperties": false,
