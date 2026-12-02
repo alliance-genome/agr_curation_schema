@@ -45,13 +45,13 @@
             {
               "internal": false,
               "media_target_identifier": "MGI:EXAMPLE_PANE",
-              "media_evidence_role": "supports_annotation"
+              "media_evidence_role_name": "supports_annotation"
             },
             {
               "internal": false,
               "media_reference_curie": "PMID:123456",
               "media_evidence_locator": "fig.6, Table 4",
-              "media_evidence_role": "supports_annotation"
+              "media_evidence_role_name": "supports_annotation"
             }
           ]
         },
@@ -73,7 +73,7 @@
       "media_evidence_dtos": [
         {
           "internal": false,
-          "media_evidence_role": "supports_annotation"
+          "media_evidence_role_name": "supports_annotation"
         }
       ]
     }

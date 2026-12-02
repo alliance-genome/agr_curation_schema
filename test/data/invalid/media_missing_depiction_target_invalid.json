@@ -9,7 +9,7 @@
         "source_organization_abbreviation": "MGI"
       },
       "media_subject_identifier": "MGI:EXAMPLE_PANE",
-      "media_depiction_relation": "depicts"
+      "media_depiction_relation_name": "depicts"
     }
   ]
 }

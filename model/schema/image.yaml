@@ -1,95 +1,89 @@
 id: https://github.com/alliance-genome/agr_persistent_schema/src/schema/image.yaml
+
+name: image
+
 imports:
-- core
-- linkml:types
-- allele
-- reference
-- ontologyTerm
-- affectedGenomicModel
+  - core
+  - linkml:types
+  - allele
+  - reference
+  - ontologyTerm
+  - affectedGenomicModel
+
 prefixes:
-
   alliance: http://alliancegenome.org/
-
   linkml: https://w3id.org/linkml/
-
   PDBE: https://www.ebi.ac.uk/pdbe/entry/pdb/
-
   RCSB_PDB: https://www.rcsb.org/structure/
-
   WWPDB: https://www.rcsb.org/structure/
-
   gff: https://w3id.org/gff
-
   faldo: http://biohackathon.org/resource/faldo#
-
   biolink: https://w3id.org/biolink/vocab/
-
   NLMID: https://www.ncbi.nlm.nih.gov/nlmcatalog/?term=
-
   schema: http://schema.org/
-
   dct: http://purl.org/dc/terms/
-
   WIKIDATA_PROPERTY: 'https://www.wikidata.org/wiki/Property:'
-
   obograph: https://github.com/biodatamodels/obograph
+
 default_prefix: alliance
 default_range: string
+
 default_curi_maps:
-- obo_context
-- idot_context
-- semweb_context
-- monarch_context
+  - obo_context
+  - idot_context
+  - semweb_context
+  - monarch_context
+
 emit_prefixes:
-- rdf
-- rdfs
-- xsd
-- owl
+  - rdf
+  - rdfs
+  - xsd
+  - owl
+
 classes:
 
   Figure:
     is_a: MediaObject
     description: An entity representing a figure or table in a publication.
     slots:
-    - single_reference
-    - caption
-    - media_parent_figure
-    - media_figure_kind
+      - single_reference
+      - caption
+      - media_parent_figure
+      - media_figure_kind
     slot_usage:
       single_reference:
         required: true
 
+
   File:
     is_a: AuditedObject
-    description: >-
-      Base file record. MediaFile adds source identity and file metadata without conflating file identity
-      with scientific image identity.
-    slots: []
+    description: A dummy object.
+
 
   Image:
     is_a: MediaAsset
     description: The set of files and metadata that constitute an image.
     notes:
-    - >-
-      Existing fixed file slots remain for compatibility; new submissions use typed media_file_usage_dtos.
-      Do not duplicate the same assertion in both forms.
+      - >-
+        Existing fixed file slots remain for compatibility; new submissions use typed media_file_usage_dtos.
+        Do not duplicate the same assertion in both forms.
     slots:
-    - related_figure
-    - width
-    - height
-    - image_file
-    - image_medium_file
-    - image_thumbnail_file
-    - cropped_from
-    - image_x_origin
-    - image_y_origin
-    - video_still
-    - media_thumbnail_image
-    - media_coordinate_file
-    - media_coordinate_origin
-    - media_coordinate_index
-    - media_coordinate_unit
-    - media_coordinate_description
+      - related_figure
+      - width
+      - height
+      - image_file
+      - image_medium_file
+      - image_thumbnail_file
+      - cropped_from
+      - image_x_origin
+      - image_y_origin
+      - video_still
+      - media_thumbnail_image
+      - media_coordinate_file
+      - media_coordinate_origin
+      - media_coordinate_index
+      - media_coordinate_unit
+      - media_coordinate_description
     slot_usage:
       related_figure:
         required: false
@@ -110,27 +104,28 @@ classes:
       image_thumbnail_file:
         required: false
 
+
   ImagePane:
     is_a: MediaObject
     description: >-
       Part of an Image that is relevant to some annotation. An annotation may reference many panes of
       an Image.
     notes:
-    - >-
-      A named or unnamed region of one image; a missing rectangle does not imply whole_image. Coordinates
-      refer to an exact file version when known.
+      - >-
+        A named or unnamed region of one image; a missing rectangle does not imply whole_image. Coordinates
+        refer to an exact file version when known.
     slots:
-    - from_image
-    - width
-    - height
-    - image_x_origin
-    - image_y_origin
-    - media_region_scope
-    - media_coordinate_file
-    - media_coordinate_origin
-    - media_coordinate_index
-    - media_coordinate_unit
-    - media_coordinate_description
+      - from_image
+      - width
+      - height
+      - image_x_origin
+      - image_y_origin
+      - media_region_scope
+      - media_coordinate_file
+      - media_coordinate_origin
+      - media_coordinate_index
+      - media_coordinate_unit
+      - media_coordinate_description
     slot_usage:
       from_image:
         required: true
@@ -148,6 +143,7 @@ classes:
       height:
         required: false
 
+
   MediaObject:
     is_a: SubmittedObject
     description: >-
@@ -155,22 +151,23 @@ classes:
       mixed-species figures are allowed.
     abstract: true
     slots:
-    - label
-    - media_title
-    - media_description
-    - media_caption
-    - media_caption_format
-    - media_alt_text
-    - media_label_visibility
-    - media_source_release
-    - media_source_record_type
-    - secondary_identifiers
-    - references
-    - cross_references
-    - media_attributions
-    - media_rights
-    - media_source_contexts
-    - media_depiction_contexts
+      - label
+      - media_title
+      - media_description
+      - media_caption
+      - media_caption_format
+      - media_alt_text
+      - media_label_visibility
+      - media_source_release
+      - media_source_record_type
+      - secondary_identifiers
+      - references
+      - cross_references
+      - media_attributions
+      - media_rights
+      - media_source_contexts
+      - media_depiction_contexts
+
 
   MediaObjectDTO:
     is_a: SubmittedObjectDTO
@@ -179,22 +176,23 @@ classes:
       content hashes and Alliance-minted IDs.
     abstract: true
     slots:
-    - label
-    - media_title
-    - media_description
-    - media_caption
-    - media_caption_format
-    - media_alt_text
-    - media_label_visibility
-    - media_source_release
-    - media_source_record_type
-    - secondary_identifiers
-    - reference_curies
-    - cross_reference_dtos
-    - media_attribution_dtos
-    - media_rights_dtos
-    - media_source_context_dtos
-    - media_depiction_context_dtos
+      - label
+      - media_title
+      - media_description
+      - media_caption
+      - media_caption_format
+      - media_alt_text
+      - media_label_visibility
+      - media_source_release
+      - media_source_record_type
+      - secondary_identifiers
+      - reference_curies
+      - cross_reference_dtos
+      - media_attribution_dtos
+      - media_rights_dtos
+      - media_source_context_dtos
+      - media_depiction_context_dtos
+
 
   MediaAsset:
     is_a: MediaObject
@@ -202,88 +200,92 @@ classes:
       stubs.
     abstract: true
     slots:
-    - media_file_usages
-    - media_observation_method
-    - media_view
-    - media_orientation
-    - media_specimen_preparation
+      - media_file_usages
+      - media_observation_method
+      - media_view
+      - media_orientation
+      - media_specimen_preparation
+
 
   MediaAssetDTO:
     is_a: MediaObjectDTO
     description: Image/movie submission foundation; a stub need not have a file or dimensions.
     abstract: true
     slots:
-    - media_file_usage_dtos
-    - media_observation_method
-    - media_view
-    - media_orientation
-    - media_specimen_preparation
+      - media_file_usage_dtos
+      - media_observation_method
+      - media_view
+      - media_orientation
+      - media_specimen_preparation
+
 
   FigureDTO:
     is_a: MediaObjectDTO
     description: >-
       Publication figure, table or explicitly identified part. Do not invent a Figure for standalone media.
     slots:
-    - reference_curie
-    - caption
-    - media_parent_figure_identifier
-    - media_figure_kind
+      - reference_curie
+      - caption
+      - media_parent_figure_identifier
+      - media_figure_kind_name
     slot_usage:
       reference_curie:
         required: true
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   ImageDTO:
     is_a: MediaAssetDTO
     description: Image identity, including an MGI stub or an independently identified WormBase crop.
     slots:
-    - related_figure_identifier
-    - width
-    - height
-    - cropped_from_identifier
-    - image_x_origin
-    - image_y_origin
-    - video_still
-    - media_thumbnail_image_identifier
-    - media_coordinate_file_identifier
-    - media_coordinate_origin
-    - media_coordinate_index
-    - media_coordinate_unit
-    - media_coordinate_description
+      - related_figure_identifier
+      - width
+      - height
+      - cropped_from_identifier
+      - image_x_origin
+      - image_y_origin
+      - video_still
+      - media_thumbnail_image_identifier
+      - media_coordinate_file_identifier
+      - media_coordinate_origin
+      - media_coordinate_index
+      - media_coordinate_unit
+      - media_coordinate_description
     slot_usage:
       width:
         required: false
       height:
         required: false
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   Movie:
     is_a: MediaAsset
@@ -291,11 +293,12 @@ classes:
       A scientific moving-image identity, separate from its still poster and playback renditions. Shared
       poster alone does not establish movie identity.
     slots:
-    - related_figure
-    - media_poster_image
-    - media_duration_seconds
-    - media_frame_rate
-    - media_frame_count
+      - related_figure
+      - media_poster_image
+      - media_duration_seconds
+      - media_frame_rate
+      - media_frame_count
+
 
   MovieDTO:
     is_a: MediaAssetDTO
@@ -303,62 +306,64 @@ classes:
       A scientific moving-image identity, separate from its still poster and playback renditions. Shared
       poster alone does not establish movie identity.
     slots:
-    - related_figure_identifier
-    - media_poster_image_identifier
-    - media_duration_seconds
-    - media_frame_rate
-    - media_frame_count
+      - related_figure_identifier
+      - media_poster_image_identifier
+      - media_duration_seconds
+      - media_frame_rate
+      - media_frame_count
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   ImagePaneDTO:
     is_a: MediaObjectDTO
     description: Named or unnamed pane anchored to one image; file, rectangle and label are optional.
     slots:
-    - from_image_identifier
-    - width
-    - height
-    - image_x_origin
-    - image_y_origin
-    - media_region_scope
-    - media_coordinate_file_identifier
-    - media_coordinate_origin
-    - media_coordinate_index
-    - media_coordinate_unit
-    - media_coordinate_description
+      - from_image_identifier
+      - width
+      - height
+      - image_x_origin
+      - image_y_origin
+      - media_region_scope
+      - media_coordinate_file_identifier
+      - media_coordinate_origin
+      - media_coordinate_index
+      - media_coordinate_unit
+      - media_coordinate_description
     slot_usage:
       width:
         required: false
       height:
         required: false
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MovieSegment:
     is_a: MediaObject
@@ -366,10 +371,11 @@ classes:
       A labeled or time-bounded part of one movie. Unknown times remain absent; validate start <= end
       and bounds against the referenced movie.
     slots:
-    - media_from_movie
-    - media_start_seconds
-    - media_end_seconds
-    - media_frame_label
+      - media_from_movie
+      - media_start_seconds
+      - media_end_seconds
+      - media_frame_label
+
 
   MovieSegmentDTO:
     is_a: MediaObjectDTO
@@ -377,25 +383,26 @@ classes:
       A labeled or time-bounded part of one movie. Unknown times remain absent; validate start <= end
       and bounds against the referenced movie.
     slots:
-    - media_from_movie_identifier
-    - media_start_seconds
-    - media_end_seconds
-    - media_frame_label
+      - media_from_movie_identifier
+      - media_start_seconds
+      - media_end_seconds
+      - media_frame_label
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaCollection:
     is_a: MediaObject
@@ -403,8 +410,9 @@ classes:
       A source-defined grouping or series, not a replacement for member identities. Order/time/depth are
       recorded only when supplied.
     slots:
-    - media_collection_kind
-    - media_collection_members
+      - media_collection_kind
+      - media_collection_members
+
 
   MediaCollectionDTO:
     is_a: MediaObjectDTO
@@ -412,23 +420,24 @@ classes:
       A source-defined grouping or series, not a replacement for member identities. Order/time/depth are
       recorded only when supplied.
     slots:
-    - media_collection_kind
-    - media_collection_member_dtos
+      - media_collection_kind_name
+      - media_collection_member_dtos
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaFile:
     is_a: SubmittedObject
@@ -437,24 +446,25 @@ classes:
       A PIX ID belongs here. A locator may be absent for withheld/unavailable files. Legacy File remains
       unchanged for older fixed Image file slots.
     slots:
-    - media_file_name
-    - media_source_locator
-    - media_download_url
-    - media_landing_url
-    - media_mime_type
-    - media_file_format
-    - media_checksum
-    - media_checksum_algorithm
-    - media_file_version
-    - media_retrieved_at
-    - media_byte_size
-    - media_width
-    - media_height
-    - media_duration_seconds
-    - media_frame_rate
-    - media_frame_count
-    - media_availability
-    - media_rights
+      - media_file_name
+      - media_source_locator
+      - media_download_url
+      - media_landing_url
+      - media_mime_type
+      - media_file_format
+      - media_checksum
+      - media_checksum_algorithm
+      - media_file_version
+      - media_retrieved_at
+      - media_byte_size
+      - media_width
+      - media_height
+      - media_duration_seconds
+      - media_frame_rate
+      - media_frame_count
+      - media_availability
+      - media_rights
+
 
   MediaFileDTO:
     is_a: SubmittedObjectDTO
@@ -463,99 +473,106 @@ classes:
       A PIX ID belongs here. A locator may be absent for withheld/unavailable files. Legacy File remains
       unchanged for older fixed Image file slots.
     slots:
-    - media_file_name
-    - media_source_locator
-    - media_download_url
-    - media_landing_url
-    - media_mime_type
-    - media_file_format
-    - media_checksum
-    - media_checksum_algorithm
-    - media_file_version
-    - media_retrieved_at
-    - media_byte_size
-    - media_width
-    - media_height
-    - media_duration_seconds
-    - media_frame_rate
-    - media_frame_count
-    - media_availability
-    - media_rights_dtos
+      - media_file_name
+      - media_source_locator
+      - media_download_url
+      - media_landing_url
+      - media_mime_type
+      - media_file_format
+      - media_checksum
+      - media_checksum_algorithm
+      - media_file_version
+      - media_retrieved_at
+      - media_byte_size
+      - media_width
+      - media_height
+      - media_duration_seconds
+      - media_frame_rate
+      - media_frame_count
+      - media_availability
+      - media_rights_dtos
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaFileUsage:
     is_a: AuditedObject
     description: An owner-scoped file rendition and its role; roles do not create new scientific identities.
     slots:
-    - media_file
-    - media_file_role
+      - media_file
+      - media_file_role
+
 
   MediaFileUsageDTO:
     is_a: AuditedObjectDTO
     description: An owner-scoped file rendition and its role; roles do not create new scientific identities.
     slots:
-    - media_file_identifier
-    - media_file_role
+      - media_file_identifier
+      - media_file_role
+
 
   MediaCollectionMember:
     is_a: AuditedObject
     description: One member of a source-defined group, with optional order/time/depth; avoid invented
       ordering.
     slots:
-    - media_member
-    - media_sequence_index
-    - media_member_label
-    - media_time_seconds
-    - media_depth_position
-    - media_depth_unit
+      - media_member
+      - media_sequence_index
+      - media_member_label
+      - media_time_seconds
+      - media_depth_position
+      - media_depth_unit
+
 
   MediaCollectionMemberDTO:
     is_a: AuditedObjectDTO
     description: One member of a source-defined group, with optional order/time/depth; avoid invented
       ordering.
     slots:
-    - media_member_identifier
-    - media_sequence_index
-    - media_member_label
-    - media_time_seconds
-    - media_depth_position
-    - media_depth_unit
+      - media_member_identifier
+      - media_sequence_index
+      - media_member_label
+      - media_time_seconds
+      - media_depth_position
+      - media_depth_unit
+
 
   MediaAttribution:
     is_a: AuditedObject
     description: >-
       Credit distinct from permission. A creator or publisher attribution does not grant redistribution.
     slots:
-    - media_attribution_role
-    - media_attribution_name
-    - media_attribution_statement
-    - references
-    - media_attribution_identifier
+      - media_attribution_role
+      - media_attribution_name
+      - media_attribution_statement
+      - references
+      - media_attribution_identifier
+
 
   MediaAttributionDTO:
     is_a: AuditedObjectDTO
     description: >-
       Credit distinct from permission. A creator or publisher attribution does not grant redistribution.
     slots:
-    - media_attribution_role
-    - media_attribution_name
-    - media_attribution_statement
-    - reference_curies
-    - media_attribution_identifier
+      - media_attribution_role_name
+      - media_attribution_name
+      - media_attribution_statement
+      - reference_curies
+      - media_attribution_identifier
+
 
   MediaRights:
     is_a: AuditedObject
@@ -563,17 +580,18 @@ classes:
       Source-scoped permission or license statement. No permission is inferred from a site-wide license,
       missing value, credit or external link. Inheritance requires an explicit source-supported assertion.
     slots:
-    - media_permission_status
-    - media_permitted_uses
-    - media_permission_scope
-    - media_permission_grantee
-    - media_permission_date
-    - media_rights_statement
-    - media_license_identifier
-    - media_license_url
-    - media_license_source_identifier
-    - media_rights_inherited_from
-    - references
+      - media_permission_status
+      - media_permitted_uses
+      - media_permission_scope
+      - media_permission_grantee
+      - media_permission_date
+      - media_rights_statement
+      - media_license_identifier
+      - media_license_url
+      - media_license_source_identifier
+      - media_rights_inherited_from
+      - references
+
 
   MediaRightsDTO:
     is_a: AuditedObjectDTO
@@ -581,17 +599,18 @@ classes:
       Source-scoped permission or license statement. No permission is inferred from a site-wide license,
       missing value, credit or external link. Inheritance requires an explicit source-supported assertion.
     slots:
-    - media_permission_status
-    - media_permitted_uses
-    - media_permission_scope
-    - media_permission_grantee
-    - media_permission_date
-    - media_rights_statement
-    - media_license_identifier
-    - media_license_url
-    - media_license_source_identifier
-    - media_rights_inherited_from_identifier
-    - reference_curies
+      - media_permission_status
+      - media_permitted_uses
+      - media_permission_scope
+      - media_permission_grantee
+      - media_permission_date
+      - media_rights_statement
+      - media_license_identifier
+      - media_license_url
+      - media_license_source_identifier
+      - media_rights_inherited_from_identifier
+      - reference_curies
+
 
   MediaSourceContext:
     is_a: AuditedObject
@@ -599,11 +618,12 @@ classes:
       Traceability to a source experiment/analysis/record. Does not fabricate a direct phenotype annotation
       or infer an Alliance class. Prefer typed annotation/experiment media evidence when mapped.
     slots:
-    - media_context_record_type
-    - media_context_identifier
-    - media_context_relation
-    - media_context_description
-    - references
+      - media_context_record_type
+      - media_context_identifier
+      - media_context_relation
+      - media_context_description
+      - references
+
 
   MediaSourceContextDTO:
     is_a: AuditedObjectDTO
@@ -611,11 +631,12 @@ classes:
       Traceability to a source experiment/analysis/record. Does not fabricate a direct phenotype annotation
       or infer an Alliance class. Prefer typed annotation/experiment media evidence when mapped.
     slots:
-    - media_context_record_type
-    - media_context_identifier
-    - media_context_relation
-    - media_context_description
-    - reference_curies
+      - media_context_record_type
+      - media_context_identifier
+      - media_context_relation
+      - media_context_description
+      - reference_curies
+
 
   MediaEvidence:
     is_a: AuditedObject
@@ -623,28 +644,29 @@ classes:
       Owned evidence on an annotation or experiment. A typed media target OR a reference with a literal
       locator is required. Retain text such as fig.6, Table 4 without inventing a rectangle.
     slots:
-    - media_target
-    - media_reference
-    - media_evidence_locator
-    - media_evidence_role
+      - media_target
+      - media_reference
+      - media_evidence_locator
+      - media_evidence_role
     rules:
-    - postconditions:
-        any_of:
-        - slot_conditions:
-            media_target:
+      - postconditions:
+          any_of:
+            - slot_conditions:
+                media_target:
+                  required: true
+                  range: MediaObject
+            - slot_conditions:
+                media_reference:
+                  required: true
+                  range: Reference
+                media_evidence_locator:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: MediaObject
-        - slot_conditions:
-            media_reference:
-              required: true
-              range: Reference
-            media_evidence_locator:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaEvidenceDTO:
     is_a: AuditedObjectDTO
@@ -652,28 +674,29 @@ classes:
       Owned evidence on an annotation or experiment. A typed media target OR a reference with a literal
       locator is required. Retain text such as fig.6, Table 4 without inventing a rectangle.
     slots:
-    - media_target_identifier
-    - media_reference_curie
-    - media_evidence_locator
-    - media_evidence_role
+      - media_target_identifier
+      - media_reference_curie
+      - media_evidence_locator
+      - media_evidence_role_name
     rules:
-    - postconditions:
-        any_of:
-        - slot_conditions:
-            media_target_identifier:
+      - postconditions:
+          any_of:
+            - slot_conditions:
+                media_target_identifier:
+                  required: true
+                  range: string
+            - slot_conditions:
+                media_reference_curie:
+                  required: true
+                  range: string
+                media_evidence_locator:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            media_reference_curie:
-              required: true
-              range: string
-            media_evidence_locator:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaEntityAssociation:
     is_a: SubmittedObject
@@ -681,26 +704,27 @@ classes:
       A source-supported media-to-biological-entity or ontology-term depiction/illustration link. It is
       not evidence for a phenotype or expression result.
     slots:
-    - media_subject
-    - media_depicted_entity
-    - media_depicted_term
-    - media_depiction_relation
-    - references
+      - media_subject
+      - media_depicted_entity
+      - media_depicted_term
+      - media_depiction_relation
+      - references
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            media_depicted_entity:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                media_depicted_entity:
+                  required: true
+                  range: BiologicalEntity
+            - slot_conditions:
+                media_depicted_term:
+                  required: true
+                  range: OntologyTerm
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: BiologicalEntity
-        - slot_conditions:
-            media_depicted_term:
-              required: true
-              range: OntologyTerm
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaEntityAssociationDTO:
     is_a: SubmittedObjectDTO
@@ -708,40 +732,41 @@ classes:
       A source-supported media-to-biological-entity or ontology-term depiction/illustration link. It is
       not evidence for a phenotype or expression result.
     slots:
-    - media_subject_identifier
-    - media_depicted_entity_identifier
-    - media_depicted_term_curie
-    - media_depiction_relation
-    - reference_curies
+      - media_subject_identifier
+      - media_depicted_entity_identifier
+      - media_depicted_term_curie
+      - media_depiction_relation_name
+      - reference_curies
     rules:
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            primary_external_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                primary_external_id:
+                  required: true
+                  range: string
+            - slot_conditions:
+                mod_internal_id:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-        - slot_conditions:
-            mod_internal_id:
+      - postconditions:
+          exactly_one_of:
+            - slot_conditions:
+                media_depicted_entity_identifier:
+                  required: true
+                  range: string
+            - slot_conditions:
+                media_depicted_term_curie:
+                  required: true
+                  range: string
+        preconditions:
+          slot_conditions:
+            internal:
               required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
-    - postconditions:
-        exactly_one_of:
-        - slot_conditions:
-            media_depicted_entity_identifier:
-              required: true
-              range: string
-        - slot_conditions:
-            media_depicted_term_curie:
-              required: true
-              range: string
-      preconditions:
-        slot_conditions:
-          internal:
-            required: true
+
 
   MediaDepictionContext:
     is_a: AuditedObject
@@ -749,15 +774,16 @@ classes:
       One source-scoped description of depicted anatomy, developmental interval and taxon. No positive/negative
       biological assertion is inferred.
     slots:
-    - media_anatomy
-    - media_cellular_component
-    - media_stage_start
-    - media_stage_end
-    - media_taxon
-    - media_stage_text
-    - media_anatomy_text
-    - media_sex
-    - references
+      - media_anatomy
+      - media_cellular_component
+      - media_stage_start
+      - media_stage_end
+      - media_taxon
+      - media_stage_text
+      - media_anatomy_text
+      - media_sex
+      - references
+
 
   MediaDepictionContextDTO:
     is_a: AuditedObjectDTO
@@ -765,22 +791,21 @@ classes:
       One source-scoped description of depicted anatomy, developmental interval and taxon. No positive/negative
       biological assertion is inferred.
     slots:
-    - media_anatomy_curie
-    - media_cellular_component_curie
-    - media_stage_start_curie
-    - media_stage_end_curie
-    - media_taxon_curie
-    - media_stage_text
-    - media_anatomy_text
-    - media_sex
-    - reference_curies
-slots:
+      - media_anatomy_curie
+      - media_cellular_component_curie
+      - media_stage_start_curie
+      - media_stage_end_curie
+      - media_taxon_curie
+      - media_stage_text
+      - media_anatomy_text
+      - media_sex
+      - reference_curies
 
+slots:
   caption:
     description: Text describing the contents of a figure or table in a publication.
     domain: Figure
     range: string
-
   cropped_from:
     description: Larger Image from which this separately identified Image was cropped. No rectangle is
       required.
@@ -788,23 +813,19 @@ slots:
     range: Image
     required: false
     multivalued: false
-
   related_figures:
     description: Holds between an entity and a set of Figures.
     range: Figure
     multivalued: true
-
   related_figure:
     description: Publication figure associated with this Image or Movie; optional for standalone media.
     range: Figure
     multivalued: false
-
   from_image:
     description: Image containing this named or unnamed pane; required even when the image has no attached
       file.
     domain: ImagePane
     range: Image
-
   height:
     description: The height of the image (pixels).
     domain: Image
@@ -812,28 +833,24 @@ slots:
     required: true
     multivalued: false
     minimum_value: 1
-
   image_file:
     description: The file representing the full-sized version of this image.
     domain: Image
     range: File
     required: true
     multivalued: false
-
   image_medium_file:
     description: The file representing a medium-sized version of this image.
     domain: Image
     range: File
     required: true
     multivalued: false
-
   image_thumbnail_file:
     description: The file representing the thumbnail of this image.
     domain: Image
     range: File
     required: true
     multivalued: false
-
   image_x_origin:
     description: The x coordinate start point when specifying a spatial section within a larger image.
     notes: >-
@@ -842,7 +859,6 @@ slots:
     range: integer
     required: false
     multivalued: false
-
   image_y_origin:
     description: The y coordinate start point when specifying a spatial section within a larger image.
     notes: >-
@@ -851,21 +867,17 @@ slots:
     range: integer
     required: false
     multivalued: false
-
   images:
     singular_name: image
     description: Any associated image
     range: Image
-
   label:
     description: 'A short display name for the figure. For example: Figure 2, Figure 3B'
     range: string
-
   video_still:
     description: An image represents a video still.
     domain: Image
     range: boolean
-
   width:
     description: The width of the image (pixels).
     domain: Image
@@ -873,676 +885,563 @@ slots:
     required: true
     multivalued: false
     minimum_value: 1
-
   image_curie:
     range: string
     required: true
-
   media_title:
     description: Source-supplied title of a scientific media record, distinct from a publication figure
       label.
     range: string
-
   media_description:
     description: >-
       Source description of the scientific content or purpose, not a filename or inferred biological annotation.
     range: string
-
   media_caption:
     description: Caption or legend scoped to this media record. A crop can have its own panel-specific
       caption.
     range: string
-
   media_alt_text:
     description: Text alternative intended to describe the visible content to users who cannot view it.
     range: string
-
   media_source_release:
     description: >-
       Source release or snapshot identifier for this submitted record; not the Alliance schema version.
     range: string
-
   media_source_record_type:
     description: >-
       Original source category, such as an MGI image class or ZFIN image form, retained without forcing
       equivalence to another MOD category.
     range: string
-
   media_label_visibility:
     description: >-
       Source display intent for the label, e.g. public or curator_only. This applies to the label, not
       redistribution permission for the file.
     range: string
-
   media_context_record_type:
     description: >-
       Source object class, e.g. WormBase Expr_pattern or RNAi, or Xenbase analysis; not a guessed Alliance
       target class.
     range: string
     required: true
-
   media_context_identifier:
     description: >-
       Stable provider-qualified source record identifier. Retains experimental traceability when no corresponding
       Alliance class/identifier has been agreed.
     range: string
     required: true
-
   media_context_description:
     description: >-
       Source wording describing how this media relates to the referenced source experiment or analysis.
     range: string
-
   media_file_name:
     description: >-
       Filename supplied by the source, preserved independently of hosting URL and scientific identity.
     range: string
-
   media_source_locator:
     description: >-
       Original repository path or file-store locator when no public download URL is supplied. Not an embedded
       credential or access token.
     range: string
-
   media_mime_type:
     description: Source-reported MIME media type, such as image/jpeg or video/mp4.
     range: string
-
   media_file_format:
     description: >-
       Original file/container format designation where MIME type alone is insufficient or unavailable.
     range: string
-
   media_checksum:
     description: >-
       Digest of the exact file bytes, paired with media_checksum_algorithm. Do not infer a digest without
       reading the file.
     range: string
-
   media_checksum_algorithm:
     description: >-
       Algorithm used to compute media_checksum, e.g. SHA-256; required by the submission contract when
       a checksum is supplied.
     range: string
-
   media_file_version:
     description: >-
       Source-supplied version of this file. Omit for unversioned replace-in-place resources rather than
       invent a source revision.
     range: string
-
   media_coordinate_description:
     description: >-
       Source explanation of spatial coordinate conventions, transforms or unresolved frame details. Does
       not establish a transformation that was not performed.
     range: string
-
   media_frame_label:
     description: Original label identifying a movie frame or segment when exact numeric bounds are unavailable.
     range: string
-
   media_rights_statement:
     description: >-
       Original copyright/license/permission statement, retained even when structured interpretation is
       incomplete.
     range: string
-
   media_license_identifier:
     description: >-
       Source-supplied license identifier, such as a Creative Commons designation; do not infer it from
       the hosting site.
     range: string
-
   media_permission_scope:
     description: >-
       Original wording defining the limits of a permission, including territory, purpose, media or other
       restrictions.
     range: string
-
   media_permission_grantee:
     description: >-
       Party to whom permission was granted; permission to a MOD does not automatically grant permission
       to Alliance.
     range: string
-
   media_attribution_name:
     description: Source-supplied person, organization or acknowledgment text.
     range: string
     required: true
-
   media_attribution_statement:
     description: Original credit or acknowledgment wording accompanying this media and credited party.
     range: string
-
   media_evidence_locator:
     description: >-
       Literal source figure/table/panel locator, e.g. fig.6, Table 4. It need not identify one rectangle
       or one separately modeled Figure.
     range: string
-
   media_member_label:
     description: Source label for this member within the collection, distinct from the member record title.
     range: string
-
   media_observation_method:
     description: >-
       Source method describing how this image/movie was acquired, e.g. microscopy technique; it is not
       the biological assay result.
     range: string
-
   media_view:
     description: >-
       Source anatomical or specimen view, e.g. dorsal view; retain wording until a shared vocabulary mapping
       is approved.
     range: string
-
   media_orientation:
     description: Source orientation of the depicted specimen or image, not a pixel coordinate-origin convention.
     range: string
-
   media_specimen_preparation:
     description: >-
       Source preparation descriptor, such as whole-mount, live or section; not a nucleic-acid probe preparation
       record.
     range: string
-
   media_license_source_identifier:
     description: Identifier of the source permission record or other evidence supporting this rights statement.
     range: string
-
   media_download_url:
     description: >-
       Direct URL to the file bytes, when supplied and appropriate; not an interactive viewer or collection
       page.
     range: uri
-
   media_landing_url:
     description: >-
       URL of a viewer, source record or collection landing page; does not assert that it serves file bytes.
     range: uri
-
   media_license_url:
     description: URL of the applicable license terms for this media/file, when explicitly supplied.
     range: uri
-
   media_retrieved_at:
     description: Timestamp when these file bytes or metadata were actually retrieved by the submitting
       provider.
     range: datetime
-
   media_permission_date:
     description: >-
       Timestamp of the source-recorded permission decision, if supplied; do not invent a time for a date-only
       statement.
     range: datetime
-
   media_width:
     description: Width in pixels of this exact file representation; omit when unknown.
     range: integer
     minimum_value: 1
-
   media_height:
     description: Height in pixels of this exact file representation; omit when unknown.
     range: integer
     minimum_value: 1
-
   media_frame_count:
     description: Number of frames in the movie or exact playback file, when supplied.
     range: integer
     minimum_value: 1
-
   media_byte_size:
     description: Size of the file in bytes, when measured or supplied; zero is not a synonym for unknown.
     range: integer
     minimum_value: 0
-
   media_sequence_index:
     description: >-
       Zero-based presentation order assigned from an explicit source ordering, not database retrieval
       order.
     range: integer
     minimum_value: 0
-
   media_duration_seconds:
     description: >-
       Duration of the movie or exact playback file in seconds, retaining the scope on which it is recorded.
     range: double
     minimum_value: 0
-
   media_start_seconds:
     description: >-
       Start time of the segment in its parent movie, in seconds from the start; optional when only a label
       is supplied.
     range: double
     minimum_value: 0
-
   media_end_seconds:
     description: >-
       End time of the segment in its parent movie, in seconds; must not precede the start or exceed known
       duration.
     range: double
     minimum_value: 0
-
   media_time_seconds:
     description: >-
       Time coordinate of a collection member in seconds relative to the source series origin; retain a
       nonnumeric source label separately when needed.
     range: double
     minimum_value: 0
-
   media_depth_position:
     description: >-
       Source depth/plane position of this collection member; retain its unit and do not infer spacing
       from order.
     range: double
-
   media_frame_rate:
     description: Source-reported frames per second; omit if unknown or not meaningfully constant.
     range: double
     minimum_value: 0
-
   media_depth_unit:
     description: >-
       Source-supplied unit for media_depth_position, such as micrometre or plane index; no unit conversion
       is implied.
     range: string
-
   media_caption_format:
     description: >-
       Markup format of the supplied media caption; preserve source markup safely without treating it as
       executable HTML.
     range: MediaCaptionFormatEnum
-
   media_figure_kind:
     description: >-
       Publication object kind, distinguishing figures, tables, supplementary items and explicitly identified
-      parts.
-    range: MediaFigureKindEnum
-
+      parts. Proposed runtime vocabulary: Media Figure Kind.
+    range: VocabularyTerm
   media_collection_kind:
     description: >-
       Source meaning of this grouping, distinguishing evidence groups from optical/time series and galleries.
-    range: MediaCollectionKindEnum
-
+      Proposed runtime vocabulary: Media Collection Kind.
+    range: VocabularyTerm
   media_region_scope:
     description: >-
       Whether the pane explicitly covers the whole image, a region, or an unspecified scope. Missing geometry
       alone cannot determine this value.
     range: MediaRegionScopeEnum
-
   media_availability:
     description: >-
       Source-reported access/availability state of the file; this does not independently grant permission
       to display it.
     range: MediaAvailabilityEnum
-
   media_file_role:
     description: >-
       Role of this file rendition for its owning Image or Movie. Preserve the source distinction between
       original, standard, supplemental and generated sizes.
     range: MediaFileRoleEnum
     required: true
-
   media_coordinate_origin:
     description: >-
       Corner from which source spatial coordinates are measured. Unknown must not default to bottom-left
       or top-left.
     range: MediaCoordinateOriginEnum
-
   media_coordinate_index:
     description: Whether source pixel positions are zero- or one-based; no convention is inferred.
     range: MediaCoordinateIndexEnum
-
   media_coordinate_unit:
     description: >-
       Units of source spatial coordinates: pixels or source_native with its convention described. Fractional
       geometry requires a future richer representation, not rounding into integer pixels.
     range: MediaCoordinateUnitEnum
-
   media_permission_status:
     description: >-
       Explicit source status of permission under the recorded grantee/scope. Missing permission is unknown,
       never presumed permitted.
     range: MediaPermissionStatusEnum
-
   media_permitted_uses:
     description: >-
       Uses explicitly covered by this permission statement, not inferred from a credit or website license.
     range: MediaPermittedUseEnum
     multivalued: true
-
   media_attribution_role:
-    description: Role of the credited party in this media record, distinct from permission status.
-    range: MediaAttributionRoleEnum
+    description: >-
+      Role of the credited party in this media record, distinct from permission status. Proposed runtime
+      vocabulary: Media Attribution Role.
+    range: VocabularyTerm
     required: true
-
   media_depiction_relation:
     description: >-
       Source-supported descriptive relationship to a biological entity or ontology term; none of these
-      values asserts support for a phenotype/expression annotation.
-    range: MediaDepictionRelationEnum
+      values asserts support for a phenotype/expression annotation. Proposed runtime vocabulary: Media
+      Depiction Relation.
+    range: VocabularyTerm
     required: true
-
   media_evidence_role:
     description: >-
       Whether this entry supports the owning annotation or illustrates the owning experiment; do not propagate
-      experiment-level media automatically to every annotation.
-    range: MediaEvidenceRoleEnum
+      experiment-level media automatically to every annotation. Proposed runtime vocabulary: Media Evidence
+      Role.
+    range: VocabularyTerm
     required: true
-
   media_context_relation:
     description: >-
       Relationship of this media to the source experiment/analysis record. A source RNAi link is not a
       direct phenotype association.
     range: MediaContextRelationEnum
     required: true
-
   media_parent_figure:
     description: >-
       Containing publication Figure for an explicitly modeled figure part; must not create a hierarchy
       cycle.
     range: Figure
-
   media_parent_figure_identifier:
     description: >-
       Identifier resolving to Figure. Containing publication Figure for an explicitly modeled figure part;
       must not create a hierarchy cycle.
     range: string
-
   media_thumbnail_image:
     description: >-
       Independently source-identified thumbnail Image. Generated thumbnails without their own scientific
       identity belong in file usages.
     range: Image
-
   media_thumbnail_image_identifier:
     description: >-
       Identifier resolving to Image. Independently source-identified thumbnail Image. Generated thumbnails
       without their own scientific identity belong in file usages.
     range: string
-
   media_poster_image:
     description: >-
       Still Image used as a movie poster/preview; shared poster identity alone does not establish identical
       movie content.
     range: Image
-
   media_poster_image_identifier:
     description: >-
       Identifier resolving to Image. Still Image used as a movie poster/preview; shared poster identity
       alone does not establish identical movie content.
     range: string
-
   media_from_movie:
     description: Parent Movie of this segment; must resolve to a Movie, not its poster Image.
     range: Movie
     required: true
-
   media_from_movie_identifier:
     description: >-
       Identifier resolving to Movie. Parent Movie of this segment; must resolve to a Movie, not its poster
       Image.
     range: string
     required: true
-
   media_coordinate_file:
     description: >-
       Exact MediaFile version against which coordinates were recorded. Replacing pixels does not preserve
       old geometry.
     range: MediaFile
-
   media_coordinate_file_identifier:
     description: >-
       Identifier resolving to MediaFile. Exact MediaFile version against which coordinates were recorded.
       Replacing pixels does not preserve old geometry.
     range: string
-
   media_file:
     description: MediaFile used in this rendition; role is supplied separately on MediaFileUsage.
     range: MediaFile
     required: true
-
   media_file_identifier:
     description: >-
       Identifier resolving to MediaFile. MediaFile used in this rendition; role is supplied separately
       on MediaFileUsage.
     range: string
     required: true
-
   media_member:
     description: >-
       Scientific MediaObject included in this source-defined collection; preserve member identity and
       avoid membership cycles.
     range: MediaObject
     required: true
-
   media_member_identifier:
     description: >-
       Identifier resolving to MediaObject. Scientific MediaObject included in this source-defined collection;
       preserve member identity and avoid membership cycles.
     range: string
     required: true
-
   media_subject:
     description: Scientific media object described by this entity/term association.
     range: MediaObject
     required: true
-
   media_subject_identifier:
     description: >-
       Identifier resolving to MediaObject. Scientific media object described by this entity/term association.
     range: string
     required: true
-
   media_target:
     description: >-
       Exact scientific media object or region/group supporting this annotation/experiment; must resolve
       to MediaObject.
     range: MediaObject
-
   media_target_identifier:
     description: >-
       Identifier resolving to MediaObject. Exact scientific media object or region/group supporting this
       annotation/experiment; must resolve to MediaObject.
     range: string
-
   media_depicted_entity:
     description: >-
       BiologicalEntity depicted or illustrated, such as a gene, allele, construct or genotype; distinct
       from an annotation target.
     range: BiologicalEntity
-
   media_depicted_entity_identifier:
     description: >-
       Identifier resolving to BiologicalEntity. BiologicalEntity depicted or illustrated, such as a gene,
       allele, construct or genotype; distinct from an annotation target.
     range: string
-
   media_depicted_term:
     description: >-
       Ontology term identifying depicted anatomy, stage or other descriptive concept; not automatically
       an annotation.
     range: OntologyTerm
-
   media_rights_inherited_from:
     description: >-
       Source media object whose permission explicitly applies to this record; do not infer inheritance
       from crop ancestry alone.
     range: MediaObject
-
   media_rights_inherited_from_identifier:
     description: >-
       Identifier resolving to MediaObject. Source media object whose permission explicitly applies to
       this record; do not infer inheritance from crop ancestry alone.
     range: string
-
   media_depicted_term_curie:
     description: CURIE resolving to the depicted ontology term.
     range: string
-
   media_reference_curie:
     description: Reference CURIE supporting a text-only locator or provenance statement.
     range: string
-
   media_reference:
     description: Media reference.
     range: Reference
-
   media_attributions:
     description: Media attributions.
     range: MediaAttribution
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_attribution_dtos:
     description: Media attributions dtos.
     range: MediaAttributionDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_rights:
     description: Media rights.
     range: MediaRights
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_rights_dtos:
     description: Media rights dtos.
     range: MediaRightsDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_source_contexts:
     description: Media source contexts.
     range: MediaSourceContext
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_source_context_dtos:
     description: Media source contexts dtos.
     range: MediaSourceContextDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_file_usages:
     description: Media file usages.
     range: MediaFileUsage
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_file_usage_dtos:
     description: Media file usages dtos.
     range: MediaFileUsageDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_collection_members:
     description: Media collection members.
     range: MediaCollectionMember
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_collection_member_dtos:
     description: Media collection members dtos.
     range: MediaCollectionMemberDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_evidence:
     description: Media evidence.
     range: MediaEvidence
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_evidence_dtos:
     description: Media evidence dtos.
     range: MediaEvidenceDTO
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_anatomy:
     description: >-
       Source-supplied depiction context, not an expression/phenotype assertion. Keep a source stage interval
       together.
     range: AnatomicalTerm
-
   media_anatomy_curie:
     description: CURIE for media_anatomy.
     range: string
-
   media_cellular_component:
     description: >-
       GO cellular-component term describing depicted context; restrict the selected GOTerm to the cellular_component
       aspect. Not an inferred localization annotation.
     range: GOTerm
-
   media_cellular_component_curie:
     description: CURIE for media_cellular_component.
     range: string
-
   media_stage_start:
     description: >-
       Source-supplied depiction context, not an expression/phenotype assertion. Keep a source stage interval
       together.
     range: StageTerm
-
   media_stage_start_curie:
     description: CURIE for media_stage_start.
     range: string
-
   media_stage_end:
     description: >-
       Source-supplied depiction context, not an expression/phenotype assertion. Keep a source stage interval
       together.
     range: StageTerm
-
   media_stage_end_curie:
     description: CURIE for media_stage_end.
     range: string
-
   media_taxon:
     description: >-
       Source-supplied depiction context, not an expression/phenotype assertion. Keep a source stage interval
       together.
     range: NCBITaxonTerm
-
   media_taxon_curie:
     description: CURIE for media_taxon.
     range: string
-
   media_stage_text:
     description: >-
       Original developmental stage or interval wording when no complete ontology mapping is available.
     range: string
-
   media_anatomy_text:
     description: Original description of depicted anatomy when a suitable ontology mapping is unavailable.
     range: string
-
   media_sex:
     description: >-
       Source-recorded sex of the depicted specimen or specimen group; absence does not imply a particular
       sex.
     range: string
-
   media_attribution_identifier:
     description: >-
       Source identifier of the credited person, laboratory or organization, when supplied; a name alone
       does not establish an Agent identity.
     range: string
-
   media_depiction_contexts:
     description: >-
       Grouped descriptive context of the depicted specimen; does not replace experimental annotations.
@@ -1550,7 +1449,6 @@ slots:
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   media_depiction_context_dtos:
     description: >-
       Grouped descriptive context of the depicted specimen; does not replace experimental annotations.
@@ -1558,26 +1456,54 @@ slots:
     multivalued: true
     inlined: true
     inlined_as_list: true
-
   related_figure_identifier:
     description: >-
       Identifier resolving to Figure. Publication figure associated with this Image or Movie; optional
       for standalone media.
     range: string
-
   cropped_from_identifier:
     description: >-
       Identifier resolving to Image. Larger Image from which this separately identified Image was cropped.
       No rectangle is required.
     range: string
-
   from_image_identifier:
     description: >-
       Identifier resolving to Image. Image containing this named or unnamed pane; required even when the
       image has no attached file.
     range: string
     required: true
-name: image
+  media_figure_kind_name:
+    description: >-
+      Name of the Media Figure Kind VocabularyTerm. Publication object kind, distinguishing figures, tables,
+      supplementary items and explicitly identified parts. Proposed runtime vocabulary: Media Figure Kind.
+    range: string
+  media_collection_kind_name:
+    description: >-
+      Name of the Media Collection Kind VocabularyTerm. Source meaning of this grouping, distinguishing
+      evidence groups from optical/time series and galleries. Proposed runtime vocabulary: Media Collection
+      Kind.
+    range: string
+  media_attribution_role_name:
+    description: >-
+      Name of the Media Attribution Role VocabularyTerm. Role of the credited party in this media record,
+      distinct from permission status. Proposed runtime vocabulary: Media Attribution Role.
+    range: string
+    required: true
+  media_evidence_role_name:
+    description: >-
+      Name of the Media Evidence Role VocabularyTerm. Whether this entry supports the owning annotation
+      or illustrates the owning experiment; do not propagate experiment-level media automatically to every
+      annotation. Proposed runtime vocabulary: Media Evidence Role.
+    range: string
+    required: true
+  media_depiction_relation_name:
+    description: >-
+      Name of the Media Depiction Relation VocabularyTerm. Source-supported descriptive relationship to
+      a biological entity or ontology term; none of these values asserts support for a phenotype/expression
+      annotation. Proposed runtime vocabulary: Media Depiction Relation.
+    range: string
+    required: true
+
 enums:
 
   MediaFileRoleEnum:
@@ -1599,15 +1525,6 @@ enums:
       withheld: {}
       external_only: {}
       unknown: {}
-
-  MediaFigureKindEnum:
-    permissible_values:
-      figure: {}
-      table: {}
-      supplementary_figure: {}
-      supplementary_table: {}
-      figure_part: {}
-      other: {}
 
   MediaRegionScopeEnum:
     permissible_values:
@@ -1634,16 +1551,6 @@ enums:
       pixel: {}
       source_native: {}
 
-  MediaCollectionKindEnum:
-    permissible_values:
-      optical_series: {}
-      time_series: {}
-      image_series: {}
-      expression_evidence_group: {}
-      phenotype_evidence_group: {}
-      gallery: {}
-      other: {}
-
   MediaPermissionStatusEnum:
     permissible_values:
       unknown: {}
@@ -1656,26 +1563,6 @@ enums:
       display: {}
       redistribute: {}
       modify: {}
-
-  MediaAttributionRoleEnum:
-    permissible_values:
-      creator: {}
-      contributor: {}
-      copyright_holder: {}
-      publisher: {}
-      source: {}
-      acknowledgment: {}
-
-  MediaDepictionRelationEnum:
-    permissible_values:
-      depicts: {}
-      illustrates: {}
-      associated_with: {}
-
-  MediaEvidenceRoleEnum:
-    permissible_values:
-      supports_annotation: {}
-      illustrates_experiment: {}
 
   MediaContextRelationEnum:
     permissible_values:

@@ -47,7 +47,7 @@
         {
           "internal": false,
           "media_target_identifier": "MGI:EXAMPLE_GROUP",
-          "media_evidence_role": "supports_annotation"
+          "media_evidence_role_name": "supports_annotation"
         }
       ]
     },

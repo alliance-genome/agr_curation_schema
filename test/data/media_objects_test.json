@@ -10,7 +10,7 @@
       },
       "reference_curie": "PMID:123456",
       "label": "Figure 2",
-      "media_figure_kind": "figure"
+      "media_figure_kind_name": "figure"
     }
   ],
   "image_ingest_set": [
@@ -49,8 +49,8 @@
       "media_attribution_dtos": [
         {
           "internal": false,
-          "media_attribution_role": "creator",
-          "media_attribution_name": "Illustrative contributor"
+          "media_attribution_name": "Illustrative contributor",
+          "media_attribution_role_name": "creator"
         }
       ],
       "media_source_context_dtos": [
@@ -181,7 +181,6 @@
         "internal": false,
         "source_organization_abbreviation": "MGI"
       },
-      "media_collection_kind": "expression_evidence_group",
       "media_collection_member_dtos": [
         {
           "internal": false,
@@ -193,7 +192,8 @@
           "media_member_identifier": "MGI:EXAMPLE_PANE",
           "media_sequence_index": 1
         }
-      ]
+      ],
+      "media_collection_kind_name": "expression_evidence_group"
     }
   ],
   "media_entity_association_ingest_set": [
@@ -206,7 +206,7 @@
       },
       "media_subject_identifier": "MGI:EXAMPLE_PANE",
       "media_depicted_entity_identifier": "MGI:EXAMPLE_ALLELE",
-      "media_depiction_relation": "depicts"
+      "media_depiction_relation_name": "depicts"
     },
     {
       "internal": false,
@@ -217,7 +217,7 @@
       },
       "media_subject_identifier": "MGI:EXAMPLE_CROP",
       "media_depicted_term_curie": "UBERON:0000955",
-      "media_depiction_relation": "depicts"
+      "media_depiction_relation_name": "depicts"
     }
   ]
 }

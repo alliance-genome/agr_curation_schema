@@ -108,6 +108,61 @@ Open decisions do not prevent this baseline proposal: MGI coordinate convention/
 
 The hierarchy changes are deliberate LinkML proposals: images/figures/panes need provider-qualified source identity, and image-to-figure optionality is needed for standalone ZFIN images and source stubs. No software-team approval or implementation is claimed. MediaEntityAssociation uses SubmittedObject to retain independently submitted provider-owned association identity; it does not inherit the existing generic Association relation contract. This choice is open to model review.
 
-Enums define the proposed exchange meanings for rendition roles, rights states, group kinds and evidence roles. They are not a claim that source vocabularies already agree. Free-text view/method/orientation/sex/depth-unit values preserve source wording pending shared vocabulary mapping. Anatomy and developmental ranges use AnatomicalTerm and StageTerm; cellular components use GOTerm with the cellular_component aspect constraint. General depicted terms remain OntologyTerm because their domain can vary.
+Enums retain the proposed exchange meanings for technical rendition roles, rights states, coordinate conventions and other fixed exchange states. Figure kinds, collection kinds, attribution roles and evidence/depiction relations instead use runtime VocabularyTerm fields with matching *_name DTO fields. Candidate lists below are starting proposals, not approved or closed vocabularies. Free-text view/method/orientation/sex/depth-unit values preserve source wording pending shared vocabulary mapping. Anatomy and developmental ranges use AnatomicalTerm and StageTerm; cellular components use GOTerm with the cellular_component aspect constraint. General depicted terms remain OntologyTerm because their domain can vary.
 
 DTO identity rules enforce one submitted identifier field structurally. Identifiers must also be nonempty, provider-qualified and resolvable under the source contract; null/blank identifiers, cycles, references and cross-field geometry need semantic validation. Shared SubmittedObject conventions are not changed for unrelated domains.
+
+
+## Extensible curation vocabularies
+
+These entity fields reference VocabularyTerm; their DTO counterparts submit one string name.
+Accepted term membership belongs to the corresponding vocabulary, not to a hardcoded JSON Schema enum.
+Free-text method/view/orientation/sex/unit fields continue to preserve source wording rather than claiming
+that cross-MOD term mappings have already been approved.
+
+| Entity field | DTO field | Proposed vocabulary |
+|---|---|---|
+| `media_figure_kind` | `media_figure_kind_name` | Media Figure Kind |
+| `media_collection_kind` | `media_collection_kind_name` | Media Collection Kind |
+| `media_attribution_role` | `media_attribution_role_name` | Media Attribution Role |
+| `media_evidence_role` | `media_evidence_role_name` | Media Evidence Role |
+| `media_depiction_relation` | `media_depiction_relation_name` | Media Depiction Relation |
+
+### Media Figure Kind — candidate terms
+
+- `figure`
+- `table`
+- `supplementary_figure`
+- `supplementary_table`
+- `figure_part`
+- `other`
+
+### Media Collection Kind — candidate terms
+
+- `optical_series`
+- `time_series`
+- `image_series`
+- `expression_evidence_group`
+- `phenotype_evidence_group`
+- `gallery`
+- `other`
+
+### Media Attribution Role — candidate terms
+
+- `creator`
+- `contributor`
+- `copyright_holder`
+- `publisher`
+- `source`
+- `acknowledgment`
+
+### Media Evidence Role — candidate terms
+
+- `supports_annotation`
+- `illustrates_experiment`
+
+### Media Depiction Relation — candidate terms
+
+- `depicts`
+- `illustrates`
+- `associated_with`

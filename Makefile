@@ -232,6 +232,8 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+	media_vocabulary_type_invalid \
+	media_vocabulary_entity_slot_invalid \
 	media_missing_identity_invalid \
 	media_duplicate_identity_invalid \
 	media_missing_provider_invalid \
