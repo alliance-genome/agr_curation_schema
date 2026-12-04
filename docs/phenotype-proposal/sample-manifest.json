@@ -13,7 +13,7 @@
     }
   },
   "RGD": {
-    "sha256": "6dcb6ae02877294ac89b1026c1a2f9e7bc61cb6bfa1c9a482b4f15dab34cd478",
+    "sha256": "8b412cc4f82dc3c97a2e47cfc370677c406085e234ca7d26977611769e823a96",
     "sets": {
       "phenotype_population_ingest_set": 2,
       "phenotype_experiment_ingest_set": 2,
@@ -24,7 +24,7 @@
     }
   },
   "SGD": {
-    "sha256": "8c04dceb4963c59f3a7d05b0ab9ccaa7fe87bbacdf2819ced761727c87951241",
+    "sha256": "b372db291f3d7e82c69f7fb88083ad6b51349c6787c3366897b81a6c90520795",
     "sets": {
       "phenotype_experiment_ingest_set": 23,
       "phenotype_gene_ingest_set": 23
@@ -38,7 +38,7 @@
     }
   },
   "XB": {
-    "sha256": "c4ed449f39c71afba8eda220a0beaf1e2c4c30c3e78252e05f8b5703f13848b0",
+    "sha256": "b1f67133cbfc3a64ea57dfd9cfb596d4164761269ba3892b1b93418b51251c7f",
     "sets": {
       "phenotype_experiment_ingest_set": 4,
       "phenotype_experiment_annotation_ingest_set": 4

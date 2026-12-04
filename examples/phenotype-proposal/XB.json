@@ -10,12 +10,10 @@
         "source_organization_abbreviation": "XB"
       },
       "reference_curie": "PMID:31883440",
-      "description": "Xla Wt + grem1",
       "treatment_dtos": [
         {
           "internal": false,
           "treatment_type_name": "experimental treatment",
-          "description": "grem1,blastomere,NF2",
           "application_method_curie": "XED:0000010",
           "application_site_curie": "XAO:0003016",
           "application_stage_dto": {
@@ -59,7 +57,8 @@
               "value_text": "0",
               "source_path": "db2inst1.cur_exp_tx.reagent_feature_type"
             }
-          ]
+          ],
+          "treatment_description": "grem1,blastomere,NF2"
         }
       ],
       "observation_stage_dto": {
@@ -118,7 +117,8 @@
           "value_text": "0",
           "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
         }
-      ]
+      ],
+      "experiment_description": "Xla Wt + grem1"
     },
     {
       "internal": false,
@@ -128,12 +128,10 @@
         "source_organization_abbreviation": "XB"
       },
       "reference_curie": "PMID:31883440",
-      "description": "Xla Wt + Mmu.grem1",
       "treatment_dtos": [
         {
           "internal": false,
           "treatment_type_name": "experimental treatment",
-          "description": "Tg(Mmu.grem1)@250pg,blastomere,NF2",
           "application_method_curie": "XED:0000010",
           "application_site_curie": "XAO:0003016",
           "application_stage_dto": {
@@ -190,7 +188,8 @@
               "value_text": "250 pg",
               "source_path": "db2inst1.cur_exp_tx.dose"
             }
-          ]
+          ],
+          "treatment_description": "Tg(Mmu.grem1)@250pg,blastomere,NF2"
         }
       ],
       "observation_stage_dto": {
@@ -249,7 +248,8 @@
           "value_text": "0",
           "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
         }
-      ]
+      ],
+      "experiment_description": "Xla Wt + Mmu.grem1"
     },
     {
       "internal": false,
@@ -259,12 +259,10 @@
         "source_organization_abbreviation": "XB"
       },
       "reference_curie": "PMID:16860542",
-      "description": "Xla Wt + nodal",
       "treatment_dtos": [
         {
           "internal": false,
           "treatment_type_name": "experimental treatment",
-          "description": "nodal.L@10pg,NF4",
           "application_method_curie": "XED:0000010",
           "application_site_curie": "XAO:0003016",
           "application_stage_dto": {
@@ -386,7 +384,8 @@
               "value_text": "1214",
               "source_path": "db2inst1.cur_exp_tx.target_feature_type"
             }
-          ]
+          ],
+          "treatment_description": "nodal.L@10pg,NF4"
         }
       ],
       "observation_stage_dto": {
@@ -445,7 +444,8 @@
           "value_text": "0",
           "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
         }
-      ]
+      ],
+      "experiment_description": "Xla Wt + nodal"
     },
     {
       "internal": false,
@@ -455,12 +455,10 @@
         "source_organization_abbreviation": "XB"
       },
       "reference_curie": "PMID:16860542",
-      "description": "Xla Wt + pou5f3.2",
       "treatment_dtos": [
         {
           "internal": false,
           "treatment_type_name": "experimental treatment",
-          "description": "pou5f3.2.L@400pg,NF4",
           "application_method_curie": "XED:0000010",
           "application_site_curie": "XAO:0003016",
           "application_stage_dto": {
@@ -582,7 +580,8 @@
               "value_text": "1214",
               "source_path": "db2inst1.cur_exp_tx.target_feature_type"
             }
-          ]
+          ],
+          "treatment_description": "pou5f3.2.L@400pg,NF4"
         }
       ],
       "observation_stage_dto": {
@@ -641,7 +640,8 @@
           "value_text": "0",
           "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
         }
-      ]
+      ],
+      "experiment_description": "Xla Wt + pou5f3.2"
     }
   ],
   "phenotype_experiment_annotation_ingest_set": [

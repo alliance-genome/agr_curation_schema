@@ -10,7 +10,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | `evidence_code_curies` | Synthetic test only |
 | `source_evidence_type` | MGI, RGD |
 | `source_evidence_identifier` | FB, MGI, RGD, SGD, WB, XB, ZFIN |
-| `attributed_to_identifiers` | Synthetic test only |
+| `attributed_to_curies` | Synthetic test only |
 | `with_from_identifiers` | Synthetic test only |
 | `evidence_text` | Synthetic test only |
 | `figure_identifiers` | ZFIN |
@@ -28,7 +28,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | DTO field | Sample coverage |
 |---|---|
 | `role_name` | MGI |
-| `agent_identifier` | No selected source example; source conversion still to test |
+| `agent_curie` | No selected source example; source conversion still to test |
 | `agent_name` | MGI |
 | `source_agent_identifier` | No selected source example; source conversion still to test |
 | `phenotype_evidence_dtos` | No selected source example; source conversion still to test |
@@ -101,7 +101,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | `duration_lower_seconds` | RGD |
 | `duration_upper_seconds` | RGD |
 | `target_mapping_dtos` | No selected source example; source conversion still to test |
-| `description` | SGD, XB |
+| `treatment_description` | SGD, XB |
 | `phenotype_evidence_dtos` | No selected source example; source conversion still to test |
 | `source_property_dtos` | RGD, SGD, XB |
 ## PhenotypeDerivation
@@ -127,7 +127,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | `target_mapping_dtos` | WB |
 | `reference_curies` | WB |
 | `source_media_identifiers` | No selected source example; source conversion still to test |
-| `description` | No selected source example; source conversion still to test |
+| `perturbation_description` | No selected source example; source conversion still to test |
 | `agent_role_dtos` | No selected source example; source conversion still to test |
 | `source_record_identifiers` | WB |
 | `source_property_dtos` | No selected source example; source conversion still to test |
@@ -145,7 +145,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | `age_upper_days` | RGD |
 | `life_stage_text` | RGD |
 | `anatomical_source_curie` | No selected source example; source conversion still to test |
-| `description` | No selected source example; source conversion still to test |
+| `population_description` | No selected source example; source conversion still to test |
 | `source_record_identifiers` | No selected source example; source conversion still to test |
 | `source_property_dtos` | No selected source example; source conversion still to test |
 ## PhenotypeExperiment
@@ -165,7 +165,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 | `mutant_type_curie` | SGD |
 | `reporter_source_identifier` | No selected source example; source conversion still to test |
 | `observation_stage_dto` | XB, ZFIN |
-| `description` | RGD, XB |
+| `experiment_description` | RGD, XB |
 | `source_media_identifiers` | No selected source example; source conversion still to test |
 | `agent_role_dtos` | No selected source example; source conversion still to test |
 | `source_record_identifiers` | RGD, ZFIN |
@@ -225,8 +225,8 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 
 | DTO field | Sample coverage |
 |---|---|
-| `symbol` | RGD |
-| `name` | RGD |
+| `qtl_symbol` | RGD |
+| `qtl_full_name` | RGD |
 | `chromosome_label` | RGD |
 | `flanking_marker_identifiers` | RGD |
 | `peak_marker_identifier` | RGD |
@@ -241,7 +241,7 @@ The source samples are deliberately bounded. Presence in a sample demonstrates a
 
 | DTO field | Sample coverage |
 |---|---|
-| `phenotype_locus_subject_identifier` | RGD |
+| `locus_identifier` | RGD |
 
 ## Coverage limits
 

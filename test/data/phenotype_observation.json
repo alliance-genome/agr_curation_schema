@@ -114,7 +114,6 @@
           ]
         }
       ],
-      "description": "Moms and pups used in studies were fed Teklad",
       "source_record_identifiers": [
         "RGD:experiment:2754",
         "RGD:study:522"
@@ -125,7 +124,8 @@
           "property_name": "trait_ont_id",
           "value_text": "VT:0000197"
         }
-      ]
+      ],
+      "experiment_description": "Moms and pups used in studies were fed Teklad"
     },
     {
       "internal": false,
@@ -205,7 +205,6 @@
           ]
         }
       ],
-      "description": "Moms and pups used in studies were fed Teklad",
       "source_record_identifiers": [
         "RGD:experiment:2754",
         "RGD:study:522"
@@ -216,7 +215,8 @@
           "property_name": "trait_ont_id",
           "value_text": "VT:0000197"
         }
-      ]
+      ],
+      "experiment_description": "Moms and pups used in studies were fed Teklad"
     }
   ],
   "quantitative_phenotype_observation_ingest_set": [
@@ -393,8 +393,6 @@
         "source_organization_abbreviation": "RGD"
       },
       "taxon_curie": "NCBITaxon:10116",
-      "symbol": "Eae6",
-      "name": "Experimental allergic encephalomyelitis QTL 6",
       "chromosome_label": "1",
       "lod_score": 5.3,
       "flanking_marker_identifiers": [
@@ -408,7 +406,9 @@
       ],
       "source_record_identifiers": [
         "RGD:61326"
-      ]
+      ],
+      "qtl_symbol": "Eae6",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 6"
     },
     {
       "internal": false,
@@ -418,8 +418,6 @@
         "source_organization_abbreviation": "RGD"
       },
       "taxon_curie": "NCBITaxon:10116",
-      "symbol": "Eae7",
-      "name": "Experimental allergic encephalomyelitis QTL 7",
       "chromosome_label": "1",
       "lod_score": 5.6,
       "flanking_marker_identifiers": [
@@ -433,7 +431,9 @@
       ],
       "source_record_identifiers": [
         "RGD:61327"
-      ]
+      ],
+      "qtl_symbol": "Eae7",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 7"
     },
     {
       "internal": false,
@@ -443,8 +443,6 @@
         "source_organization_abbreviation": "RGD"
       },
       "taxon_curie": "NCBITaxon:10116",
-      "symbol": "Eae8",
-      "name": "Experimental allergic encephalomyelitis QTL 8",
       "chromosome_label": "19",
       "lod_score": 4,
       "flanking_marker_identifiers": [
@@ -457,7 +455,9 @@
       ],
       "source_record_identifiers": [
         "RGD:61328"
-      ]
+      ],
+      "qtl_symbol": "Eae8",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 8"
     }
   ],
   "phenotype_locus_annotation_ingest_set": [
@@ -470,7 +470,6 @@
       },
       "evidence_curie": "RGD:61031",
       "phenotype_relation_name": "has_phenotype",
-      "phenotype_locus_subject_identifier": "RGD:preview-qtl-61326",
       "phenotype_statement": "paresis",
       "phenotype_term_curies": [
         "MP:0000754"
@@ -481,7 +480,8 @@
           "reference_curie": "RGD:61031",
           "source_evidence_type": "QTM"
         }
-      ]
+      ],
+      "locus_identifier": "RGD:preview-qtl-61326"
     },
     {
       "internal": false,
@@ -492,7 +492,6 @@
       },
       "evidence_curie": "RGD:61031",
       "phenotype_relation_name": "has_phenotype",
-      "phenotype_locus_subject_identifier": "RGD:preview-qtl-61327",
       "phenotype_statement": "paresis",
       "phenotype_term_curies": [
         "MP:0000754"
@@ -503,7 +502,8 @@
           "reference_curie": "RGD:61031",
           "source_evidence_type": "QTM"
         }
-      ]
+      ],
+      "locus_identifier": "RGD:preview-qtl-61327"
     },
     {
       "internal": false,
@@ -514,7 +514,6 @@
       },
       "evidence_curie": "RGD:61031",
       "phenotype_relation_name": "has_phenotype",
-      "phenotype_locus_subject_identifier": "RGD:preview-qtl-61328",
       "phenotype_statement": "paresis",
       "phenotype_term_curies": [
         "MP:0000754"
@@ -525,7 +524,8 @@
           "reference_curie": "RGD:61031",
           "source_evidence_type": "QTM"
         }
-      ]
+      ],
+      "locus_identifier": "RGD:preview-qtl-61328"
     }
   ]
 }

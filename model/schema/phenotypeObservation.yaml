@@ -99,7 +99,7 @@ classes:
         description: Provider-qualified source evidence row key; it need not be a public stable ID.
         range: string
         pattern: \S
-      attributed_to_identifiers:
+      attributed_to_curies:
         description: Person credited as evidence by the source; not necessarily the submitter.
         range: string
         multivalued: true
@@ -134,7 +134,7 @@ classes:
             source_evidence_identifier:
               required: true
         - slot_conditions:
-            attributed_to_identifiers:
+            attributed_to_curies:
               required: true
         - slot_conditions:
             evidence_text:
@@ -253,7 +253,7 @@ classes:
         range: string
         required: true
         pattern: \S
-      agent_identifier:
+      agent_curie:
         description: Resolved person, laboratory or organization if available.
         range: string
         pattern: \S
@@ -279,7 +279,7 @@ classes:
       postconditions:
         any_of:
         - slot_conditions:
-            agent_identifier:
+            agent_curie:
               required: true
         - slot_conditions:
             agent_name:
@@ -831,7 +831,7 @@ classes:
         multivalued: true
         inlined: true
         inlined_as_list: true
-      description:
+      treatment_description:
         description: Source treatment description.
         range: string
         pattern: \S
@@ -868,7 +868,7 @@ classes:
             chemical:
               required: true
         - slot_conditions:
-            description:
+            treatment_description:
               required: true
 
   PhenotypeTreatmentDTO:
@@ -939,7 +939,7 @@ classes:
         multivalued: true
         inlined: true
         inlined_as_list: true
-      description:
+      treatment_description:
         description: Source treatment description.
         range: string
         pattern: \S
@@ -976,7 +976,7 @@ classes:
             chemical_curie:
               required: true
         - slot_conditions:
-            description:
+            treatment_description:
               required: true
 
   PhenotypeDerivation:
@@ -1130,7 +1130,7 @@ classes:
         range: string
         multivalued: true
         pattern: \S
-      description:
+      perturbation_description:
         description: Source perturbation description.
         range: string
         pattern: \S
@@ -1206,7 +1206,7 @@ classes:
         range: string
         multivalued: true
         pattern: \S
-      description:
+      perturbation_description:
         description: Source perturbation description.
         range: string
         pattern: \S
@@ -1287,7 +1287,7 @@ classes:
       anatomical_source:
         description: Tissue/cell source when available.
         range: OntologyTerm
-      description:
+      population_description:
         description: Source sample description.
         range: string
         pattern: \S
@@ -1352,7 +1352,7 @@ classes:
         description: Tissue/cell source when available.
         range: string
         pattern: \S
-      description:
+      population_description:
         description: Source sample description.
         range: string
         pattern: \S
@@ -1445,7 +1445,7 @@ classes:
           phenotype.
         range: TemporalContext
         inlined: true
-      description:
+      experiment_description:
         description: Original context or protocol description.
         range: string
         pattern: \S
@@ -1541,7 +1541,7 @@ classes:
           phenotype.
         range: TemporalContextDTO
         inlined: true
-      description:
+      experiment_description:
         description: Original context or protocol description.
         range: string
         pattern: \S
@@ -1846,12 +1846,12 @@ classes:
     description: A source-defined mapped quantitative trait locus. Marker bounds and linkage statistics are preserved
       without claiming a resolved causal gene or allele.
     attributes:
-      symbol:
+      qtl_symbol:
         description: Source QTL symbol.
         range: string
         required: true
         pattern: \S
-      name:
+      qtl_full_name:
         description: Source QTL name.
         range: string
         pattern: \S
@@ -1906,12 +1906,12 @@ classes:
     description: Submission form of QuantitativeTraitLocus. A source-defined mapped quantitative trait locus. Marker
       bounds and linkage statistics are preserved without claiming a resolved causal gene or allele.
     attributes:
-      symbol:
+      qtl_symbol:
         description: Source QTL symbol.
         range: string
         required: true
         pattern: \S
-      name:
+      qtl_full_name:
         description: Source QTL name.
         range: string
         pattern: \S
@@ -1981,21 +1981,17 @@ classes:
   LocusPhenotypeAnnotation:
     is_a: PhenotypeAnnotation
     description: Phenotype attributed to a mapped QTL, not to an invented causal allele.
-    attributes:
-      phenotype_locus_subject:
-        description: Mapped locus subject.
-        range: QuantitativeTraitLocus
-        required: true
     slot_usage:
       phenotype_annotation_subject:
-        required: false
+        range: QuantitativeTraitLocus
+        required: true
 
   LocusPhenotypeAnnotationDTO:
     is_a: PhenotypeAnnotationDTO
     description: Submission of a phenotype attributed to a mapped QTL.
     attributes:
-      phenotype_locus_subject_identifier:
-        description: Source locus identifier.
+      locus_identifier:
+        description: Identifier of the mapped quantitative trait locus.
         range: string
         required: true
         pattern: \S

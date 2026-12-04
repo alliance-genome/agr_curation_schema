@@ -20,7 +20,7 @@
             "ECO:0000314"
           ],
           "evidence_text": "Synthetic testing fixture only",
-          "attributed_to_identifiers": [
+          "attributed_to_curies": [
             "TEST:person-1"
           ],
           "with_from_identifiers": [

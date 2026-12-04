@@ -3055,14 +3055,6 @@
       "XB:/phenotype_experiment_ingest_set/2/treatment_dtos/0/source_property_dtos",
       "XB:/phenotype_experiment_ingest_set/3/treatment_dtos/0/source_property_dtos"
     ],
-    "PhenotypeExperimentDTO.description": [
-      "RGD:/phenotype_experiment_ingest_set/0/description",
-      "RGD:/phenotype_experiment_ingest_set/1/description",
-      "XB:/phenotype_experiment_ingest_set/0/description",
-      "XB:/phenotype_experiment_ingest_set/1/description",
-      "XB:/phenotype_experiment_ingest_set/2/description",
-      "XB:/phenotype_experiment_ingest_set/3/description"
-    ],
     "PhenotypeExperimentDTO.source_record_identifiers": [
       "RGD:/phenotype_experiment_ingest_set/0/source_record_identifiers",
       "RGD:/phenotype_experiment_ingest_set/1/source_record_identifiers",
@@ -3113,6 +3105,14 @@
       "ZFIN:/phenotype_experiment_ingest_set/5/source_property_dtos",
       "ZFIN:/phenotype_experiment_ingest_set/6/source_property_dtos",
       "ZFIN:/phenotype_experiment_ingest_set/7/source_property_dtos"
+    ],
+    "PhenotypeExperimentDTO.experiment_description": [
+      "RGD:/phenotype_experiment_ingest_set/0/experiment_description",
+      "RGD:/phenotype_experiment_ingest_set/1/experiment_description",
+      "XB:/phenotype_experiment_ingest_set/0/experiment_description",
+      "XB:/phenotype_experiment_ingest_set/1/experiment_description",
+      "XB:/phenotype_experiment_ingest_set/2/experiment_description",
+      "XB:/phenotype_experiment_ingest_set/3/experiment_description"
     ],
     "Ingest.quantitative_phenotype_observation_ingest_set": [
       "RGD:/quantitative_phenotype_observation_ingest_set"
@@ -3269,16 +3269,6 @@
       "RGD:/quantitative_trait_locus_ingest_set/1/taxon_curie",
       "RGD:/quantitative_trait_locus_ingest_set/2/taxon_curie"
     ],
-    "QuantitativeTraitLocusDTO.symbol": [
-      "RGD:/quantitative_trait_locus_ingest_set/0/symbol",
-      "RGD:/quantitative_trait_locus_ingest_set/1/symbol",
-      "RGD:/quantitative_trait_locus_ingest_set/2/symbol"
-    ],
-    "QuantitativeTraitLocusDTO.name": [
-      "RGD:/quantitative_trait_locus_ingest_set/0/name",
-      "RGD:/quantitative_trait_locus_ingest_set/1/name",
-      "RGD:/quantitative_trait_locus_ingest_set/2/name"
-    ],
     "QuantitativeTraitLocusDTO.chromosome_label": [
       "RGD:/quantitative_trait_locus_ingest_set/0/chromosome_label",
       "RGD:/quantitative_trait_locus_ingest_set/1/chromosome_label",
@@ -3308,6 +3298,16 @@
       "RGD:/quantitative_trait_locus_ingest_set/1/source_record_identifiers",
       "RGD:/quantitative_trait_locus_ingest_set/2/source_record_identifiers"
     ],
+    "QuantitativeTraitLocusDTO.qtl_symbol": [
+      "RGD:/quantitative_trait_locus_ingest_set/0/qtl_symbol",
+      "RGD:/quantitative_trait_locus_ingest_set/1/qtl_symbol",
+      "RGD:/quantitative_trait_locus_ingest_set/2/qtl_symbol"
+    ],
+    "QuantitativeTraitLocusDTO.qtl_full_name": [
+      "RGD:/quantitative_trait_locus_ingest_set/0/qtl_full_name",
+      "RGD:/quantitative_trait_locus_ingest_set/1/qtl_full_name",
+      "RGD:/quantitative_trait_locus_ingest_set/2/qtl_full_name"
+    ],
     "Ingest.phenotype_locus_annotation_ingest_set": [
       "RGD:/phenotype_locus_annotation_ingest_set"
     ],
@@ -3336,11 +3336,6 @@
       "RGD:/phenotype_locus_annotation_ingest_set/1/phenotype_relation_name",
       "RGD:/phenotype_locus_annotation_ingest_set/2/phenotype_relation_name"
     ],
-    "LocusPhenotypeAnnotationDTO.phenotype_locus_subject_identifier": [
-      "RGD:/phenotype_locus_annotation_ingest_set/0/phenotype_locus_subject_identifier",
-      "RGD:/phenotype_locus_annotation_ingest_set/1/phenotype_locus_subject_identifier",
-      "RGD:/phenotype_locus_annotation_ingest_set/2/phenotype_locus_subject_identifier"
-    ],
     "LocusPhenotypeAnnotationDTO.phenotype_statement": [
       "RGD:/phenotype_locus_annotation_ingest_set/0/phenotype_statement",
       "RGD:/phenotype_locus_annotation_ingest_set/1/phenotype_statement",
@@ -3355,6 +3350,11 @@
       "RGD:/phenotype_locus_annotation_ingest_set/0/phenotype_evidence_dtos",
       "RGD:/phenotype_locus_annotation_ingest_set/1/phenotype_evidence_dtos",
       "RGD:/phenotype_locus_annotation_ingest_set/2/phenotype_evidence_dtos"
+    ],
+    "LocusPhenotypeAnnotationDTO.locus_identifier": [
+      "RGD:/phenotype_locus_annotation_ingest_set/0/locus_identifier",
+      "RGD:/phenotype_locus_annotation_ingest_set/1/locus_identifier",
+      "RGD:/phenotype_locus_annotation_ingest_set/2/locus_identifier"
     ],
     "PhenotypeExperimentDTO.laboratory_strain_text": [
       "SGD:/phenotype_experiment_ingest_set/0/laboratory_strain_text",
@@ -3385,33 +3385,33 @@
       "SGD:/phenotype_experiment_ingest_set/21/mutant_type_curie",
       "SGD:/phenotype_experiment_ingest_set/22/mutant_type_curie"
     ],
-    "PhenotypeTreatmentDTO.description": [
-      "SGD:/phenotype_experiment_ingest_set/1/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/2/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/3/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/4/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/5/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/6/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/7/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/8/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/9/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/10/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/11/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/12/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/13/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/14/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/15/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/16/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/17/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/18/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/19/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/20/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/21/treatment_dtos/0/description",
-      "SGD:/phenotype_experiment_ingest_set/22/treatment_dtos/0/description",
-      "XB:/phenotype_experiment_ingest_set/0/treatment_dtos/0/description",
-      "XB:/phenotype_experiment_ingest_set/1/treatment_dtos/0/description",
-      "XB:/phenotype_experiment_ingest_set/2/treatment_dtos/0/description",
-      "XB:/phenotype_experiment_ingest_set/3/treatment_dtos/0/description"
+    "PhenotypeTreatmentDTO.treatment_description": [
+      "SGD:/phenotype_experiment_ingest_set/1/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/2/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/3/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/4/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/5/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/6/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/7/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/8/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/9/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/10/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/11/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/12/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/13/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/14/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/15/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/16/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/17/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/18/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/19/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/20/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/21/treatment_dtos/0/treatment_description",
+      "SGD:/phenotype_experiment_ingest_set/22/treatment_dtos/0/treatment_description",
+      "XB:/phenotype_experiment_ingest_set/0/treatment_dtos/0/treatment_description",
+      "XB:/phenotype_experiment_ingest_set/1/treatment_dtos/0/treatment_description",
+      "XB:/phenotype_experiment_ingest_set/2/treatment_dtos/0/treatment_description",
+      "XB:/phenotype_experiment_ingest_set/3/treatment_dtos/0/treatment_description"
     ],
     "GenePhenotypeAnnotationDTO.phenotype_experiment_identifier": [
       "SGD:/phenotype_gene_ingest_set/0/phenotype_experiment_identifier",
@@ -4282,8 +4282,8 @@
     "PhenotypeEvidenceDTO.evidence_text": [
       "TEST:/phenotype_gene_ingest_set/0/phenotype_evidence_dtos/0/evidence_text"
     ],
-    "PhenotypeEvidenceDTO.attributed_to_identifiers": [
-      "TEST:/phenotype_gene_ingest_set/0/phenotype_evidence_dtos/0/attributed_to_identifiers"
+    "PhenotypeEvidenceDTO.attributed_to_curies": [
+      "TEST:/phenotype_gene_ingest_set/0/phenotype_evidence_dtos/0/attributed_to_curies"
     ],
     "PhenotypeEvidenceDTO.with_from_identifiers": [
       "TEST:/phenotype_gene_ingest_set/0/phenotype_evidence_dtos/0/with_from_identifiers"

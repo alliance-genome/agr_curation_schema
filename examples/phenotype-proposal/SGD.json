@@ -46,7 +46,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "elevated temperature; 37; \u00b0C",
           "source_property_dtos": [
             {
               "internal": false,
@@ -90,7 +89,8 @@
               "value_text": "1",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "elevated temperature; 37; \u00b0C"
         }
       ],
       "source_property_dtos": [
@@ -128,7 +128,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "1,10-phenanthroline",
           "source_property_dtos": [
             {
               "internal": false,
@@ -160,7 +159,8 @@
               "value_text": "1",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "1,10-phenanthroline"
         }
       ],
       "source_property_dtos": [
@@ -193,7 +193,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "fluconazole",
           "source_property_dtos": [
             {
               "internal": false,
@@ -225,7 +224,8 @@
               "value_text": "2",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "fluconazole"
         }
       ],
       "source_property_dtos": [
@@ -258,7 +258,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "clotrimazole",
           "source_property_dtos": [
             {
               "internal": false,
@@ -290,7 +289,8 @@
               "value_text": "3",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "clotrimazole"
         }
       ],
       "source_property_dtos": [
@@ -323,7 +323,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "fenpropimorph",
           "source_property_dtos": [
             {
               "internal": false,
@@ -355,7 +354,8 @@
               "value_text": "4",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "fenpropimorph"
         }
       ],
       "source_property_dtos": [
@@ -388,7 +388,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "macrolide antibiotic; leucanicidin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -426,7 +425,8 @@
               "value_text": "5",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "macrolide antibiotic; leucanicidin"
         }
       ],
       "source_property_dtos": [
@@ -459,7 +459,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "hygrolidin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -491,7 +490,8 @@
               "value_text": "6",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "hygrolidin"
         }
       ],
       "source_property_dtos": [
@@ -524,7 +524,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "tubulozole",
           "source_property_dtos": [
             {
               "internal": false,
@@ -556,7 +555,8 @@
               "value_text": "7",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "tubulozole"
         }
       ],
       "source_property_dtos": [
@@ -589,7 +589,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "triazoles; cyproconazole analog",
           "source_property_dtos": [
             {
               "internal": false,
@@ -627,7 +626,8 @@
               "value_text": "8",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "triazoles; cyproconazole analog"
         }
       ],
       "source_property_dtos": [
@@ -660,7 +660,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "enniatin; enniatin derivative",
           "source_property_dtos": [
             {
               "internal": false,
@@ -698,7 +697,8 @@
               "value_text": "9",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "enniatin; enniatin derivative"
         }
       ],
       "source_property_dtos": [
@@ -731,7 +731,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "elaiophylin; azalomycin B",
           "source_property_dtos": [
             {
               "internal": false,
@@ -769,7 +768,8 @@
               "value_text": "10",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "elaiophylin; azalomycin B"
         }
       ],
       "source_property_dtos": [
@@ -802,7 +802,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "pramocaine",
           "source_property_dtos": [
             {
               "internal": false,
@@ -834,7 +833,8 @@
               "value_text": "11",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "pramocaine"
         }
       ],
       "source_property_dtos": [
@@ -867,7 +867,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "voriconazole",
           "source_property_dtos": [
             {
               "internal": false,
@@ -899,7 +898,8 @@
               "value_text": "12",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "voriconazole"
         }
       ],
       "source_property_dtos": [
@@ -932,7 +932,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "21-deoxyconcanamycin A",
           "source_property_dtos": [
             {
               "internal": false,
@@ -964,7 +963,8 @@
               "value_text": "13",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "21-deoxyconcanamycin A"
         }
       ],
       "source_property_dtos": [
@@ -997,7 +997,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "alborixin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1029,7 +1028,8 @@
               "value_text": "14",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "alborixin"
         }
       ],
       "source_property_dtos": [
@@ -1062,7 +1062,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "cleisthantin derivative",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1094,7 +1093,8 @@
               "value_text": "15",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "cleisthantin derivative"
         }
       ],
       "source_property_dtos": [
@@ -1127,7 +1127,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "concanamycin A",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1159,7 +1158,8 @@
               "value_text": "16",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "concanamycin A"
         }
       ],
       "source_property_dtos": [
@@ -1192,7 +1192,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "phleomycin D1",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1224,7 +1223,8 @@
               "value_text": "17",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "phleomycin D1"
         }
       ],
       "source_property_dtos": [
@@ -1257,7 +1257,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "nigericin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1289,7 +1288,8 @@
               "value_text": "18",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "nigericin"
         }
       ],
       "source_property_dtos": [
@@ -1322,7 +1322,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "nigericin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1354,7 +1353,8 @@
               "value_text": "19",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "nigericin"
         }
       ],
       "source_property_dtos": [
@@ -1387,7 +1387,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "ascomycin",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1419,7 +1418,8 @@
               "value_text": "20",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "ascomycin"
         }
       ],
       "source_property_dtos": [
@@ -1452,7 +1452,6 @@
         {
           "internal": false,
           "treatment_type_name": "environmental condition",
-          "description": "enniatin A1",
           "source_property_dtos": [
             {
               "internal": false,
@@ -1484,7 +1483,8 @@
               "value_text": "21",
               "source_path": "nex.phenotypeannotation_cond.group_id"
             }
-          ]
+          ],
+          "treatment_description": "enniatin A1"
         }
       ],
       "source_property_dtos": [

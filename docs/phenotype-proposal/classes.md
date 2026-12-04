@@ -12,7 +12,7 @@ Evidence attached to the containing assertion or detail. A source reference, cur
 | `evidence_codes` | `evidence_code_curies` | ECOTerm | optional list | ECO codes supplied by the source mapping; do not guess codes from assay labels. |
 | `source_evidence_type` | `source_evidence_type` | string | optional | Original evidence abbreviation or label, retained alongside any supplied ECO mapping. |
 | `source_evidence_identifier` | `source_evidence_identifier` | string | optional | Provider-qualified source evidence row key; it need not be a public stable ID. |
-| `attributed_to` | `attributed_to_identifiers` | Person | optional list | Person credited as evidence by the source; not necessarily the submitter. |
+| `attributed_to` | `attributed_to_curies` | Person | optional list | Person credited as evidence by the source; not necessarily the submitter. |
 | `with_from_identifiers` | `with_from_identifiers` | string | optional list | Original identifiers supporting the assertion; resolve their roles rather than replacing them with an unqualified gene list. |
 | `evidence_text` | `evidence_text` | string | optional | Original evidence statement or a clearly labeled interpretation provenance. |
 | `figure_identifiers` | `figure_identifiers` | string | optional list | Source figure/panel identifiers actually linked to this assertion. Do not infer annotation support from an experiment-level movie. |
@@ -34,7 +34,7 @@ A role-qualified agent or source-named center/resource. MGI phenotyping and inte
 | Entity field | DTO field | Range | Cardinality | Meaning |
 |---|---|---|---|---|
 | `role` | `role_name` | VocabularyTerm | required | Term from phenotype agent roles. |
-| `agent` | `agent_identifier` | Agent | optional | Resolved person, laboratory or organization if available. |
+| `agent` | `agent_curie` | Agent | optional | Resolved person, laboratory or organization if available. |
 | `agent_name` | `agent_name` | string | optional | Original name when no resolvable Agent identity is available. |
 | `source_agent_identifier` | `source_agent_identifier` | string | optional | Original identifier even when not a local Agent reference. |
 | `phenotype_evidence` | `phenotype_evidence_dtos` | PhenotypeEvidence | optional list | Evidence scoped to this record or owned detail; it is not automatically support for sibling details. |
@@ -117,7 +117,7 @@ A scoped treatment or reagent application, retaining application stage, location
 | `duration_lower_seconds` | `duration_lower_seconds` | double | optional | Lower reported duration in seconds. |
 | `duration_upper_seconds` | `duration_upper_seconds` | double | optional | Upper reported duration in seconds. |
 | `target_mappings` | `target_mapping_dtos` | PhenotypeTargetMapping | optional list | Targets of this application, with their source/inference roles. |
-| `description` | `description` | string | optional | Source treatment description. |
+| `treatment_description` | `treatment_description` | string | optional | Source treatment description. |
 | `phenotype_evidence` | `phenotype_evidence_dtos` | PhenotypeEvidence | optional list | Evidence scoped to this record or owned detail; it is not automatically support for sibling details. |
 | `source_properties` | `source_property_dtos` | PhenotypeSourceProperty | optional list | Exact source fields whose normalized mapping is incomplete or whose original wording must be retained. Not a replacement for available structured fields. |
 ## PhenotypeDerivation
@@ -147,7 +147,7 @@ A separately identified experimental perturbation such as a WormBase RNAi record
 | `target_mappings` | `target_mapping_dtos` | PhenotypeTargetMapping | optional list | Explicit or inferred targets; not the phenotype subject. |
 | `references` | `reference_curies` | Reference | optional list | References attached to the perturbation record. |
 | `source_media_identifiers` | `source_media_identifiers` | string | optional list | Experiment/perturbation-level movies or other media; do not copy to every phenotype as direct evidence. |
-| `description` | `description` | string | optional | Source perturbation description. |
+| `perturbation_description` | `perturbation_description` | string | optional | Source perturbation description. |
 | `agent_roles` | `agent_role_dtos` | PhenotypeAgentRole | optional list | People, laboratories, centers and resources in distinct roles. |
 | `source_record_identifiers` | `source_record_identifiers` | string | optional list | Provider-qualified internal source keys retained for traceability; not claims of stable public annotation IDs. |
 | `source_properties` | `source_property_dtos` | PhenotypeSourceProperty | optional list | Exact source fields whose normalized mapping is incomplete or whose original wording must be retained. Not a replacement for available structured fields. |
@@ -167,7 +167,7 @@ A separately identified study cohort or sample, such as an RGD PhenoMiner sample
 | `age_upper_days` | `age_upper_days` | double | optional | Upper age in days from birth. |
 | `life_stage_text` | `life_stage_text` | string | optional | Source life stage label. |
 | `anatomical_source` | `anatomical_source_curie` | OntologyTerm | optional | Tissue/cell source when available. |
-| `description` | `description` | string | optional | Source sample description. |
+| `population_description` | `population_description` | string | optional | Source sample description. |
 | `source_record_identifiers` | `source_record_identifiers` | string | optional list | Provider-qualified internal source keys retained for traceability; not claims of stable public annotation IDs. |
 | `source_properties` | `source_property_dtos` | PhenotypeSourceProperty | optional list | Exact source fields whose normalized mapping is incomplete or whose original wording must be retained. Not a replacement for available structured fields. |
 ## PhenotypeExperiment
@@ -189,7 +189,7 @@ Paper-scoped or source-identified phenotype observation context. It can referenc
 | `mutant_type` | `mutant_type_curie` | OntologyTerm | optional | Source mutant-category term, such as an APO category. |
 | `reporter_source_identifier` | `reporter_source_identifier` | string | optional | Original source reporter identifier; not automatically a gene or reagent ID. |
 | `observation_stage` | `observation_stage_dto` | TemporalContext | optional | Stage/age interval at observation, distinct from treatment timing or a stage affected by the phenotype. |
-| `description` | `description` | string | optional | Original context or protocol description. |
+| `experiment_description` | `experiment_description` | string | optional | Original context or protocol description. |
 | `source_media_identifiers` | `source_media_identifiers` | string | optional list | Source figures/panels/movies linked to this context. |
 | `agent_roles` | `agent_role_dtos` | PhenotypeAgentRole | optional list | People, laboratories, centers and resources in distinct roles. |
 | `source_record_identifiers` | `source_record_identifiers` | string | optional list | Provider-qualified internal source keys retained for traceability; not claims of stable public annotation IDs. |
@@ -240,8 +240,8 @@ A source-defined mapped quantitative trait locus. Marker bounds and linkage stat
 
 | Entity field | DTO field | Range | Cardinality | Meaning |
 |---|---|---|---|---|
-| `symbol` | `symbol` | string | required | Source QTL symbol. |
-| `name` | `name` | string | optional | Source QTL name. |
+| `qtl_symbol` | `qtl_symbol` | string | required | Source QTL symbol. |
+| `qtl_full_name` | `qtl_full_name` | string | optional | Source QTL name. |
 | `chromosome_label` | `chromosome_label` | string | optional | Source chromosome label; coordinates require an assembly and are not inferred from this label. |
 | `flanking_marker_identifiers` | `flanking_marker_identifiers` | string | optional list | Source markers defining the reported interval, ordered as supplied. |
 | `peak_marker_identifier` | `peak_marker_identifier` | string | optional | Source peak marker identifier. |
@@ -258,4 +258,3 @@ Phenotype attributed to a mapped QTL, not to an invented causal allele. Parent: 
 
 | Entity field | DTO field | Range | Cardinality | Meaning |
 |---|---|---|---|---|
-| `phenotype_locus_subject` | `phenotype_locus_subject_identifier` | QuantitativeTraitLocus | required | Mapped locus subject. |

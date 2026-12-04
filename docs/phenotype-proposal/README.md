@@ -39,7 +39,7 @@ flowchart TD
 
 A perturbation is an experimental subject, not the reagent material, target gene or background strain. A paper-scoped experiment describes context and can be the subject where no persistent biological entity is justified. A population describes an assessed cohort without manufacturing an AGM. A quantitative observation may stand alone; its link to a qualitative annotation is optional. A QTL is a mapped locus, not a claim about its causal gene or variant.
 
-The separate subject slots follow the repository convention of distinct association subjects for types belonging to different data tables. The new perturbation/experiment subjects do not broaden `BiologicalEntity` to include experiments. The legacy biological subject is not required on those subtypes; new subtype-specific subjects are required.
+Perturbation and experiment subject slots follow the repository convention of distinct association subjects for types belonging to different data tables. The new perturbation/experiment subjects do not broaden `BiologicalEntity` to include experiments. The legacy biological subject is not required on perturbation/experiment subtypes; their new subtype-specific subjects are required. The QTL subtype instead narrows the inherited biological subject to QuantitativeTraitLocus, following the Gene/Allele/AGM pattern. This does not change the base class requiredness; physical table design remains an implementation decision.
 
 ## Source-to-model findings
 
@@ -125,3 +125,10 @@ These questions do not prevent review of the baseline. They do prevent claiming 
 The analysis rechecked source schemas, constraints, representative joins and relevant counts on December 4. The restored MOD databases are snapshots, not live MOD production. RGD is an explicitly reduced copy; `rgd_import.coverage` was checked before interpreting data. Xenbase and ZFIN export exclusions remain unconfirmed, so empty tables are not evidence that production lacks a feature. WormBase is the frozen WS298 ACEDB source. The Alliance persistent store query was read-only and separate from those snapshots.
 
 The phenotype discussion export contained 32 comments at the initial check. All 12 review exports contained 177 comments. This proposal retains the recorded phenotype decisions through comment 161 and considers the newer media discussions, including ZFIN figure traceability (173/174), MGI allele/genotype image traceability (168), and WormBase experiment-level movie scope (160). Discussion content remains on the existing site with stable keys. Raw internal evidence is not a new public data release; downloads provide bounded examples and reproducible query descriptions.
+
+
+## Automated review assessment
+
+The first automated review reported an entity-side relation gap. Effective inheritance shows that `PhenotypeAnnotation → Annotation → SingleReferenceAssociation → Association` already supplies the required `relation` field (`core.yaml`, Association slots). The new DTO `phenotype_relation_name` maps to that field; adding another entity relation would duplicate it. Agent/Person submission references now follow the `_curie`/`_curies` convention, QTL names and table descriptions use prefixed fields, and the QTL annotation narrows the existing biological subject. Local owned detail attributes retain concise names where their class provides the context.
+
+Legacy/plural qualifier exclusion is deliberately checked by the accompanying semantic validator, not claimed as a LinkML-enforced rule. Runtime vocabulary names are proposals that must be installed before loading. No current DQM is assumed to submit the new fields already, and no Java or database migration is included.
