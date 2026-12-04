@@ -1,0 +1,652 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_agm_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-22-452107",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:6760306",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "abnormal enzyme/coenzyme level",
+      "phenotype_term_curies": [
+        "MP:0005319"
+      ],
+      "genetic_sex_name": "female",
+      "source_sex_text": "F",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:6760306",
+          "source_evidence_identifier": "MGI:voc_evidence:1359",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "F",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:22"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-22-166698",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:4837803",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "abnormal enzyme/coenzyme level",
+      "phenotype_term_curies": [
+        "MP:0005319"
+      ],
+      "genetic_sex_name": "male",
+      "source_sex_text": "M",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:4837803",
+          "source_evidence_identifier": "MGI:voc_evidence:1367",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "M",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:22"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-23-452107",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:6760306",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "decreased glutathione level",
+      "phenotype_term_curies": [
+        "MP:0012604"
+      ],
+      "genetic_sex_name": "female",
+      "source_sex_text": "F",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:6760306",
+          "source_evidence_identifier": "MGI:voc_evidence:1355",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "F",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:23"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-23-166698",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:4837803",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "decreased glutathione level",
+      "phenotype_term_curies": [
+        "MP:0012604"
+      ],
+      "genetic_sex_name": "male",
+      "source_sex_text": "M",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:4837803",
+          "source_evidence_identifier": "MGI:voc_evidence:1375",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "M",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:23"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-24-452107",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:6760306",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "homeostasis/metabolism phenotype",
+      "phenotype_term_curies": [
+        "MP:0005376"
+      ],
+      "genetic_sex_name": "female",
+      "source_sex_text": "F",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "normal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:6760306",
+          "source_evidence_identifier": "MGI:voc_evidence:1333",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "F",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:24"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-24-166698",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:4837803",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:6279204",
+      "phenotype_statement": "homeostasis/metabolism phenotype",
+      "phenotype_term_curies": [
+        "MP:0005376"
+      ],
+      "genetic_sex_name": "male",
+      "source_sex_text": "M",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "normal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:4837803",
+          "source_evidence_identifier": "MGI:voc_evidence:1378",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "M",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:24"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-595606-176391",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:5285081",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:5781598",
+      "phenotype_statement": "increased hematocrit",
+      "phenotype_term_curies": [
+        "MP:0002608"
+      ],
+      "genetic_sex_name": "female",
+      "source_sex_text": "F",
+      "agent_role_dtos": [
+        {
+          "internal": false,
+          "role_name": "data interpretation center",
+          "agent_name": "IMPC"
+        },
+        {
+          "internal": false,
+          "role_name": "phenotyping center",
+          "agent_name": "WTSI"
+        },
+        {
+          "internal": false,
+          "role_name": "resource",
+          "agent_name": "MGP"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:5285081",
+          "source_evidence_identifier": "MGI:voc_evidence:287704",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "F",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Data Interpretation Center",
+          "value_text": "IMPC",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotyping Center",
+          "value_text": "WTSI",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Resource Name",
+          "value_text": "MGP",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:595606"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-595607-176391",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:5285081",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:5781578",
+      "phenotype_statement": "decreased body weight",
+      "phenotype_term_curies": [
+        "MP:0001262"
+      ],
+      "genetic_sex_name": "male",
+      "source_sex_text": "M",
+      "agent_role_dtos": [
+        {
+          "internal": false,
+          "role_name": "data interpretation center",
+          "agent_name": "IMPC"
+        },
+        {
+          "internal": false,
+          "role_name": "phenotyping center",
+          "agent_name": "WTSI"
+        },
+        {
+          "internal": false,
+          "role_name": "resource",
+          "agent_name": "MGP"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:5285081",
+          "source_evidence_identifier": "MGI:voc_evidence:287705",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "M",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Data Interpretation Center",
+          "value_text": "IMPC",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotyping Center",
+          "value_text": "WTSI",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Resource Name",
+          "value_text": "MGP",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:595607"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-mp-595608-176391",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:5285081",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "MGI:5781731",
+      "phenotype_statement": "increased body weight",
+      "phenotype_term_curies": [
+        "MP:0001260"
+      ],
+      "source_sex_text": "NA",
+      "agent_role_dtos": [
+        {
+          "internal": false,
+          "role_name": "data interpretation center",
+          "agent_name": "IMPC"
+        },
+        {
+          "internal": false,
+          "role_name": "phenotyping center",
+          "agent_name": "WTSI"
+        },
+        {
+          "internal": false,
+          "role_name": "resource",
+          "agent_name": "MGP"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "MGI:5285081",
+          "source_evidence_identifier": "MGI:voc_evidence:287706",
+          "source_evidence_type": "inferred from experiment"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "MP-Sex-Specificity",
+          "value_text": "NA",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Data Interpretation Center",
+          "value_text": "IMPC",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotyping Center",
+          "value_text": "WTSI",
+          "source_path": "mgd.voc_evidence_property"
+        },
+        {
+          "internal": false,
+          "property_name": "Resource Name",
+          "value_text": "MGP",
+          "source_path": "mgd.voc_evidence_property"
+        }
+      ],
+      "source_record_identifiers": [
+        "MGI:voc_annot:595608"
+      ]
+    }
+  ],
+  "phenotype_gene_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011382",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:83995",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "ventricular hypoplasia",
+      "phenotype_term_curies": [
+        "MP:0000279"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:2654809"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:54296"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:83995",
+              "source_evidence_identifier": "MGI:voc_evidence:245890644"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011383",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:83995",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "abnormal myocardial trabeculae morphology",
+      "phenotype_term_curies": [
+        "MP:0002189"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:2654809"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:54297"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:83995",
+              "source_evidence_identifier": "MGI:voc_evidence:245890645"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011384",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:83995",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "trabecula carnea hypoplasia",
+      "phenotype_term_curies": [
+        "MP:0000295"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:2654809"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:54298"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:83995",
+              "source_evidence_identifier": "MGI:voc_evidence:245890646"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011385",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:83995",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "thin myocardium compact layer",
+      "phenotype_term_curies": [
+        "MP:0004057"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:2654809"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:54543"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:83995",
+              "source_evidence_identifier": "MGI:voc_evidence:245890647"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011386",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:3761436",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "no abnormal phenotype detected",
+      "phenotype_term_curies": [
+        "MP:0002169"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:3763208"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:102423"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:3761436",
+              "source_evidence_identifier": "MGI:voc_evidence:245890648"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:preview-derived-210011387",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "evidence_curie": "MGI:3761436",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "MGI:87940",
+      "phenotype_statement": "abnormal heart tube morphology",
+      "phenotype_term_curies": [
+        "MP:0000270"
+      ],
+      "derivation_dtos": [
+        {
+          "internal": false,
+          "derivation_type_name": "source projection",
+          "source_genotype_identifiers": [
+            "MGI:3763209"
+          ],
+          "source_record_identifiers": [
+            "MGI:voc_annot:102424"
+          ],
+          "phenotype_evidence_dtos": [
+            {
+              "internal": false,
+              "reference_curie": "MGI:3761436",
+              "source_evidence_identifier": "MGI:voc_evidence:245890649"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

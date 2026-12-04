@@ -187,6 +187,7 @@ deploy-testpypi:
 
 # datasets used test/validate the schema
 SCHEMA_TEST_EXAMPLES := \
+    phenotype_observation \
 	nucleic_acid_amplification_outcome_test \
 	nucleic_acid_reagent_test \
 	nucleic_acid_library_sources_test \
@@ -229,6 +230,7 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+    phenotype_observation \
 	nucleic_acid_library_sources_cardinality_invalid \
 	nucleic_acid_library_sources_pairing_invalid \
 	nucleic_acid_amplification_integer_invalid \

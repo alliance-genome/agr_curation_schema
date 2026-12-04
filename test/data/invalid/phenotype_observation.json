@@ -1,0 +1,829 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_experiment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-curxpx-14937",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "reference_curie": "PMID:31883440",
+      "description": "Xla Wt + grem1",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "description": "grem1,blastomere,NF2",
+          "application_method_curie": "XED:0000010",
+          "application_site_curie": "XAO:0003016",
+          "application_stage_dto": {
+            "internal": false,
+            "developmental_stage_start_curie": "XAO:1000011"
+          },
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "curxpxm_id",
+              "value_text": "22552",
+              "source_path": "db2inst1.cur_exp_tx.curxpxm_id"
+            },
+            {
+              "internal": false,
+              "property_name": "curxpx_id",
+              "value_text": "14937",
+              "source_path": "db2inst1.cur_exp_tx.curxpx_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_dbxref_id",
+              "value_text": "4181702",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_dbxref_id",
+              "value_text": "536336",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_dbxref_id",
+              "value_text": "536270",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_type",
+              "value_text": "0",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_type"
+            }
+          ]
+        }
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "XAO:1000034"
+      },
+      "assay_term_curies": [
+        "XED:0000003"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "curxpx_id",
+          "value_text": "14937",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_id"
+        },
+        {
+          "internal": false,
+          "property_name": "line_id",
+          "value_text": "1140",
+          "source_path": "db2inst1.cur_exp_experiment.line_id"
+        },
+        {
+          "internal": false,
+          "property_name": "paper_id",
+          "value_text": "56593",
+          "source_path": "db2inst1.cur_exp_experiment.paper_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxprel_id",
+          "value_text": "682",
+          "source_path": "db2inst1.cur_exp_experiment.curxprel_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxpx_comment",
+          "value_text": "grem1,blastomere,NF2",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_comment"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_name",
+          "value_text": "Xla Wt + grem1",
+          "source_path": "db2inst1.cur_exp_experiment.ref_name"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_type",
+          "value_text": "92384",
+          "source_path": "db2inst1.cur_exp_experiment.ref_type"
+        },
+        {
+          "internal": false,
+          "property_name": "pheno_ambiguous_flag",
+          "value_text": "0",
+          "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-curxpx-14938",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "reference_curie": "PMID:31883440",
+      "description": "Xla Wt + Mmu.grem1",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "description": "Tg(Mmu.grem1)@250pg,blastomere,NF2",
+          "application_method_curie": "XED:0000010",
+          "application_site_curie": "XAO:0003016",
+          "application_stage_dto": {
+            "internal": false,
+            "developmental_stage_start_curie": "XAO:1000011"
+          },
+          "dose_text": "250 pg",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "curxpxm_id",
+              "value_text": "22551",
+              "source_path": "db2inst1.cur_exp_tx.curxpxm_id"
+            },
+            {
+              "internal": false,
+              "property_name": "curxpx_id",
+              "value_text": "14938",
+              "source_path": "db2inst1.cur_exp_tx.curxpx_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_dbxref_id",
+              "value_text": "4181702",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_dbxref_id",
+              "value_text": "536336",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_dbxref_id",
+              "value_text": "536270",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_id",
+              "value_text": "23659286",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_type",
+              "value_text": "959",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_type"
+            },
+            {
+              "internal": false,
+              "property_name": "dose",
+              "value_text": "250 pg",
+              "source_path": "db2inst1.cur_exp_tx.dose"
+            }
+          ]
+        }
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "XAO:1000037"
+      },
+      "assay_term_curies": [
+        "XED:0000003"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "curxpx_id",
+          "value_text": "14938",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_id"
+        },
+        {
+          "internal": false,
+          "property_name": "line_id",
+          "value_text": "1140",
+          "source_path": "db2inst1.cur_exp_experiment.line_id"
+        },
+        {
+          "internal": false,
+          "property_name": "paper_id",
+          "value_text": "56593",
+          "source_path": "db2inst1.cur_exp_experiment.paper_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxprel_id",
+          "value_text": "682",
+          "source_path": "db2inst1.cur_exp_experiment.curxprel_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxpx_comment",
+          "value_text": "Tg(Mmu.grem1)@250pg,blastomere,NF2",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_comment"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_name",
+          "value_text": "Xla Wt + Mmu.grem1",
+          "source_path": "db2inst1.cur_exp_experiment.ref_name"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_type",
+          "value_text": "92384",
+          "source_path": "db2inst1.cur_exp_experiment.ref_type"
+        },
+        {
+          "internal": false,
+          "property_name": "pheno_ambiguous_flag",
+          "value_text": "0",
+          "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-curxpx-20001",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "reference_curie": "PMID:16860542",
+      "description": "Xla Wt + nodal",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "description": "nodal.L@10pg,NF4",
+          "application_method_curie": "XED:0000010",
+          "application_site_curie": "XAO:0003016",
+          "application_stage_dto": {
+            "internal": false,
+            "developmental_stage_start_curie": "XAO:1000014"
+          },
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "curxpxm_id",
+              "value_text": "20010",
+              "source_path": "db2inst1.cur_exp_tx.curxpxm_id"
+            },
+            {
+              "internal": false,
+              "property_name": "curxpx_id",
+              "value_text": "20001",
+              "source_path": "db2inst1.cur_exp_tx.curxpx_id"
+            },
+            {
+              "internal": false,
+              "property_name": "rank",
+              "value_text": "1",
+              "source_path": "db2inst1.cur_exp_tx.rank"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_dbxref_id",
+              "value_text": "4181702",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_acc",
+              "value_text": "XBED:0000010",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_name",
+              "value_text": "mRNA injection",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_name"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_dbxref_id",
+              "value_text": "536339",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_acc",
+              "value_text": "XAO:1000014",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_name",
+              "value_text": "NF stage 4 (8-cell)",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_name"
+            },
+            {
+              "internal": false,
+              "property_name": "feature_id",
+              "value_text": "864954",
+              "source_path": "db2inst1.cur_exp_tx.feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "feature_name",
+              "value_text": "nodal.L",
+              "source_path": "db2inst1.cur_exp_tx.feature_name"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_dbxref_id",
+              "value_text": "536270",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_loc_acc",
+              "value_text": "XAO:0003016",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_loc_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_loc_name",
+              "value_text": "blastomere",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_loc_name"
+            },
+            {
+              "internal": false,
+              "property_name": "note",
+              "value_text": "Dose: 10 pg; Injected into two ventral vegetal blastomeres",
+              "source_path": "db2inst1.cur_exp_tx.note"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_id",
+              "value_text": "864954",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_type",
+              "value_text": "1214",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_type"
+            },
+            {
+              "internal": false,
+              "property_name": "target_feature_id",
+              "value_text": "483208",
+              "source_path": "db2inst1.cur_exp_tx.target_feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "target_feature_type",
+              "value_text": "1214",
+              "source_path": "db2inst1.cur_exp_tx.target_feature_type"
+            }
+          ]
+        }
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "XAO:1000047"
+      },
+      "assay_term_curies": [
+        "XED:0000065"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "curxpx_id",
+          "value_text": "20001",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_id"
+        },
+        {
+          "internal": false,
+          "property_name": "line_id",
+          "value_text": "1168",
+          "source_path": "db2inst1.cur_exp_experiment.line_id"
+        },
+        {
+          "internal": false,
+          "property_name": "paper_id",
+          "value_text": "105",
+          "source_path": "db2inst1.cur_exp_experiment.paper_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxprel_id",
+          "value_text": "3701",
+          "source_path": "db2inst1.cur_exp_experiment.curxprel_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxpx_comment",
+          "value_text": "nodal.L@10pg,NF4",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_comment"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_name",
+          "value_text": "Xla Wt + nodal",
+          "source_path": "db2inst1.cur_exp_experiment.ref_name"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_type",
+          "value_text": "92384",
+          "source_path": "db2inst1.cur_exp_experiment.ref_type"
+        },
+        {
+          "internal": false,
+          "property_name": "pheno_ambiguous_flag",
+          "value_text": "0",
+          "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-curxpx-20007",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "reference_curie": "PMID:16860542",
+      "description": "Xla Wt + pou5f3.2",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "description": "pou5f3.2.L@400pg,NF4",
+          "application_method_curie": "XED:0000010",
+          "application_site_curie": "XAO:0003016",
+          "application_stage_dto": {
+            "internal": false,
+            "developmental_stage_start_curie": "XAO:1000014"
+          },
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "curxpxm_id",
+              "value_text": "20014",
+              "source_path": "db2inst1.cur_exp_tx.curxpxm_id"
+            },
+            {
+              "internal": false,
+              "property_name": "curxpx_id",
+              "value_text": "20007",
+              "source_path": "db2inst1.cur_exp_tx.curxpx_id"
+            },
+            {
+              "internal": false,
+              "property_name": "rank",
+              "value_text": "1",
+              "source_path": "db2inst1.cur_exp_tx.rank"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_dbxref_id",
+              "value_text": "4181702",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_acc",
+              "value_text": "XBED:0000010",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_type_name",
+              "value_text": "mRNA injection",
+              "source_path": "db2inst1.cur_exp_tx.apply_type_name"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_dbxref_id",
+              "value_text": "536339",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_acc",
+              "value_text": "XAO:1000014",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "start_stg_name",
+              "value_text": "NF stage 4 (8-cell)",
+              "source_path": "db2inst1.cur_exp_tx.start_stg_name"
+            },
+            {
+              "internal": false,
+              "property_name": "feature_id",
+              "value_text": "919851",
+              "source_path": "db2inst1.cur_exp_tx.feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "feature_name",
+              "value_text": "pou5f3.2.L",
+              "source_path": "db2inst1.cur_exp_tx.feature_name"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_dbxref_id",
+              "value_text": "536270",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_dbxref_id"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_loc_acc",
+              "value_text": "XAO:0003016",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_loc_acc"
+            },
+            {
+              "internal": false,
+              "property_name": "apply_rx_loc_name",
+              "value_text": "blastomere",
+              "source_path": "db2inst1.cur_exp_tx.apply_rx_loc_name"
+            },
+            {
+              "internal": false,
+              "property_name": "note",
+              "value_text": "Dose: 400 pg; Injected into four vegetal blastomeres",
+              "source_path": "db2inst1.cur_exp_tx.note"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_id",
+              "value_text": "919851",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "reagent_feature_type",
+              "value_text": "1214",
+              "source_path": "db2inst1.cur_exp_tx.reagent_feature_type"
+            },
+            {
+              "internal": false,
+              "property_name": "target_feature_id",
+              "value_text": "919840",
+              "source_path": "db2inst1.cur_exp_tx.target_feature_id"
+            },
+            {
+              "internal": false,
+              "property_name": "target_feature_type",
+              "value_text": "1214",
+              "source_path": "db2inst1.cur_exp_tx.target_feature_type"
+            }
+          ]
+        }
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "XAO:1000032"
+      },
+      "assay_term_curies": [
+        "XED:0000003"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "curxpx_id",
+          "value_text": "20007",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_id"
+        },
+        {
+          "internal": false,
+          "property_name": "line_id",
+          "value_text": "1168",
+          "source_path": "db2inst1.cur_exp_experiment.line_id"
+        },
+        {
+          "internal": false,
+          "property_name": "paper_id",
+          "value_text": "105",
+          "source_path": "db2inst1.cur_exp_experiment.paper_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxprel_id",
+          "value_text": "3701",
+          "source_path": "db2inst1.cur_exp_experiment.curxprel_id"
+        },
+        {
+          "internal": false,
+          "property_name": "curxpx_comment",
+          "value_text": "pou5f3.2.L@400pg,NF4",
+          "source_path": "db2inst1.cur_exp_experiment.curxpx_comment"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_name",
+          "value_text": "Xla Wt + pou5f3.2",
+          "source_path": "db2inst1.cur_exp_experiment.ref_name"
+        },
+        {
+          "internal": false,
+          "property_name": "ref_type",
+          "value_text": "92384",
+          "source_path": "db2inst1.cur_exp_experiment.ref_type"
+        },
+        {
+          "internal": false,
+          "property_name": "pheno_ambiguous_flag",
+          "value_text": "0",
+          "source_path": "db2inst1.cur_exp_experiment.pheno_ambiguous_flag"
+        }
+      ]
+    }
+  ],
+  "phenotype_experiment_annotation_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-stm-pheno-4845",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "evidence_curie": "PMID:31883440",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_experiment_identifier": "XB:preview-curxpx-14937",
+      "phenotype_statement": "twist1.L expression in cranial neural crest; increased amount",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "genomic_entity_identifier": "Xenbase:XB-GENE-6255840",
+          "entity_relation_curie": "RO:0002206",
+          "related_entity_dto": {
+            "internal": false,
+            "entity_curie": "XAO:0001001"
+          }
+        },
+        "quality_curie": "PATO:0000470",
+        "source_description_identifier": "XB:curxps:14927",
+        "source_statement": "twist1.L expression in cranial neural crest; increased amount",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "decomposition",
+            "value_text": "[{\"co_prop_id\": null, \"created_at\": \"2020-04-02T15:26:48.83614\", \"created_by\": 1679, \"curxps_id\": 14927, \"curxpsd_id\": 8348, \"curxpsd_rank\": 1, \"curxpsd_related\": null, \"entity_1_feature_id\": 6255840, \"entity_1_subterm_acc\": null, \"entity_1_subterm_id\": null, \"entity_1_superterm_acc\": \"XB-GENE-6255840\", \"entity_1_superterm_id\": null, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": null, \"modified_by\": null}, {\"co_prop_id\": null, \"created_at\": \"2020-04-02T15:26:48.843165\", \"created_by\": 1679, \"curxps_id\": 14927, \"curxpsd_id\": 8349, \"curxpsd_rank\": 2, \"curxpsd_related\": null, \"entity_1_feature_id\": null, \"entity_1_subterm_acc\": \"RO:0002206\", \"entity_1_subterm_id\": 5244534, \"entity_1_superterm_acc\": \"XAO:0001001\", \"entity_1_superterm_id\": 536227, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": null, \"modified_by\": null}]"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "PMID:31883440",
+          "source_evidence_identifier": "XB:stm_pheno:4845"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-stm-pheno-4846",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "evidence_curie": "PMID:31883440",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_experiment_subject_identifier": "XB:preview-curxpx-14938",
+      "phenotype_experiment_identifier": "XB:preview-curxpx-14938",
+      "phenotype_statement": "twist1.L expression in cranial neural crest; increased amount",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "genomic_entity_identifier": "Xenbase:XB-GENE-6255840",
+          "entity_relation_curie": "RO:0002206",
+          "related_entity_dto": {
+            "internal": false,
+            "entity_curie": "XAO:0001001"
+          }
+        },
+        "quality_curie": "PATO:0000470",
+        "source_description_identifier": "XB:curxps:14927",
+        "source_statement": "twist1.L expression in cranial neural crest; increased amount",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "decomposition",
+            "value_text": "[{\"co_prop_id\": null, \"created_at\": \"2020-04-02T15:26:48.83614\", \"created_by\": 1679, \"curxps_id\": 14927, \"curxpsd_id\": 8348, \"curxpsd_rank\": 1, \"curxpsd_related\": null, \"entity_1_feature_id\": 6255840, \"entity_1_subterm_acc\": null, \"entity_1_subterm_id\": null, \"entity_1_superterm_acc\": \"XB-GENE-6255840\", \"entity_1_superterm_id\": null, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": null, \"modified_by\": null}, {\"co_prop_id\": null, \"created_at\": \"2020-04-02T15:26:48.843165\", \"created_by\": 1679, \"curxps_id\": 14927, \"curxpsd_id\": 8349, \"curxpsd_rank\": 2, \"curxpsd_related\": null, \"entity_1_feature_id\": null, \"entity_1_subterm_acc\": \"RO:0002206\", \"entity_1_subterm_id\": 5244534, \"entity_1_superterm_acc\": \"XAO:0001001\", \"entity_1_superterm_id\": 536227, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": null, \"modified_by\": null}]"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "PMID:31883440",
+          "source_evidence_identifier": "XB:stm_pheno:4846"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-stm-pheno-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "evidence_curie": "PMID:16860542",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_experiment_subject_identifier": "XB:preview-curxpx-20001",
+      "phenotype_experiment_identifier": "XB:preview-curxpx-20001",
+      "phenotype_statement": "wholly dorsalized embryo",
+      "phenotype_description_dto": {
+        "internal": false,
+        "source_description_identifier": "XB:curxps:20001",
+        "source_statement": "wholly dorsalized embryo",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "decomposition",
+            "value_text": "null"
+          }
+        ]
+      },
+      "phenotype_term_curies": [
+        "XPO:0133342"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "PMID:16860542",
+          "source_evidence_identifier": "XB:stm_pheno:1"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "XB:preview-stm-pheno-24",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "XB"
+      },
+      "evidence_curie": "PMID:16860542",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_experiment_subject_identifier": "XB:preview-curxpx-20007",
+      "phenotype_experiment_identifier": "XB:preview-curxpx-20007",
+      "phenotype_statement": "tbxt.S expression in marginal zone; decreased amount",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_label": "tbxt.S expression in marginal zone",
+          "source_entity_identifier": "XB-GENE-865212^RO:0002206(XAO:0000068)"
+        },
+        "quality_curie": "PATO:0001997",
+        "source_description_identifier": "XB:curxps:20008",
+        "source_statement": "tbxt.S expression in marginal zone; decreased amount",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "decomposition",
+            "value_text": "[{\"co_prop_id\": null, \"created_at\": \"2020-08-27T08:12:46.23927\", \"created_by\": 5, \"curxps_id\": 20008, \"curxpsd_id\": 15801, \"curxpsd_rank\": 1, \"curxpsd_related\": null, \"entity_1_feature_id\": 865212, \"entity_1_subterm_acc\": null, \"entity_1_subterm_id\": null, \"entity_1_superterm_acc\": \"XB-GENE-865212\", \"entity_1_superterm_id\": null, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": \"2016-07-12T00:00:00\", \"modified_by\": 3617}, {\"co_prop_id\": null, \"created_at\": \"2020-08-27T08:12:46.23927\", \"created_by\": 5, \"curxps_id\": 20008, \"curxpsd_id\": 17076, \"curxpsd_rank\": 2, \"curxpsd_related\": null, \"entity_1_feature_id\": null, \"entity_1_subterm_acc\": \"RO:0002206\", \"entity_1_subterm_id\": 5244534, \"entity_1_superterm_acc\": \"XAO:0000068\", \"entity_1_superterm_id\": 535809, \"entity_2_feature_id\": null, \"entity_2_subterm_acc\": null, \"entity_2_subterm_id\": null, \"entity_2_superterm_acc\": null, \"entity_2_superterm_id\": null, \"modified_at\": \"2016-07-12T00:00:00\", \"modified_by\": 3617}]"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "PMID:16860542",
+          "source_evidence_identifier": "XB:stm_pheno:24"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2017 @@
+id: https://github.com/alliance-genome/agr_curation_schema/phenotypeObservation.yaml
+name: Alliance-Phenotype-Observation
+title: Phenotype observations, experimental context and scoped evidence
+description: Proposed expanded phenotype annotation support, based on seven MOD sources and curator decisions.
+default_prefix: alliance
+default_range: string
+prefixes:
+  alliance: http://alliancegenome.org/
+  linkml: https://w3id.org/linkml/
+imports:
+  - linkml:types
+  - core
+  - ontologyTerm
+  - phenotypeAndDiseaseAnnotation
+  - reagent
+  - affectedGenomicModel
+
+classes:
+
+  PhenotypeEvidence:
+    is_a: AuditedObject
+    description: Evidence attached to the containing assertion or detail. A source reference, curator attribution,
+      source evidence key or explicit evidence text must identify its support.
+    attributes:
+      reference:
+        description: Publication or other reference supporting this specific detail.
+        range: Reference
+      evidence_codes:
+        description: ECO codes supplied by the source mapping; do not guess codes from assay labels.
+        range: ECOTerm
+        multivalued: true
+      source_evidence_type:
+        description: Original evidence abbreviation or label, retained alongside any supplied ECO mapping.
+        range: string
+        pattern: \S
+      source_evidence_identifier:
+        description: Provider-qualified source evidence row key; it need not be a public stable ID.
+        range: string
+        pattern: \S
+      attributed_to:
+        description: Person credited as evidence by the source; not necessarily the submitter.
+        range: Person
+        multivalued: true
+      with_from_identifiers:
+        description: Original identifiers supporting the assertion; resolve their roles rather than replacing them
+          with an unqualified gene list.
+        range: string
+        multivalued: true
+        pattern: \S
+      evidence_text:
+        description: Original evidence statement or a clearly labeled interpretation provenance.
+        range: string
+        pattern: \S
+      figure_identifiers:
+        description: Source figure/panel identifiers actually linked to this assertion. Do not infer annotation support
+          from an experiment-level movie.
+        range: string
+        multivalued: true
+        pattern: \S
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            reference:
+              required: true
+        - slot_conditions:
+            source_evidence_identifier:
+              required: true
+        - slot_conditions:
+            attributed_to:
+              required: true
+        - slot_conditions:
+            evidence_text:
+              required: true
+
+  PhenotypeEvidenceDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeEvidence. Evidence attached to the containing assertion or detail. A
+      source reference, curator attribution, source evidence key or explicit evidence text must identify its support.
+    attributes:
+      reference_curie:
+        description: Publication or other reference supporting this specific detail.
+        range: string
+        pattern: \S
+      evidence_code_curies:
+        description: ECO codes supplied by the source mapping; do not guess codes from assay labels.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_evidence_type:
+        description: Original evidence abbreviation or label, retained alongside any supplied ECO mapping.
+        range: string
+        pattern: \S
+      source_evidence_identifier:
+        description: Provider-qualified source evidence row key; it need not be a public stable ID.
+        range: string
+        pattern: \S
+      attributed_to_identifiers:
+        description: Person credited as evidence by the source; not necessarily the submitter.
+        range: string
+        multivalued: true
+        pattern: \S
+      with_from_identifiers:
+        description: Original identifiers supporting the assertion; resolve their roles rather than replacing them
+          with an unqualified gene list.
+        range: string
+        multivalued: true
+        pattern: \S
+      evidence_text:
+        description: Original evidence statement or a clearly labeled interpretation provenance.
+        range: string
+        pattern: \S
+      figure_identifiers:
+        description: Source figure/panel identifiers actually linked to this assertion. Do not infer annotation support
+          from an experiment-level movie.
+        range: string
+        multivalued: true
+        pattern: \S
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            reference_curie:
+              required: true
+        - slot_conditions:
+            source_evidence_identifier:
+              required: true
+        - slot_conditions:
+            attributed_to_identifiers:
+              required: true
+        - slot_conditions:
+            evidence_text:
+              required: true
+
+  PhenotypeSourceProperty:
+    is_a: AuditedObject
+    description: An owned, ordered source property with optional local evidence. Preserve unknown semantics explicitly
+      rather than inventing a normalized value.
+    attributes:
+      property_name:
+        description: Original source field or tag name.
+        range: string
+        required: true
+        pattern: \S
+      value_text:
+        description: Original textual value, including units or source identifiers.
+        range: string
+        required: true
+        pattern: \S
+      source_path:
+        description: Source table/column or ACEDB tag path.
+        range: string
+        pattern: \S
+      rank:
+        description: Original order or stanza index, where meaningful.
+        range: integer
+        minimum_value: 0
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypeSourcePropertyDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeSourceProperty. An owned, ordered source property with optional local
+      evidence. Preserve unknown semantics explicitly rather than inventing a normalized value.
+    attributes:
+      property_name:
+        description: Original source field or tag name.
+        range: string
+        required: true
+        pattern: \S
+      value_text:
+        description: Original textual value, including units or source identifiers.
+        range: string
+        required: true
+        pattern: \S
+      source_path:
+        description: Source table/column or ACEDB tag path.
+        range: string
+        pattern: \S
+      rank:
+        description: Original order or stanza index, where meaningful.
+        range: integer
+        minimum_value: 0
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypeAgentRole:
+    is_a: AuditedObject
+    description: A role-qualified agent or source-named center/resource. MGI phenotyping and interpretation centers
+      remain distinct.
+    attributes:
+      role:
+        description: Term from phenotype agent roles.
+        range: VocabularyTerm
+        required: true
+      agent:
+        description: Resolved person, laboratory or organization if available.
+        range: Agent
+      agent_name:
+        description: Original name when no resolvable Agent identity is available.
+        range: string
+        pattern: \S
+      source_agent_identifier:
+        description: Original identifier even when not a local Agent reference.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            agent:
+              required: true
+        - slot_conditions:
+            agent_name:
+              required: true
+        - slot_conditions:
+            source_agent_identifier:
+              required: true
+
+  PhenotypeAgentRoleDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeAgentRole. A role-qualified agent or source-named center/resource. MGI
+      phenotyping and interpretation centers remain distinct.
+    attributes:
+      role_name:
+        description: Term from phenotype agent roles.
+        range: string
+        required: true
+        pattern: \S
+      agent_identifier:
+        description: Resolved person, laboratory or organization if available.
+        range: string
+        pattern: \S
+      agent_name:
+        description: Original name when no resolvable Agent identity is available.
+        range: string
+        pattern: \S
+      source_agent_identifier:
+        description: Original identifier even when not a local Agent reference.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            agent_identifier:
+              required: true
+        - slot_conditions:
+            agent_name:
+              required: true
+        - slot_conditions:
+            source_agent_identifier:
+              required: true
+
+  PhenotypeEntityExpression:
+    is_a: AuditedObject
+    description: Recursive affected-entity expression. The first entity may be an ontology term or a genomic entity;
+      a relation qualifies a nested related entity.
+    attributes:
+      entity:
+        description: Ontology entity, including anatomy, stage, process, cellular component or chemical.
+        range: OntologyTerm
+      genomic_entity:
+        description: Gene or other genomic entity in an expression phenotype.
+        range: GenomicEntity
+      source_entity_identifier:
+        description: Unresolved original entity identifier; must not be invented.
+        range: string
+        pattern: \S
+      entity_label:
+        description: Original entity label, retained without requiring successful identifier resolution.
+        range: string
+        pattern: \S
+      entity_relation:
+        description: Relation joining this entity to related_entity; retain source relation semantics.
+        range: OntologyTerm
+      related_entity:
+        description: Nested entity, allowing more than one level of composition.
+        range: PhenotypeEntityExpression
+        inlined: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            entity:
+              required: true
+        - slot_conditions:
+            genomic_entity:
+              required: true
+        - slot_conditions:
+            source_entity_identifier:
+              required: true
+        - slot_conditions:
+            entity_label:
+              required: true
+    - preconditions:
+        slot_conditions:
+          entity_relation:
+            required: true
+      postconditions:
+        slot_conditions:
+          related_entity:
+            required: true
+    - preconditions:
+        slot_conditions:
+          related_entity:
+            required: true
+      postconditions:
+        slot_conditions:
+          entity_relation:
+            required: true
+
+  PhenotypeEntityExpressionDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeEntityExpression. Recursive affected-entity expression. The first entity
+      may be an ontology term or a genomic entity; a relation qualifies a nested related entity.
+    attributes:
+      entity_curie:
+        description: Ontology entity, including anatomy, stage, process, cellular component or chemical.
+        range: string
+        pattern: \S
+      genomic_entity_identifier:
+        description: Gene or other genomic entity in an expression phenotype.
+        range: string
+        pattern: \S
+      source_entity_identifier:
+        description: Unresolved original entity identifier; must not be invented.
+        range: string
+        pattern: \S
+      entity_label:
+        description: Original entity label, retained without requiring successful identifier resolution.
+        range: string
+        pattern: \S
+      entity_relation_curie:
+        description: Relation joining this entity to related_entity; retain source relation semantics.
+        range: string
+        pattern: \S
+      related_entity_dto:
+        description: Nested entity, allowing more than one level of composition.
+        range: PhenotypeEntityExpressionDTO
+        inlined: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            entity_curie:
+              required: true
+        - slot_conditions:
+            genomic_entity_identifier:
+              required: true
+        - slot_conditions:
+            source_entity_identifier:
+              required: true
+        - slot_conditions:
+            entity_label:
+              required: true
+    - preconditions:
+        slot_conditions:
+          entity_relation_curie:
+            required: true
+      postconditions:
+        slot_conditions:
+          related_entity_dto:
+            required: true
+    - preconditions:
+        slot_conditions:
+          related_entity_dto:
+            required: true
+      postconditions:
+        slot_conditions:
+          entity_relation_curie:
+            required: true
+
+  PhenotypeDescription:
+    is_a: AuditedObject
+    description: An owned structured phenotype description. It is a definition used by an assertion, not an additional
+      observation. Normal/abnormal qualifiers and assertion negation remain separate.
+    attributes:
+      entity:
+        description: Primary affected entity.
+        range: PhenotypeEntityExpression
+        inlined: true
+      quality:
+        description: PATO or source phenotype quality; preserve the supplied term.
+        range: OntologyTerm
+      related_entity:
+        description: Second affected entity for relational qualities.
+        range: PhenotypeEntityExpression
+        inlined: true
+      source_description_identifier:
+        description: Original phenotype or expression-definition key.
+        range: string
+        pattern: \S
+      source_statement:
+        description: Source narrative or readable composed statement.
+        range: string
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            entity:
+              required: true
+        - slot_conditions:
+            quality:
+              required: true
+        - slot_conditions:
+            source_statement:
+              required: true
+
+  PhenotypeDescriptionDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeDescription. An owned structured phenotype description. It is a definition
+      used by an assertion, not an additional observation. Normal/abnormal qualifiers and assertion negation remain
+      separate.
+    attributes:
+      entity_dto:
+        description: Primary affected entity.
+        range: PhenotypeEntityExpressionDTO
+        inlined: true
+      quality_curie:
+        description: PATO or source phenotype quality; preserve the supplied term.
+        range: string
+        pattern: \S
+      related_entity_dto:
+        description: Second affected entity for relational qualities.
+        range: PhenotypeEntityExpressionDTO
+        inlined: true
+      source_description_identifier:
+        description: Original phenotype or expression-definition key.
+        range: string
+        pattern: \S
+      source_statement:
+        description: Source narrative or readable composed statement.
+        range: string
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            entity_dto:
+              required: true
+        - slot_conditions:
+            quality_curie:
+              required: true
+        - slot_conditions:
+            source_statement:
+              required: true
+
+  PhenotypeMeasurement:
+    is_a: AuditedObject
+    description: A typed quantitative outcome or statistic. Treatment doses belong to PhenotypeTreatment. Unknown
+      Quantity meanings remain source properties until resolved.
+    attributes:
+      measurement_type:
+        description: Term from phenotype measurement types.
+        range: VocabularyTerm
+        required: true
+      measured_trait:
+        description: CMO, VT or other supplied measurement/trait term.
+        range: OntologyTerm
+      value:
+        description: Scalar measured value.
+        range: double
+      lower_bound:
+        description: Lower bound of a reported interval.
+        range: double
+      upper_bound:
+        description: Upper bound of a reported interval.
+        range: double
+      unit:
+        description: Unit ontology term when supplied.
+        range: OntologyTerm
+      unit_label:
+        description: Source unit label; retain when no ontology mapping has been agreed.
+        range: string
+        pattern: \S
+      statistic:
+        description: Term from phenotype statistic types; do not assume a scalar is a mean.
+        range: VocabularyTerm
+      standard_deviation:
+        description: Reported standard deviation.
+        range: double
+        minimum_value: 0
+      standard_error:
+        description: Reported standard error of the mean.
+        range: double
+        minimum_value: 0
+      error_value:
+        description: Reported uncertainty whose type is not established.
+        range: double
+        minimum_value: 0
+      sample_size:
+        description: Number of independent observations supporting this outcome, if supplied.
+        range: integer
+        minimum_value: 0
+      numerator:
+        description: Observed count for a reported proportion.
+        range: integer
+        minimum_value: 0
+      denominator:
+        description: Total assessed for a reported proportion.
+        range: integer
+        minimum_value: 1
+      source_value:
+        description: Original quantity string or pair; retain when interpreting a source value.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            value:
+              required: true
+        - slot_conditions:
+            lower_bound:
+              required: true
+        - slot_conditions:
+            upper_bound:
+              required: true
+        - slot_conditions:
+            source_value:
+              required: true
+
+  PhenotypeMeasurementDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeMeasurement. A typed quantitative outcome or statistic. Treatment doses
+      belong to PhenotypeTreatment. Unknown Quantity meanings remain source properties until resolved.
+    attributes:
+      measurement_type_name:
+        description: Term from phenotype measurement types.
+        range: string
+        required: true
+        pattern: \S
+      measured_trait_curie:
+        description: CMO, VT or other supplied measurement/trait term.
+        range: string
+        pattern: \S
+      value:
+        description: Scalar measured value.
+        range: double
+      lower_bound:
+        description: Lower bound of a reported interval.
+        range: double
+      upper_bound:
+        description: Upper bound of a reported interval.
+        range: double
+      unit_curie:
+        description: Unit ontology term when supplied.
+        range: string
+        pattern: \S
+      unit_label:
+        description: Source unit label; retain when no ontology mapping has been agreed.
+        range: string
+        pattern: \S
+      statistic_name:
+        description: Term from phenotype statistic types; do not assume a scalar is a mean.
+        range: string
+        pattern: \S
+      standard_deviation:
+        description: Reported standard deviation.
+        range: double
+        minimum_value: 0
+      standard_error:
+        description: Reported standard error of the mean.
+        range: double
+        minimum_value: 0
+      error_value:
+        description: Reported uncertainty whose type is not established.
+        range: double
+        minimum_value: 0
+      sample_size:
+        description: Number of independent observations supporting this outcome, if supplied.
+        range: integer
+        minimum_value: 0
+      numerator:
+        description: Observed count for a reported proportion.
+        range: integer
+        minimum_value: 0
+      denominator:
+        description: Total assessed for a reported proportion.
+        range: integer
+        minimum_value: 1
+      source_value:
+        description: Original quantity string or pair; retain when interpreting a source value.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            value:
+              required: true
+        - slot_conditions:
+            lower_bound:
+              required: true
+        - slot_conditions:
+            upper_bound:
+              required: true
+        - slot_conditions:
+            source_value:
+              required: true
+
+  PhenotypeTargetMapping:
+    is_a: AuditedObject
+    description: A target assignment for a perturbation, distinct from a phenotype attribution. Preserve automated
+      multi-target mappings and their provenance.
+    attributes:
+      target:
+        description: Resolved target gene/transcript/genomic entity.
+        range: GenomicEntity
+      source_target_identifier:
+        description: Original target identifier when unresolved or to preserve the source namespace.
+        range: string
+        pattern: \S
+      mapping_type:
+        description: Term from phenotype target mapping types.
+        range: VocabularyTerm
+        required: true
+      mapping_method:
+        description: Original mapping method/pipeline label or explicit derivation description.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            target:
+              required: true
+        - slot_conditions:
+            source_target_identifier:
+              required: true
+
+  PhenotypeTargetMappingDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeTargetMapping. A target assignment for a perturbation, distinct from
+      a phenotype attribution. Preserve automated multi-target mappings and their provenance.
+    attributes:
+      target_identifier:
+        description: Resolved target gene/transcript/genomic entity.
+        range: string
+        pattern: \S
+      source_target_identifier:
+        description: Original target identifier when unresolved or to preserve the source namespace.
+        range: string
+        pattern: \S
+      mapping_type_name:
+        description: Term from phenotype target mapping types.
+        range: string
+        required: true
+        pattern: \S
+      mapping_method:
+        description: Original mapping method/pipeline label or explicit derivation description.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            target_identifier:
+              required: true
+        - slot_conditions:
+            source_target_identifier:
+              required: true
+
+  PhenotypeTreatment:
+    is_a: AuditedObject
+    description: A scoped treatment or reagent application, retaining application stage, location and dose separately
+      from observed outcomes.
+    attributes:
+      treatment_type:
+        description: Term from phenotype treatment types.
+        range: VocabularyTerm
+      condition_term:
+        description: Original treatment/condition ontology term.
+        range: OntologyTerm
+      reagent:
+        description: Existing reagent used in this application.
+        range: Reagent
+      source_reagent_identifier:
+        description: Original reagent identifier when no local reagent mapping is established.
+        range: string
+        pattern: \S
+      chemical:
+        description: Chemical treatment when identified.
+        range: CHEBITerm
+      application_method:
+        description: Original application method term.
+        range: OntologyTerm
+      application_site:
+        description: Original application site term.
+        range: OntologyTerm
+      application_stage:
+        description: Timing of manipulation, not observation stage.
+        range: TemporalContext
+        inlined: true
+      dose_text:
+        description: Verbatim source dose.
+        range: string
+        pattern: \S
+      dose_value:
+        description: Normalized dose only when its meaning is established.
+        range: double
+      dose_lower_bound:
+        description: Lower bound of applied dose.
+        range: double
+      dose_upper_bound:
+        description: Upper bound of applied dose.
+        range: double
+      dose_unit_label:
+        description: Dose units as supplied.
+        range: string
+        pattern: \S
+      duration_lower_seconds:
+        description: Lower reported duration in seconds.
+        range: double
+        minimum_value: 0
+      duration_upper_seconds:
+        description: Upper reported duration in seconds.
+        range: double
+        minimum_value: 0
+      target_mappings:
+        description: Targets of this application, with their source/inference roles.
+        range: PhenotypeTargetMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      description:
+        description: Source treatment description.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            condition_term:
+              required: true
+        - slot_conditions:
+            reagent:
+              required: true
+        - slot_conditions:
+            source_reagent_identifier:
+              required: true
+        - slot_conditions:
+            chemical:
+              required: true
+        - slot_conditions:
+            description:
+              required: true
+
+  PhenotypeTreatmentDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeTreatment. A scoped treatment or reagent application, retaining application
+      stage, location and dose separately from observed outcomes.
+    attributes:
+      treatment_type_name:
+        description: Term from phenotype treatment types.
+        range: string
+        pattern: \S
+      condition_term_curie:
+        description: Original treatment/condition ontology term.
+        range: string
+        pattern: \S
+      reagent_identifier:
+        description: Existing reagent used in this application.
+        range: string
+        pattern: \S
+      source_reagent_identifier:
+        description: Original reagent identifier when no local reagent mapping is established.
+        range: string
+        pattern: \S
+      chemical_curie:
+        description: Chemical treatment when identified.
+        range: string
+        pattern: \S
+      application_method_curie:
+        description: Original application method term.
+        range: string
+        pattern: \S
+      application_site_curie:
+        description: Original application site term.
+        range: string
+        pattern: \S
+      application_stage_dto:
+        description: Timing of manipulation, not observation stage.
+        range: TemporalContextDTO
+        inlined: true
+      dose_text:
+        description: Verbatim source dose.
+        range: string
+        pattern: \S
+      dose_value:
+        description: Normalized dose only when its meaning is established.
+        range: double
+      dose_lower_bound:
+        description: Lower bound of applied dose.
+        range: double
+      dose_upper_bound:
+        description: Upper bound of applied dose.
+        range: double
+      dose_unit_label:
+        description: Dose units as supplied.
+        range: string
+        pattern: \S
+      duration_lower_seconds:
+        description: Lower reported duration in seconds.
+        range: double
+        minimum_value: 0
+      duration_upper_seconds:
+        description: Upper reported duration in seconds.
+        range: double
+        minimum_value: 0
+      target_mapping_dtos:
+        description: Targets of this application, with their source/inference roles.
+        range: PhenotypeTargetMappingDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      description:
+        description: Source treatment description.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            condition_term_curie:
+              required: true
+        - slot_conditions:
+            reagent_identifier:
+              required: true
+        - slot_conditions:
+            source_reagent_identifier:
+              required: true
+        - slot_conditions:
+            chemical_curie:
+              required: true
+        - slot_conditions:
+            description:
+              required: true
+
+  PhenotypeDerivation:
+    is_a: AuditedObject
+    description: Provenance for a projected or computationally generated phenotype assertion. Different source genotype/reference
+      contexts are not duplicate experiments.
+    attributes:
+      derivation_type:
+        description: Term from phenotype derivation types.
+        range: VocabularyTerm
+        required: true
+      source_annotations:
+        description: Resolved source annotations when available.
+        range: PhenotypeAnnotation
+        multivalued: true
+      source_genotypes:
+        description: Source genotype context supporting a projection.
+        range: AffectedGenomicModel
+        multivalued: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      method:
+        description: Supplied derivation method or mapping rule; do not invent an algorithm.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            source_annotations:
+              required: true
+        - slot_conditions:
+            source_genotypes:
+              required: true
+        - slot_conditions:
+            source_record_identifiers:
+              required: true
+
+  PhenotypeDerivationDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeDerivation. Provenance for a projected or computationally generated phenotype
+      assertion. Different source genotype/reference contexts are not duplicate experiments.
+    attributes:
+      derivation_type_name:
+        description: Term from phenotype derivation types.
+        range: string
+        required: true
+        pattern: \S
+      source_annotation_identifiers:
+        description: Resolved source annotations when available.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_genotype_identifiers:
+        description: Source genotype context supporting a projection.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      method:
+        description: Supplied derivation method or mapping rule; do not invent an algorithm.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            source_annotation_identifiers:
+              required: true
+        - slot_conditions:
+            source_genotype_identifiers:
+              required: true
+        - slot_conditions:
+            source_record_identifiers:
+              required: true
+
+  PhenotypePerturbation:
+    is_a: SubmittedObject
+    description: A separately identified experimental perturbation such as a WormBase RNAi record. This is the perturbation
+      subject, not its reagent, target gene or genetic background. Background is preserved on the perturbation/context;
+      records must not be merged only by reagent or targets.
+    attributes:
+      perturbation_type:
+        description: Term from phenotype perturbation types.
+        range: VocabularyTerm
+        required: true
+      taxon:
+        description: Taxon actually perturbed.
+        range: NCBITaxonTerm
+        required: true
+      background_agms:
+        description: Explicit persistent background strain/genotype identities.
+        range: AffectedGenomicModel
+        multivalued: true
+      background_genotype_text:
+        description: Verbatim unparsed background genotype; do not manufacture an AGM.
+        range: string
+        pattern: \S
+      laboratory_strain_text:
+        description: Source laboratory-strain text.
+        range: string
+        pattern: \S
+      treatments:
+        description: Actual materials and treatment applications.
+        range: PhenotypeTreatment
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      target_mappings:
+        description: Explicit or inferred targets; not the phenotype subject.
+        range: PhenotypeTargetMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      references:
+        description: References attached to the perturbation record.
+        range: Reference
+        multivalued: true
+      source_media_identifiers:
+        description: Experiment/perturbation-level movies or other media; do not copy to every phenotype as direct
+          evidence.
+        range: string
+        multivalued: true
+        pattern: \S
+      description:
+        description: Source perturbation description.
+        range: string
+        pattern: \S
+      agent_roles:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRole
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypePerturbationDTO:
+    is_a: SubmittedObjectDTO
+    description: Submission form of PhenotypePerturbation. A separately identified experimental perturbation such
+      as a WormBase RNAi record. This is the perturbation subject, not its reagent, target gene or genetic background.
+      Background is preserved on the perturbation/context; records must not be merged only by reagent or targets.
+    attributes:
+      perturbation_type_name:
+        description: Term from phenotype perturbation types.
+        range: string
+        required: true
+        pattern: \S
+      taxon_curie:
+        description: Taxon actually perturbed.
+        range: string
+        required: true
+        pattern: \S
+      background_agm_identifiers:
+        description: Explicit persistent background strain/genotype identities.
+        range: string
+        multivalued: true
+        pattern: \S
+      background_genotype_text:
+        description: Verbatim unparsed background genotype; do not manufacture an AGM.
+        range: string
+        pattern: \S
+      laboratory_strain_text:
+        description: Source laboratory-strain text.
+        range: string
+        pattern: \S
+      treatment_dtos:
+        description: Actual materials and treatment applications.
+        range: PhenotypeTreatmentDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      target_mapping_dtos:
+        description: Explicit or inferred targets; not the phenotype subject.
+        range: PhenotypeTargetMappingDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      reference_curies:
+        description: References attached to the perturbation record.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_media_identifiers:
+        description: Experiment/perturbation-level movies or other media; do not copy to every phenotype as direct
+          evidence.
+        range: string
+        multivalued: true
+        pattern: \S
+      description:
+        description: Source perturbation description.
+        range: string
+        pattern: \S
+      agent_role_dtos:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRoleDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        exactly_one_of:
+        - slot_conditions:
+            primary_external_id:
+              required: true
+              pattern: \S
+        - slot_conditions:
+            mod_internal_id:
+              required: true
+              pattern: \S
+
+  PhenotypePopulation:
+    is_a: SubmittedObject
+    description: A separately identified study cohort or sample, such as an RGD PhenoMiner sample. It is not an AGM
+      and need not carry a qualitative phenotype annotation.
+    attributes:
+      taxon:
+        description: Organism taxon of the population.
+        range: NCBITaxonTerm
+        required: true
+      background_agms:
+        description: Persistent strain/genotype identities when supplied.
+        range: AffectedGenomicModel
+        multivalued: true
+      strain_term:
+        description: Source strain ontology term, distinct from an AGM ID.
+        range: OntologyTerm
+      genetic_sex:
+        description: Existing Genetic Sex vocabulary; preserve ambiguous source sex separately.
+        range: VocabularyTerm
+      source_sex_text:
+        description: Original sex label, including ambiguous NA.
+        range: string
+        pattern: \S
+      sample_size:
+        description: Reported number of animals or biological samples.
+        range: integer
+        minimum_value: 0
+      age_lower_days:
+        description: Lower age in days from birth.
+        range: double
+        minimum_value: 0
+      age_upper_days:
+        description: Upper age in days from birth.
+        range: double
+        minimum_value: 0
+      life_stage_text:
+        description: Source life stage label.
+        range: string
+        pattern: \S
+      anatomical_source:
+        description: Tissue/cell source when available.
+        range: OntologyTerm
+      description:
+        description: Source sample description.
+        range: string
+        pattern: \S
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypePopulationDTO:
+    is_a: SubmittedObjectDTO
+    description: Submission form of PhenotypePopulation. A separately identified study cohort or sample, such as an
+      RGD PhenoMiner sample. It is not an AGM and need not carry a qualitative phenotype annotation.
+    attributes:
+      taxon_curie:
+        description: Organism taxon of the population.
+        range: string
+        required: true
+        pattern: \S
+      background_agm_identifiers:
+        description: Persistent strain/genotype identities when supplied.
+        range: string
+        multivalued: true
+        pattern: \S
+      strain_term_curie:
+        description: Source strain ontology term, distinct from an AGM ID.
+        range: string
+        pattern: \S
+      genetic_sex_name:
+        description: Existing Genetic Sex vocabulary; preserve ambiguous source sex separately.
+        range: string
+        pattern: \S
+      source_sex_text:
+        description: Original sex label, including ambiguous NA.
+        range: string
+        pattern: \S
+      sample_size:
+        description: Reported number of animals or biological samples.
+        range: integer
+        minimum_value: 0
+      age_lower_days:
+        description: Lower age in days from birth.
+        range: double
+        minimum_value: 0
+      age_upper_days:
+        description: Upper age in days from birth.
+        range: double
+        minimum_value: 0
+      life_stage_text:
+        description: Source life stage label.
+        range: string
+        pattern: \S
+      anatomical_source_curie:
+        description: Tissue/cell source when available.
+        range: string
+        pattern: \S
+      description:
+        description: Source sample description.
+        range: string
+        pattern: \S
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        exactly_one_of:
+        - slot_conditions:
+            primary_external_id:
+              required: true
+              pattern: \S
+        - slot_conditions:
+            mod_internal_id:
+              required: true
+              pattern: \S
+
+  PhenotypeExperiment:
+    is_a: SubmittedObject
+    description: Paper-scoped or source-identified phenotype observation context. It can reference a persistent background
+      without inventing a persistent line-reagent AGM. A ConditionRelation remains a condition group; a wild-type
+      expression experiment is not merged with an expression phenotype.
+    attributes:
+      reference:
+        description: Reference defining the experiment context.
+        range: Reference
+        required: true
+      taxon:
+        description: Taxon when established.
+        range: NCBITaxonTerm
+      background_agms:
+        description: Existing background strain/genotype/fish identifiers.
+        range: AffectedGenomicModel
+        multivalued: true
+      background_genotype_text:
+        description: Unparsed source background genotype.
+        range: string
+        pattern: \S
+      laboratory_strain_text:
+        description: Individual lab strain text, separate from a reference-strain AGM.
+        range: string
+        pattern: \S
+      perturbations:
+        description: Identified perturbations used in this experiment.
+        range: PhenotypePerturbation
+        multivalued: true
+      population:
+        description: Identified cohort/sample when used.
+        range: PhenotypePopulation
+      condition_relations:
+        description: Complete condition groups; separate SGD group IDs require separate contexts/annotations.
+        range: ConditionRelation
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      treatments:
+        description: Manipulations performed in the experiment.
+        range: PhenotypeTreatment
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      assay_terms:
+        description: Source assay or experimental-method terms; distinct from ECO evidence codes.
+        range: OntologyTerm
+        multivalued: true
+      mutant_type:
+        description: Source mutant-category term, such as an APO category.
+        range: OntologyTerm
+      reporter_source_identifier:
+        description: Original source reporter identifier; not automatically a gene or reagent ID.
+        range: string
+        pattern: \S
+      observation_stage:
+        description: Stage/age interval at observation, distinct from treatment timing or a stage affected by the
+          phenotype.
+        range: TemporalContext
+        inlined: true
+      description:
+        description: Original context or protocol description.
+        range: string
+        pattern: \S
+      source_media_identifiers:
+        description: Source figures/panels/movies linked to this context.
+        range: string
+        multivalued: true
+        pattern: \S
+      agent_roles:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRole
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypeExperimentDTO:
+    is_a: SubmittedObjectDTO
+    description: Submission form of PhenotypeExperiment. Paper-scoped or source-identified phenotype observation context.
+      It can reference a persistent background without inventing a persistent line-reagent AGM. A ConditionRelation
+      remains a condition group; a wild-type expression experiment is not merged with an expression phenotype.
+    attributes:
+      reference_curie:
+        description: Reference defining the experiment context.
+        range: string
+        required: true
+        pattern: \S
+      taxon_curie:
+        description: Taxon when established.
+        range: string
+        pattern: \S
+      background_agm_identifiers:
+        description: Existing background strain/genotype/fish identifiers.
+        range: string
+        multivalued: true
+        pattern: \S
+      background_genotype_text:
+        description: Unparsed source background genotype.
+        range: string
+        pattern: \S
+      laboratory_strain_text:
+        description: Individual lab strain text, separate from a reference-strain AGM.
+        range: string
+        pattern: \S
+      perturbation_identifiers:
+        description: Identified perturbations used in this experiment.
+        range: string
+        multivalued: true
+        pattern: \S
+      population_identifier:
+        description: Identified cohort/sample when used.
+        range: string
+        pattern: \S
+      condition_relation_dtos:
+        description: Complete condition groups; separate SGD group IDs require separate contexts/annotations.
+        range: ConditionRelationDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      treatment_dtos:
+        description: Manipulations performed in the experiment.
+        range: PhenotypeTreatmentDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      assay_term_curies:
+        description: Source assay or experimental-method terms; distinct from ECO evidence codes.
+        range: string
+        multivalued: true
+        pattern: \S
+      mutant_type_curie:
+        description: Source mutant-category term, such as an APO category.
+        range: string
+        pattern: \S
+      reporter_source_identifier:
+        description: Original source reporter identifier; not automatically a gene or reagent ID.
+        range: string
+        pattern: \S
+      observation_stage_dto:
+        description: Stage/age interval at observation, distinct from treatment timing or a stage affected by the
+          phenotype.
+        range: TemporalContextDTO
+        inlined: true
+      description:
+        description: Original context or protocol description.
+        range: string
+        pattern: \S
+      source_media_identifiers:
+        description: Source figures/panels/movies linked to this context.
+        range: string
+        multivalued: true
+        pattern: \S
+      agent_role_dtos:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRoleDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        exactly_one_of:
+        - slot_conditions:
+            primary_external_id:
+              required: true
+              pattern: \S
+        - slot_conditions:
+            mod_internal_id:
+              required: true
+              pattern: \S
+
+  QuantitativePhenotypeObservation:
+    is_a: SubmittedObject
+    description: A quantitative observation with its own identity and experiment/population context. No qualitative
+      phenotype annotation is required. Source statistics and links to individual data are retained separately.
+    attributes:
+      experiment:
+        description: Source experiment context.
+        range: PhenotypeExperiment
+        required: true
+      population:
+        description: Sample/cohort measured.
+        range: PhenotypePopulation
+      measurement:
+        description: Outcome measurement and statistics.
+        range: PhenotypeMeasurement
+        required: true
+        inlined: true
+      assay_term:
+        description: Measurement-method term when supplied.
+        range: OntologyTerm
+      qualitative_annotations:
+        description: Optional links only when the source explicitly links a qualitative assertion.
+        range: PhenotypeAnnotation
+        multivalued: true
+      individual_data_url:
+        description: Source page or file providing individual measurements, if actually supplied.
+        range: uri
+      individual_values:
+        description: Optional individual observations; source animal IDs are scoped to the source study.
+        range: PhenotypeIndividualValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  QuantitativePhenotypeObservationDTO:
+    is_a: SubmittedObjectDTO
+    description: Submission form of QuantitativePhenotypeObservation. A quantitative observation with its own identity
+      and experiment/population context. No qualitative phenotype annotation is required. Source statistics and links
+      to individual data are retained separately.
+    attributes:
+      experiment_identifier:
+        description: Source experiment context.
+        range: string
+        required: true
+        pattern: \S
+      population_identifier:
+        description: Sample/cohort measured.
+        range: string
+        pattern: \S
+      measurement_dto:
+        description: Outcome measurement and statistics.
+        range: PhenotypeMeasurementDTO
+        required: true
+        inlined: true
+      assay_term_curie:
+        description: Measurement-method term when supplied.
+        range: string
+        pattern: \S
+      qualitative_annotation_identifiers:
+        description: Optional links only when the source explicitly links a qualitative assertion.
+        range: string
+        multivalued: true
+        pattern: \S
+      individual_data_url:
+        description: Source page or file providing individual measurements, if actually supplied.
+        range: uri
+      individual_value_dtos:
+        description: Optional individual observations; source animal IDs are scoped to the source study.
+        range: PhenotypeIndividualValueDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        exactly_one_of:
+        - slot_conditions:
+            primary_external_id:
+              required: true
+              pattern: \S
+        - slot_conditions:
+            mod_internal_id:
+              required: true
+              pattern: \S
+
+  PhenotypeIndividualValue:
+    is_a: AuditedObject
+    description: An individual measurement belonging to a quantitative observation, without treating a local animal
+      identifier as an AGM.
+    attributes:
+      source_individual_identifier:
+        description: Study-qualified source animal/sample identifier.
+        range: string
+        required: true
+        pattern: \S
+      value:
+        description: Source individual measured value.
+        range: double
+        required: true
+      source_record_identifier:
+        description: Original individual measurement key.
+        range: string
+        pattern: \S
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PhenotypeIndividualValueDTO:
+    is_a: AuditedObjectDTO
+    description: Submission form of PhenotypeIndividualValue. An individual measurement belonging to a quantitative
+      observation, without treating a local animal identifier as an AGM.
+    attributes:
+      source_individual_identifier:
+        description: Study-qualified source animal/sample identifier.
+        range: string
+        required: true
+        pattern: \S
+      value:
+        description: Source individual measured value.
+        range: double
+        required: true
+      source_record_identifier:
+        description: Original individual measurement key.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  PerturbationPhenotypeAnnotation:
+    is_a: PhenotypeAnnotation
+    description: Phenotype assertion attributed to an explicitly identified perturbation, with strain/genotype retained
+      as background.
+    attributes:
+      phenotype_perturbation_subject:
+        description: Actual subject of this assertion.
+        range: PhenotypePerturbation
+        required: true
+    slot_usage:
+      phenotype_annotation_subject:
+        required: false
+        comments: Unused for this subtype; use its required, separately named subject.
+
+  PerturbationPhenotypeAnnotationDTO:
+    is_a: PhenotypeAnnotationDTO
+    description: Submission form of PerturbationPhenotypeAnnotation.
+    attributes:
+      phenotype_perturbation_subject_identifier:
+        description: Identifier of the PhenotypePerturbation subject.
+        range: string
+        required: true
+        pattern: \S
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            phenotype_statement:
+              required: true
+        - slot_conditions:
+            phenotype_term_curies:
+              required: true
+        - slot_conditions:
+            phenotype_description_dto:
+              required: true
+
+  ExperimentPhenotypeAnnotation:
+    is_a: PhenotypeAnnotation
+    description: Phenotype assertion attributed to an explicitly identified paper-scoped experimental subject, without
+      inventing a persistent AGM.
+    attributes:
+      phenotype_experiment_subject:
+        description: Actual subject of this assertion.
+        range: PhenotypeExperiment
+        required: true
+    slot_usage:
+      phenotype_annotation_subject:
+        required: false
+        comments: Unused for this subtype; use its required, separately named subject.
+
+  ExperimentPhenotypeAnnotationDTO:
+    is_a: PhenotypeAnnotationDTO
+    description: Submission form of ExperimentPhenotypeAnnotation.
+    attributes:
+      phenotype_experiment_subject_identifier:
+        description: Identifier of the PhenotypeExperiment subject.
+        range: string
+        required: true
+        pattern: \S
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            phenotype_statement:
+              required: true
+        - slot_conditions:
+            phenotype_term_curies:
+              required: true
+        - slot_conditions:
+            phenotype_description_dto:
+              required: true
+
+  QuantitativeTraitLocus:
+    is_a: GenomicEntity
+    description: A source-defined mapped quantitative trait locus. Marker bounds and linkage statistics are preserved
+      without claiming a resolved causal gene or allele.
+    attributes:
+      symbol:
+        description: Source QTL symbol.
+        range: string
+        required: true
+        pattern: \S
+      name:
+        description: Source QTL name.
+        range: string
+        pattern: \S
+      chromosome_label:
+        description: Source chromosome label; coordinates require an assembly and are not inferred from this label.
+        range: string
+        pattern: \S
+      flanking_marker_identifiers:
+        description: Source markers defining the reported interval, ordered as supplied.
+        range: string
+        multivalued: true
+        pattern: \S
+      peak_marker_identifier:
+        description: Source peak marker identifier.
+        range: string
+        pattern: \S
+      study_strains:
+        description: Source-linked mapping strains; membership alone does not assert cross direction.
+        range: AffectedGenomicModel
+        multivalued: true
+      lod_score:
+        description: Reported logarithm-of-odds linkage score.
+        range: double
+      p_value:
+        description: Reported probability.
+        range: double
+        minimum_value: 0
+        maximum_value: 1
+      variance_explained:
+        description: Source variance value; preserve units and interpretation in source properties until agreed.
+        range: double
+      references:
+        description: References supplied with the locus.
+        range: Reference
+        multivalued: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  QuantitativeTraitLocusDTO:
+    is_a: GenomicEntityDTO
+    description: Submission form of QuantitativeTraitLocus. A source-defined mapped quantitative trait locus. Marker
+      bounds and linkage statistics are preserved without claiming a resolved causal gene or allele.
+    attributes:
+      symbol:
+        description: Source QTL symbol.
+        range: string
+        required: true
+        pattern: \S
+      name:
+        description: Source QTL name.
+        range: string
+        pattern: \S
+      chromosome_label:
+        description: Source chromosome label; coordinates require an assembly and are not inferred from this label.
+        range: string
+        pattern: \S
+      flanking_marker_identifiers:
+        description: Source markers defining the reported interval, ordered as supplied.
+        range: string
+        multivalued: true
+        pattern: \S
+      peak_marker_identifier:
+        description: Source peak marker identifier.
+        range: string
+        pattern: \S
+      study_strain_identifiers:
+        description: Source-linked mapping strains; membership alone does not assert cross direction.
+        range: string
+        multivalued: true
+        pattern: \S
+      lod_score:
+        description: Reported logarithm-of-odds linkage score.
+        range: double
+      p_value:
+        description: Reported probability.
+        range: double
+        minimum_value: 0
+        maximum_value: 1
+      variance_explained:
+        description: Source variance value; preserve units and interpretation in source properties until agreed.
+        range: double
+      reference_curies:
+        description: References supplied with the locus.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public
+          annotation IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be
+          retained. Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        exactly_one_of:
+        - slot_conditions:
+            primary_external_id:
+              required: true
+              pattern: \S
+        - slot_conditions:
+            mod_internal_id:
+              required: true
+              pattern: \S
+
+  LocusPhenotypeAnnotation:
+    is_a: PhenotypeAnnotation
+    description: Phenotype attributed to a mapped QTL, not to an invented causal allele.
+    attributes:
+      phenotype_locus_subject:
+        description: Mapped locus subject.
+        range: QuantitativeTraitLocus
+        required: true
+    slot_usage:
+      phenotype_annotation_subject:
+        required: false
+
+  LocusPhenotypeAnnotationDTO:
+    is_a: PhenotypeAnnotationDTO
+    description: Submission of a phenotype attributed to a mapped QTL.
+    attributes:
+      phenotype_locus_subject_identifier:
+        description: Source locus identifier.
+        range: string
+        required: true
+        pattern: \S
+    rules:
+    - preconditions:
+        slot_conditions:
+          internal:
+            required: true
+      postconditions:
+        any_of:
+        - slot_conditions:
+            phenotype_statement:
+              required: true
+        - slot_conditions:
+            phenotype_term_curies:
+              required: true
+        - slot_conditions:
+            phenotype_description_dto:
+              required: true

@@ -138,6 +138,13 @@ classes:
       - phenotype_qualifier_term
       - phenotype_qualifier_tag
       - phenotype_related_entity
+    attributes:
+      phenotype_evidence:
+        description: Evidence scoped specifically to this qualifier.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
     rules:
       - postconditions:
           any_of:
@@ -153,6 +160,12 @@ classes:
     description: >-
       Ingest class for a phenotype qualifier.
     attributes:
+      phenotype_evidence_dtos:
+        description: Evidence scoped specifically to this qualifier.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
       qualifier_term_curie:
         range: string
       qualifier_tag_name:
@@ -180,6 +193,77 @@ classes:
       - cross_reference
       - negated
     attributes:
+      phenotype_qualifiers:
+        description: Zero or more simultaneous qualifiers. Use this plural field for new submissions; do not also submit
+          legacy qualifier.
+        range: PhenotypeQualifier
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      phenotype_description:
+        description: Structured affected-entity/quality description, alongside readable text and/or precomposed terms.
+        range: PhenotypeDescription
+        inlined: true
+      phenotype_experiment:
+        description: Optional shared experimental context; the annotation subject retains its own identity.
+        range: PhenotypeExperiment
+      observation_stage:
+        description: Timing of observation; not a stage affected by the phenotype.
+        range: TemporalContext
+        inlined: true
+      genetic_sex:
+        description: Existing Genetic Sex vocabulary, scoped to the assertion.
+        range: VocabularyTerm
+      source_sex_text:
+        description: Original sex value; MGI NA cannot distinguish pooled sexes from missing information.
+        range: string
+        pattern: \S
+      measurements:
+        description: Outcome measurements attached to this specific qualitative assertion, only where the source supports
+          that attachment.
+        range: PhenotypeMeasurement
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      derivations:
+        description: All source assertions/genotypes supporting generated/projected annotations.
+        range: PhenotypeDerivation
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      comparison_context:
+        description: Source comparison description when a comparator cannot yet be resolved. Never invent a comparator
+          from a tag.
+        range: string
+        pattern: \S
+      comparator_experiment:
+        description: An explicitly identified comparator experiment, when source-supported.
+        range: PhenotypeExperiment
+      phenotype_evidence:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      agent_roles:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRole
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public annotation
+          IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_properties:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be retained.
+          Not a replacement for available structured fields.
+        range: PhenotypeSourceProperty
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
       phenotype_annotation_object:
         description: >-
           phenotype statement: The label of an individual phenotype term from a phenotype ontology or the post-composed
@@ -192,6 +276,7 @@ classes:
           phenotype.
         range: AffectedEntity
       qualifier:
+        comments: Legacy singular qualifier; use the plural phenotype qualifier field for new data. Never supply both.
         description: >-
           Additional ontological terms that refine the description of the phenotype.
         range: PhenotypeQualifier
@@ -239,10 +324,89 @@ classes:
       - cross_reference_dto
       - negated
     attributes:
+      phenotype_qualifier_dtos:
+        description: Zero or more simultaneous qualifiers. Use this plural field for new submissions; do not also submit
+          legacy qualifier.
+        range: PhenotypeQualifierDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      phenotype_description_dto:
+        description: Structured affected-entity/quality description, alongside readable text and/or precomposed terms.
+        range: PhenotypeDescriptionDTO
+        inlined: true
+      phenotype_experiment_identifier:
+        description: Optional shared experimental context; the annotation subject retains its own identity.
+        range: string
+        pattern: \S
+      observation_stage_dto:
+        description: Timing of observation; not a stage affected by the phenotype.
+        range: TemporalContextDTO
+        inlined: true
+      genetic_sex_name:
+        description: Existing Genetic Sex vocabulary, scoped to the assertion.
+        range: string
+        pattern: \S
+      source_sex_text:
+        description: Original sex value; MGI NA cannot distinguish pooled sexes from missing information.
+        range: string
+        pattern: \S
+      phenotype_relation_name:
+        description: Explicit phenotype relationship; existing has_phenotype is retained.
+        range: string
+        pattern: \S
+      measurement_dtos:
+        description: Outcome measurements attached to this specific qualitative assertion, only where the source supports
+          that attachment.
+        range: PhenotypeMeasurementDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      derivation_dtos:
+        description: All source assertions/genotypes supporting generated/projected annotations.
+        range: PhenotypeDerivationDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      comparison_context:
+        description: Source comparison description when a comparator cannot yet be resolved. Never invent a comparator
+          from a tag.
+        range: string
+        pattern: \S
+      comparator_experiment_identifier:
+        description: An explicitly identified comparator experiment, when source-supported.
+        range: string
+        pattern: \S
+      phenotype_evidence_dtos:
+        description: Evidence scoped to this record or owned detail; it is not automatically support for sibling details.
+        range: PhenotypeEvidenceDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      agent_role_dtos:
+        description: People, laboratories, centers and resources in distinct roles.
+        range: PhenotypeAgentRoleDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_record_identifiers:
+        description: Provider-qualified internal source keys retained for traceability; not claims of stable public annotation
+          IDs.
+        range: string
+        multivalued: true
+        pattern: \S
+      source_property_dtos:
+        description: Exact source fields whose normalized mapping is incomplete or whose original wording must be retained.
+          Not a replacement for available structured fields.
+        range: PhenotypeSourcePropertyDTO
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
       affected_entity_dto:
         range: AffectedEntityDTO
         inlined: true
       qualifier_dto:
+        comments: Legacy singular qualifier; use the plural phenotype qualifier field for new data. Never supply both.
         range: PhenotypeQualifierDTO
         inlined: true
 

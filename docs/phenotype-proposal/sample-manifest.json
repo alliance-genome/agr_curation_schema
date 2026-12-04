@@ -1,0 +1,54 @@
+{
+  "FB": {
+    "sha256": "3d0c8ae262cd9a294b81ac063e8b5cbadddd085d9224dcc52be45559eae66bfb",
+    "sets": {
+      "phenotype_agm_ingest_set": 5
+    }
+  },
+  "MGI": {
+    "sha256": "e15b3e19fa2eddebedee28ea9fa1604152eb88ac4601712ecb438632043e299f",
+    "sets": {
+      "phenotype_agm_ingest_set": 9,
+      "phenotype_gene_ingest_set": 6
+    }
+  },
+  "RGD": {
+    "sha256": "6dcb6ae02877294ac89b1026c1a2f9e7bc61cb6bfa1c9a482b4f15dab34cd478",
+    "sets": {
+      "phenotype_population_ingest_set": 2,
+      "phenotype_experiment_ingest_set": 2,
+      "quantitative_phenotype_observation_ingest_set": 2,
+      "phenotype_gene_ingest_set": 3,
+      "quantitative_trait_locus_ingest_set": 3,
+      "phenotype_locus_annotation_ingest_set": 3
+    }
+  },
+  "SGD": {
+    "sha256": "8c04dceb4963c59f3a7d05b0ab9ccaa7fe87bbacdf2819ced761727c87951241",
+    "sets": {
+      "phenotype_experiment_ingest_set": 23,
+      "phenotype_gene_ingest_set": 23
+    }
+  },
+  "WB": {
+    "sha256": "eda846c6ea0108b1ce8ebd1cdddb23526074794ecf3cf08bc64e94a95c2f9742",
+    "sets": {
+      "phenotype_perturbation_ingest_set": 7,
+      "phenotype_perturbation_annotation_ingest_set": 23
+    }
+  },
+  "XB": {
+    "sha256": "c4ed449f39c71afba8eda220a0beaf1e2c4c30c3e78252e05f8b5703f13848b0",
+    "sets": {
+      "phenotype_experiment_ingest_set": 4,
+      "phenotype_experiment_annotation_ingest_set": 4
+    }
+  },
+  "ZFIN": {
+    "sha256": "0abd40d39afb27c1ce3948337ffd3191215c8b4915591f010d32616ae9de8bb8",
+    "sets": {
+      "phenotype_experiment_ingest_set": 8,
+      "phenotype_agm_ingest_set": 9
+    }
+  }
+}

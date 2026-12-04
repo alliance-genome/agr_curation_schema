@@ -48,6 +48,7 @@ imports:
   - modCorpusAssociation
   - ontologyTerm
   - phenotypeAndDiseaseAnnotation
+  - phenotypeObservation
   - reagent
   - nucleicAcidReagent
   - reference
