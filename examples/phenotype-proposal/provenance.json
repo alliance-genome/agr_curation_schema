@@ -1,0 +1,28 @@
+{
+  "assessed": "2026-12-04",
+  "status": "proposal samples, not production load files",
+  "schema_base": "bd50dbff06e282ee743612e9f09ce5a524367d84",
+  "notes": {
+    "MGI": [
+      "Nine genotype-reference-term assertions and six source-derived gene assertions with original genotype/annotation provenance; the normal qualifier is not negation. NA is retained without choosing pooled versus unknown sex. Preferred MP accessions selected from acc_accession. Proposed internal annotation IDs are not existing public MGI annotation IDs."
+    ],
+    "FB": [
+      "AGM identifiers beginning FB:preview-genotype are provisional dependency keys, not published FBgo IDs. Genotype symbol and allele composition are preserved for conversion review. No genetic-interaction comparison is exported as a phenotype. FBcv terms are retained individually; FBdv timing is separate."
+    ],
+    "SGD": [
+      "23 annotations: one no-condition assertion, one temperature group and 21 independent complete chemical groups. Taxonomy-to-AGM conversion remains a dependency; the numeric source taxonomy_id is retained, not mislabeled as an NCBI taxon."
+    ],
+    "RGD": [
+      "Two PhenoMiner summaries with first three individual observations each (deliberate subset; sample_size is the full source cohort, not the displayed subset). No mean label inferred. Three traditional QTLs retain flanking/peak markers, LOD and associated study strains; no causal allele is invented. RGD is a reduced analysis copy; supporting coverage limits apply."
+    ],
+    "XB": [
+      "Paper-scoped curxpx records are experimental subjects, not persistent AGMs. Database dbxref resolves IDs where denormalized accessions are null. Expression phenotypes stay in phenotype assertions. Original decomposition rows remain for curator review of expression relation orientation and statement reuse."
+    ],
+    "ZFIN": [
+      "Fish identifiers refer to AGMs. Figure support is retained, including Table 1; image existence is not assumed. Entity superterm/subterm composition is preserved in source properties until relation direction is confirmed. Normal remains a qualifier, not negation."
+    ],
+    "WB": [
+      "Bounded WS298 RNAi examples split by phenotype and negation. Original Phenotype_info stanza text remains with each assertion. Only the explicitly curator-interpreted WBRNAi00000002 penetrance pair is normalized. Other Quantity pairs are not assumed to be penetrance. Preview identifiers are proposed internal keys; source WBRNAi IDs remain traceable."
+    ]
+  }
+}

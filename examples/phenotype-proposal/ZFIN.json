@@ -1,0 +1,691 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_experiment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-373",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-010927-4",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-23358"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000028"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1217",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-23",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-011116-4",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-7003"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1016",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-292",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-970210-14",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-18798"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1157",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-2",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-060503-2",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-6969"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000000",
+        "developmental_stage_stop_curie": "ZFS:0000000"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-10",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-29",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-070907-29",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-7003"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000024"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1016",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-272",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-970210-14",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-17915"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1153",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-060503-2",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-11860"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000000",
+        "developmental_stage_stop_curie": "ZFS:0000000"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenox-28",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "reference_curie": "ZFIN:ZDB-PUB-070907-29",
+      "background_agm_identifiers": [
+        "ZFIN:ZDB-FISH-150901-7003"
+      ],
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000024"
+      },
+      "source_record_identifiers": [
+        "ZFIN:ZDB-GENOX-041102-1016",
+        "ZFIN:ZDB-EXP-041102-1"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "experiment_condition",
+          "value_text": "[{\"expcond_ao_term_zdb_id\": null, \"expcond_cdt_zdb_id\": \"ZDB-CDT-050127-2\", \"expcond_chebi_term_zdb_id\": null, \"expcond_exp_zdb_id\": \"ZDB-EXP-041102-1\", \"expcond_go_cc_term_zdb_id\": null, \"expcond_spatial_term_zdb_id\": null, \"expcond_taxon_term_zdb_id\": null, \"expcond_zdb_id\": \"ZDB-EXPCOND-041102-1\", \"expcond_zeco_term_zdb_id\": \"ZDB-TERM-160831-5\"}]"
+        }
+      ]
+    }
+  ],
+  "phenotype_agm_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-1130",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-010927-4",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-23358",
+      "phenotype_statement": "eye; fused with; eye; abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "quality_curie": "PATO:0000642",
+        "related_entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "source_description_identifier": "ZFIN:phenotype_statement:1130"
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-373",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000028"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-010927-4",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:1130",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-100325-2"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-75",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-011116-4",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-7003",
+      "phenotype_statement": "trunk; somite; aplastic; abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0001115",
+          "entity_label": "trunk"
+        },
+        "quality_curie": "PATO:0001483",
+        "source_description_identifier": "ZFIN:phenotype_statement:75",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "e1b",
+            "value_text": "ZFA:0000155"
+          },
+          {
+            "internal": false,
+            "property_name": "e1b_label",
+            "value_text": "somite"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-23",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-011116-4",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:75",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-101215-8"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-76",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-011116-4",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-7003",
+      "phenotype_statement": "post-vent region; somite; present; normal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0001117",
+          "entity_label": "post-vent region"
+        },
+        "quality_curie": "PATO:0000467",
+        "source_description_identifier": "ZFIN:phenotype_statement:76",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "e1b",
+            "value_text": "ZFA:0000155"
+          },
+          {
+            "internal": false,
+            "property_name": "e1b_label",
+            "value_text": "somite"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "normal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-23",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-011116-4",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:76",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-101215-8"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-858",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-970210-14",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-18798",
+      "phenotype_statement": "eye; fused with; eye; abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "quality_curie": "PATO:0000642",
+        "related_entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "source_description_identifier": "ZFIN:phenotype_statement:858"
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-292",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-970210-14",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:858",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-091113-3"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-2",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-060503-2",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-6969",
+      "phenotype_statement": "whole organism; lethal (sensu genetics); abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0001094",
+          "entity_label": "whole organism"
+        },
+        "quality_curie": "PATO:0000718",
+        "source_description_identifier": "ZFIN:phenotype_statement:2"
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-2",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000000",
+        "developmental_stage_stop_curie": "ZFS:0000000"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-060503-2",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:2",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-070117-773"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-90",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-070907-29",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-7003",
+      "phenotype_statement": "Kupffer's vesicle; ciliated cell; present; normal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000001",
+          "entity_label": "Kupffer's vesicle"
+        },
+        "quality_curie": "PATO:0000467",
+        "source_description_identifier": "ZFIN:phenotype_statement:90",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "e1b",
+            "value_text": "ZFA:0009032"
+          },
+          {
+            "internal": false,
+            "property_name": "e1b_label",
+            "value_text": "ciliated cell"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "normal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-29",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000024"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-070907-29",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:90",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-071019-28"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-811",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-970210-14",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-17915",
+      "phenotype_statement": "eye; fused with; eye; abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "quality_curie": "PATO:0000642",
+        "related_entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000107",
+          "entity_label": "eye"
+        },
+        "source_description_identifier": "ZFIN:phenotype_statement:811"
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-272",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000029",
+        "developmental_stage_stop_curie": "ZFS:0000029"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-970210-14",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:811",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-091113-3"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-060503-2",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-11860",
+      "phenotype_statement": "whole organism; wholly ventralized; abnormal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0001094",
+          "entity_label": "whole organism"
+        },
+        "quality_curie": "PATO:0000636",
+        "source_description_identifier": "ZFIN:phenotype_statement:1"
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "abnormal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-1",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000000",
+        "developmental_stage_stop_curie": "ZFS:0000000"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-060503-2",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:1",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-070117-1144"
+          ]
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "ZFIN:preview-phenos-89",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "ZFIN"
+      },
+      "evidence_curie": "ZFIN:ZDB-PUB-070907-29",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "ZFIN:ZDB-FISH-150901-7003",
+      "phenotype_statement": "Kupffer's vesicle; ciliated cell; present; normal",
+      "phenotype_description_dto": {
+        "internal": false,
+        "entity_dto": {
+          "internal": false,
+          "entity_curie": "ZFA:0000001",
+          "entity_label": "Kupffer's vesicle"
+        },
+        "quality_curie": "PATO:0000467",
+        "source_description_identifier": "ZFIN:phenotype_statement:89",
+        "source_property_dtos": [
+          {
+            "internal": false,
+            "property_name": "e1b",
+            "value_text": "ZFA:0009032"
+          },
+          {
+            "internal": false,
+            "property_name": "e1b_label",
+            "value_text": "ciliated cell"
+          }
+        ]
+      },
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_tag_name": "normal"
+        }
+      ],
+      "phenotype_experiment_identifier": "ZFIN:preview-phenox-28",
+      "observation_stage_dto": {
+        "internal": false,
+        "developmental_stage_start_curie": "ZFS:0000024",
+        "developmental_stage_stop_curie": "ZFS:0000024"
+      },
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "ZFIN:ZDB-PUB-070907-29",
+          "source_evidence_identifier": "ZFIN:phenotype_statement:89",
+          "figure_identifiers": [
+            "ZFIN:ZDB-FIG-071019-22"
+          ]
+        }
+      ]
+    }
+  ]
+}

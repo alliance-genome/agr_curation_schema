@@ -1,0 +1,531 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_population_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-sample-57222",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "taxon_curie": "NCBITaxon:10116",
+      "strain_term_curie": "RS:0000792",
+      "genetic_sex_name": "male",
+      "source_sex_text": "male",
+      "sample_size": 10,
+      "age_lower_days": 70.0,
+      "age_upper_days": 84.0,
+      "life_stage_text": "adult"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-sample-57223",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "taxon_curie": "NCBITaxon:10116",
+      "strain_term_curie": "RS:0000799",
+      "genetic_sex_name": "male",
+      "source_sex_text": "male",
+      "sample_size": 8,
+      "age_lower_days": 70.0,
+      "age_upper_days": 84.0,
+      "life_stage_text": "adult"
+    }
+  ],
+  "phenotype_experiment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-experiment-record-57262",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "reference_curie": "RGD:6480465",
+      "taxon_curie": "NCBITaxon:10116",
+      "population_identifier": "RGD:preview-sample-57222",
+      "assay_term_curies": [
+        "MMO:0000208"
+      ],
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000145",
+          "dose_lower_bound": 1.0,
+          "dose_upper_bound": 1.0,
+          "dose_unit_label": "umol/l",
+          "duration_lower_seconds": 600.0,
+          "duration_upper_seconds": 600.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "tissue bath"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "1"
+            }
+          ]
+        },
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000143",
+          "dose_lower_bound": 0.0,
+          "dose_upper_bound": 30.0,
+          "dose_unit_label": "umol/l",
+          "duration_lower_seconds": 0.0,
+          "duration_upper_seconds": 0.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "tissue bath"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "2"
+            }
+          ]
+        },
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000152",
+          "duration_lower_seconds": 3600.0,
+          "duration_upper_seconds": 3600.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "stepped series, 10 steps of 6 min each"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "2"
+            }
+          ]
+        }
+      ],
+      "source_record_identifiers": [
+        "RGD:experiment:2754",
+        "RGD:study:522"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "trait_ont_id",
+          "value_text": "VT:0000197"
+        }
+      ],
+      "experiment_description": "Moms and pups used in studies were fed Teklad"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-experiment-record-57263",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "reference_curie": "RGD:6480465",
+      "taxon_curie": "NCBITaxon:10116",
+      "population_identifier": "RGD:preview-sample-57223",
+      "assay_term_curies": [
+        "MMO:0000208"
+      ],
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000145",
+          "dose_lower_bound": 1.0,
+          "dose_upper_bound": 1.0,
+          "dose_unit_label": "umol/l",
+          "duration_lower_seconds": 600.0,
+          "duration_upper_seconds": 600.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "tissue bath"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "1"
+            }
+          ]
+        },
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000143",
+          "dose_lower_bound": 0.0,
+          "dose_upper_bound": 30.0,
+          "dose_unit_label": "umol/l",
+          "duration_lower_seconds": 0.0,
+          "duration_upper_seconds": 0.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "tissue bath"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "2"
+            }
+          ]
+        },
+        {
+          "internal": false,
+          "treatment_type_name": "experimental treatment",
+          "condition_term_curie": "XCO:0000152",
+          "duration_lower_seconds": 3600.0,
+          "duration_upper_seconds": 3600.0,
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "application_method",
+              "value_text": "stepped series, 10 steps of 6 min each"
+            },
+            {
+              "internal": false,
+              "property_name": "ordinality",
+              "value_text": "2"
+            }
+          ]
+        }
+      ],
+      "source_record_identifiers": [
+        "RGD:experiment:2754",
+        "RGD:study:522"
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "trait_ont_id",
+          "value_text": "VT:0000197"
+        }
+      ],
+      "experiment_description": "Moms and pups used in studies were fed Teklad"
+    }
+  ],
+  "quantitative_phenotype_observation_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-experiment-record-57262-observation",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "experiment_identifier": "RGD:preview-experiment-record-57262",
+      "population_identifier": "RGD:preview-sample-57222",
+      "measurement_dto": {
+        "internal": false,
+        "measurement_type_name": "measured trait",
+        "measured_trait_curie": "CMO:0000731",
+        "value": 71.3,
+        "unit_label": "%",
+        "standard_deviation": 20.467,
+        "standard_error": 6.4722,
+        "sample_size": 10
+      },
+      "individual_value_dtos": [
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M029SSBN11",
+          "value": 54,
+          "source_record_identifier": "RGD:experiment_record_ind:479491"
+        },
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M030SSBN11",
+          "value": 36,
+          "source_record_identifier": "RGD:experiment_record_ind:479492"
+        },
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M031SSBN11",
+          "value": 52,
+          "source_record_identifier": "RGD:experiment_record_ind:479493"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:6480465"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-experiment-record-57263-observation",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "experiment_identifier": "RGD:preview-experiment-record-57263",
+      "population_identifier": "RGD:preview-sample-57223",
+      "measurement_dto": {
+        "internal": false,
+        "measurement_type_name": "measured trait",
+        "measured_trait_curie": "CMO:0000731",
+        "value": 85.75,
+        "unit_label": "%",
+        "standard_deviation": 16.1489,
+        "standard_error": 5.7095,
+        "sample_size": 8
+      },
+      "individual_value_dtos": [
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M490SSBN18",
+          "value": 100,
+          "source_record_identifier": "RGD:experiment_record_ind:479501"
+        },
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M491SSBN18",
+          "value": 100,
+          "source_record_identifier": "RGD:experiment_record_ind:479502"
+        },
+        {
+          "internal": false,
+          "source_individual_identifier": "RGD:study:522:M492SSBN18",
+          "value": 92,
+          "source_record_identifier": "RGD:experiment_record_ind:479503"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:6480465"
+        }
+      ]
+    }
+  ],
+  "phenotype_gene_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1490441",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:629553",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "RGD:14696673",
+      "phenotype_statement": "cardiac hypertrophy",
+      "phenotype_term_curies": [
+        "MP:0001625"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:629553",
+          "source_evidence_identifier": "RGD:full_annot:1490441",
+          "source_evidence_type": "TAS"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1490583",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:727991",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "RGD:2454",
+      "phenotype_statement": "abnormal adrenal gland morphology",
+      "phenotype_term_curies": [
+        "MP:0000639"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:727991",
+          "source_evidence_identifier": "RGD:full_annot:1490583",
+          "source_evidence_type": "IAGP"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1490584",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:727991",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "RGD:2454",
+      "phenotype_statement": "small thymus",
+      "phenotype_term_curies": [
+        "MP:0000706"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:727991",
+          "source_evidence_identifier": "RGD:full_annot:1490584",
+          "source_evidence_type": "IAGP"
+        }
+      ]
+    }
+  ],
+  "quantitative_trait_locus_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-qtl-61326",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "taxon_curie": "NCBITaxon:10116",
+      "chromosome_label": "1",
+      "lod_score": 5.3,
+      "flanking_marker_identifiers": [
+        "RGD:34399",
+        "RGD:10951"
+      ],
+      "peak_marker_identifier": "RGD:34326",
+      "study_strain_identifiers": [
+        "RGD:60997",
+        "RGD:61013"
+      ],
+      "source_record_identifiers": [
+        "RGD:61326"
+      ],
+      "qtl_symbol": "Eae6",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 6"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-qtl-61327",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "taxon_curie": "NCBITaxon:10116",
+      "chromosome_label": "1",
+      "lod_score": 5.6,
+      "flanking_marker_identifiers": [
+        "RGD:33903",
+        "RGD:10674"
+      ],
+      "peak_marker_identifier": "RGD:10445",
+      "study_strain_identifiers": [
+        "RGD:60997",
+        "RGD:61013"
+      ],
+      "source_record_identifiers": [
+        "RGD:61327"
+      ],
+      "qtl_symbol": "Eae7",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 7"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-qtl-61328",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "taxon_curie": "NCBITaxon:10116",
+      "chromosome_label": "19",
+      "lod_score": 4,
+      "flanking_marker_identifiers": [
+        "RGD:11471",
+        "RGD:34033"
+      ],
+      "study_strain_identifiers": [
+        "RGD:60997",
+        "RGD:61013"
+      ],
+      "source_record_identifiers": [
+        "RGD:61328"
+      ],
+      "qtl_symbol": "Eae8",
+      "qtl_full_name": "Experimental allergic encephalomyelitis QTL 8"
+    }
+  ],
+  "phenotype_locus_annotation_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1493600",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:61031",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_statement": "paresis",
+      "phenotype_term_curies": [
+        "MP:0000754"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:61031",
+          "source_evidence_type": "QTM"
+        }
+      ],
+      "locus_identifier": "RGD:preview-qtl-61326"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1493726",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:61031",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_statement": "paresis",
+      "phenotype_term_curies": [
+        "MP:0000754"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:61031",
+          "source_evidence_type": "QTM"
+        }
+      ],
+      "locus_identifier": "RGD:preview-qtl-61327"
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "RGD:preview-full-annot-1494870",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "RGD"
+      },
+      "evidence_curie": "RGD:61031",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_statement": "paresis",
+      "phenotype_term_curies": [
+        "MP:0000754"
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "RGD:61031",
+          "source_evidence_type": "QTM"
+        }
+      ],
+      "locus_identifier": "RGD:preview-qtl-61328"
+    }
+  ]
+}

@@ -1,0 +1,964 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "WS298",
+  "phenotype_perturbation_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000001",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00004402"
+      ],
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "RNA interference",
+          "source_reagent_identifier": "sjj_B0414.1"
+        }
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00015175",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00000001"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000002",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00004402"
+      ],
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "RNA interference",
+          "source_reagent_identifier": "sjj_B0511.9"
+        }
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00015235",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00000002"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00004651"
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00019689",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        },
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00019688",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        },
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00019685",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00000224"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00004651"
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00020553",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00000225"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00004651"
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00017506",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00000226"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00004967",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00002189"
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00003916",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "source_record_identifiers": [
+        "WB:WBRNAi00004967"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00022780",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "perturbation_type_name": "RNA interference",
+      "taxon_curie": "NCBITaxon:6239",
+      "reference_curies": [
+        "WB:WBPaper00005344"
+      ],
+      "target_mapping_dtos": [
+        {
+          "internal": false,
+          "target_identifier": "WB:WBGene00001324",
+          "mapping_type_name": "automated inference",
+          "mapping_method": "Inferred_automatically RNAi_primary"
+        }
+      ],
+      "laboratory_strain_text": "WBStrain00004287",
+      "source_record_identifiers": [
+        "WB:WBRNAi00022780"
+      ]
+    }
+  ],
+  "phenotype_perturbation_annotation_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000001-WBPhenotype:0000050",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004402",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000001",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark \\%lethal range",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity 100 100",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004402",
+          "source_evidence_identifier": "WB:WBRNAi00000001"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000001-WBPhenotype:0001020",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004402",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000001",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0001020"
+      ],
+      "phenotype_statement": "WBPhenotype:0001020",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark 1-2fold",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004402",
+          "source_evidence_identifier": "WB:WBRNAi00000001"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000002-WBPhenotype:0000040",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004402",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000002",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000040"
+      ],
+      "phenotype_statement": "WBPhenotype:0000040",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark <200 cells",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004402",
+          "source_evidence_identifier": "WB:WBRNAi00000002"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000002-WBPhenotype:0000050",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004402",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000002",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark \\%lethal range",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity 100 100",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004402",
+          "source_evidence_identifier": "WB:WBRNAi00000002"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224-WBPhenotype:0000050-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000224",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000050",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000224"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224-WBPhenotype:0000062-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000224",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000062"
+      ],
+      "phenotype_statement": "WBPhenotype:0000062",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000062",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000224"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224-WBPhenotype:0000535-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000224",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000535"
+      ],
+      "phenotype_statement": "WBPhenotype:0000535",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000535",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000224"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224-WBPhenotype:0000689-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000224",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000689"
+      ],
+      "phenotype_statement": "WBPhenotype:0000689",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000689",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000224"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000224-WBPhenotype:0000886-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000224",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000886"
+      ],
+      "phenotype_statement": "WBPhenotype:0000886",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000886",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000224"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225-WBPhenotype:0000050-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000225",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000050",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000225"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225-WBPhenotype:0000062-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000225",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000062"
+      ],
+      "phenotype_statement": "WBPhenotype:0000062",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000062",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000225"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225-WBPhenotype:0000535-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000225",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000535"
+      ],
+      "phenotype_statement": "WBPhenotype:0000535",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000535",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000225"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225-WBPhenotype:0000689-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000225",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000689"
+      ],
+      "phenotype_statement": "WBPhenotype:0000689",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000689",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000225"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000225-WBPhenotype:0000886-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000225",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000886"
+      ],
+      "phenotype_statement": "WBPhenotype:0000886",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000886",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000225"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226-WBPhenotype:0000050-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000226",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000050",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000226"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226-WBPhenotype:0000062-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000226",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000062"
+      ],
+      "phenotype_statement": "WBPhenotype:0000062",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000062",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000226"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226-WBPhenotype:0000535-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000226",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000535"
+      ],
+      "phenotype_statement": "WBPhenotype:0000535",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000535",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000226"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226-WBPhenotype:0000689-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000226",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000689"
+      ],
+      "phenotype_statement": "WBPhenotype:0000689",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000689",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000226"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00000226-WBPhenotype:0000886-not",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00004651",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00000226",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000886"
+      ],
+      "phenotype_statement": "WBPhenotype:0000886",
+      "negated": true,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype_not_observed",
+          "value_text": "WBPhenotype:0000886",
+          "source_path": "RNAi.Phenotype_not_observed"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00004651",
+          "source_evidence_identifier": "WB:WBRNAi00000226"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00004967-WBPhenotype:0000050",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00002189",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00004967",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000050"
+      ],
+      "phenotype_statement": "WBPhenotype:0000050",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark equal first cleavage\\; P granules fail to localize\\; some escapers become agametic adults",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity_description \\%lethal range",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity 52 54",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00002189",
+          "source_evidence_identifier": "WB:WBRNAi00004967"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00004967-WBPhenotype:0000395",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00002189",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00004967",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000395"
+      ],
+      "phenotype_statement": "WBPhenotype:0000395",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark equal first cleavage\\; P granules fail to localize\\; some escapers become agametic adults",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity_description \\%lethal range",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity 52 54",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00002189",
+          "source_evidence_identifier": "WB:WBRNAi00004967"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00004967-WBPhenotype:0001302",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00002189",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00004967",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0001302"
+      ],
+      "phenotype_statement": "WBPhenotype:0001302",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark equal first cleavage\\; P granules fail to localize\\; some escapers become agametic adults",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity_description \\%lethal range",
+          "source_path": "RNAi.Phenotype"
+        },
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Quantity 52 54",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00002189",
+          "source_evidence_identifier": "WB:WBRNAi00004967"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "WB:preview-WBRNAi00022780-WBPhenotype:0000054",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "WB"
+      },
+      "evidence_curie": "WB:WBPaper00005344",
+      "phenotype_relation_name": "has_phenotype",
+      "phenotype_perturbation_subject_identifier": "WB:preview-WBRNAi00022780",
+      "phenotype_term_curies": [
+        "WB:WBPhenotype:0000054"
+      ],
+      "phenotype_statement": "WBPhenotype:0000054",
+      "negated": false,
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "Phenotype",
+          "value_text": "Remark RNAi resulted in 24\\% lethality in lin-1(e1275) animals",
+          "source_path": "RNAi.Phenotype"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "WB:WBPaper00005344",
+          "source_evidence_identifier": "WB:WBRNAi00022780"
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,7 @@ imports:
   - ontologyTerm
   - affectedGenomicModel
   - phenotypeAndDiseaseAnnotation
+  - phenotypeObservation
   - variantDTO
   - biologicalEntitySet
   - expression
@@ -510,10 +511,74 @@ slots:
     inlined: true
     inlined_as_list: true
 
+  quantitative_trait_locus_ingest_set:
+    description: Proposed submission collection for QuantitativeTraitLocus.
+    range: QuantitativeTraitLocusDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_locus_annotation_ingest_set:
+    description: Proposed submission collection for LocusPhenotypeAnnotation.
+    range: LocusPhenotypeAnnotationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_perturbation_ingest_set:
+    description: Proposed submission collection for PhenotypePerturbation.
+    range: PhenotypePerturbationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_experiment_ingest_set:
+    description: Proposed submission collection for PhenotypeExperiment.
+    range: PhenotypeExperimentDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_population_ingest_set:
+    description: Proposed submission collection for PhenotypePopulation.
+    range: PhenotypePopulationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_perturbation_annotation_ingest_set:
+    description: Proposed submission collection for PerturbationPhenotypeAnnotation.
+    range: PerturbationPhenotypeAnnotationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  phenotype_experiment_annotation_ingest_set:
+    description: Proposed submission collection for ExperimentPhenotypeAnnotation.
+    range: ExperimentPhenotypeAnnotationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
+  quantitative_phenotype_observation_ingest_set:
+    description: Proposed submission collection for QuantitativePhenotypeObservation.
+    range: QuantitativePhenotypeObservationDTO
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+
 classes:
   Ingest:
     tree_root: true
     slots:
+      - quantitative_trait_locus_ingest_set
+      - phenotype_locus_annotation_ingest_set
+      - phenotype_perturbation_ingest_set
+      - phenotype_experiment_ingest_set
+      - phenotype_population_ingest_set
+      - phenotype_perturbation_annotation_ingest_set
+      - phenotype_experiment_annotation_ingest_set
+      - quantitative_phenotype_observation_ingest_set
       - linkml_version
       - alliance_member_release_version
       - allele_ingest_set
