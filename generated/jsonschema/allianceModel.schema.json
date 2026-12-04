@@ -36767,14 +36767,7 @@
                     "type": "string"
                 },
                 "phenotype_annotation_subject": {
-                    "anyOf": [
-                        {
-                            "$ref": "#/$defs/BiologicalEntity"
-                        },
-                        {
-                            "type": "null"
-                        }
-                    ],
+                    "$ref": "#/$defs/QuantitativeTraitLocus",
                     "description": "The biological entity (e.g. gene, allele, genotype) to which the phenotype is associated, by direct curation."
                 },
                 "phenotype_description": {
@@ -36808,10 +36801,6 @@
                         }
                     ],
                     "description": "Optional shared experimental context; the annotation subject retains its own identity."
-                },
-                "phenotype_locus_subject": {
-                    "$ref": "#/$defs/QuantitativeTraitLocus",
-                    "description": "Mapped locus subject."
                 },
                 "phenotype_qualifiers": {
                     "description": "Zero or more simultaneous qualifiers. Use this plural field for new submissions; do not also submit legacy qualifier.",
@@ -36917,7 +36906,7 @@
                 }
             },
             "required": [
-                "phenotype_locus_subject",
+                "phenotype_annotation_subject",
                 "phenotype_annotation_object",
                 "data_provider",
                 "relation",
@@ -37065,6 +37054,11 @@
                     "description": "Classifies the entity as private (for internal use) or not (for public use).",
                     "type": "boolean"
                 },
+                "locus_identifier": {
+                    "description": "Identifier of the mapped quantitative trait locus.",
+                    "pattern": "\\S",
+                    "type": "string"
+                },
                 "measurement_dtos": {
                     "description": "Outcome measurements attached to this specific qualitative assertion, only where the source supports that attachment.",
                     "items": {
@@ -37144,11 +37138,6 @@
                         "string",
                         "null"
                     ]
-                },
-                "phenotype_locus_subject_identifier": {
-                    "description": "Source locus identifier.",
-                    "pattern": "\\S",
-                    "type": "string"
                 },
                 "phenotype_qualifier_dtos": {
                     "description": "Zero or more simultaneous qualifiers. Use this plural field for new submissions; do not also submit legacy qualifier.",
@@ -37240,7 +37229,7 @@
                 }
             },
             "required": [
-                "phenotype_locus_subject_identifier",
+                "locus_identifier",
                 "data_provider_dto",
                 "internal"
             ],
@@ -47016,7 +47005,7 @@
                 ]
             },
             "properties": {
-                "agent_identifier": {
+                "agent_curie": {
                     "description": "Resolved person, laboratory or organization if available.",
                     "pattern": "\\S",
                     "type": [
@@ -47121,10 +47110,10 @@
                 "anyOf": [
                     {
                         "properties": {
-                            "agent_identifier": {}
+                            "agent_curie": {}
                         },
                         "required": [
-                            "agent_identifier"
+                            "agent_curie"
                         ]
                     },
                     {
@@ -49067,7 +49056,7 @@
                 ]
             },
             "properties": {
-                "attributed_to_identifiers": {
+                "attributed_to_curies": {
                     "description": "Person credited as evidence by the source; not necessarily the submitter.",
                     "items": {
                         "pattern": "\\S",
@@ -49224,13 +49213,13 @@
                     },
                     {
                         "properties": {
-                            "attributed_to_identifiers": {
+                            "attributed_to_curies": {
                                 "items": {},
                                 "type": "array"
                             }
                         },
                         "required": [
-                            "attributed_to_identifiers"
+                            "attributed_to_curies"
                         ]
                     },
                     {
@@ -49359,7 +49348,7 @@
                         "null"
                     ]
                 },
-                "description": {
+                "experiment_description": {
                     "description": "Original context or protocol description.",
                     "pattern": "\\S",
                     "type": [
@@ -49631,7 +49620,7 @@
                         "null"
                     ]
                 },
-                "description": {
+                "experiment_description": {
                     "description": "Original context or protocol description.",
                     "pattern": "\\S",
                     "type": [
@@ -50579,14 +50568,6 @@
                         "null"
                     ]
                 },
-                "description": {
-                    "description": "Source perturbation description.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "internal": {
                     "description": "Classifies the entity as private (for internal use) or not (for public use).",
                     "type": "boolean"
@@ -50610,6 +50591,14 @@
                     "description": "Entity is no longer current.",
                     "type": [
                         "boolean",
+                        "null"
+                    ]
+                },
+                "perturbation_description": {
+                    "description": "Source perturbation description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -50801,14 +50790,6 @@
                         "null"
                     ]
                 },
-                "description": {
-                    "description": "Source perturbation description.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "internal": {
                     "description": "Classifies the entity as private (for internal use) or not (for public use).",
                     "type": "boolean"
@@ -50841,6 +50822,14 @@
                     "description": "Entity is no longer current.",
                     "type": [
                         "boolean",
+                        "null"
+                    ]
+                },
+                "perturbation_description": {
+                    "description": "Source perturbation description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -51063,14 +51052,6 @@
                         "null"
                     ]
                 },
-                "description": {
-                    "description": "Source sample description.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "genetic_sex": {
                     "description": "Existing Genetic Sex vocabulary; preserve ambiguous source sex separately.",
                     "type": [
@@ -51101,6 +51082,14 @@
                     "description": "Entity is no longer current.",
                     "type": [
                         "boolean",
+                        "null"
+                    ]
+                },
+                "population_description": {
+                    "description": "Source sample description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -51275,14 +51264,6 @@
                         "null"
                     ]
                 },
-                "description": {
-                    "description": "Source sample description.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "genetic_sex_name": {
                     "description": "Existing Genetic Sex vocabulary; preserve ambiguous source sex separately.",
                     "pattern": "\\S",
@@ -51323,6 +51304,14 @@
                     "description": "Entity is no longer current.",
                     "type": [
                         "boolean",
+                        "null"
+                    ]
+                },
+                "population_description": {
+                    "description": "Source sample description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
@@ -52428,14 +52417,6 @@
                         "null"
                     ]
                 },
-                "description": {
-                    "description": "Source treatment description.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "dose_lower_bound": {
                     "description": "Lower bound of applied dose.",
                     "type": [
@@ -52549,6 +52530,14 @@
                         "null"
                     ]
                 },
+                "treatment_description": {
+                    "description": "Source treatment description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "treatment_type": {
                     "description": "Term from phenotype treatment types.",
                     "type": [
@@ -52603,10 +52592,10 @@
                     },
                     {
                         "properties": {
-                            "description": {}
+                            "treatment_description": {}
                         },
                         "required": [
-                            "description"
+                            "treatment_description"
                         ]
                     }
                 ]
@@ -52703,14 +52692,6 @@
                 "db_date_updated": {
                     "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
                     "format": "date-time",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "description": {
-                    "description": "Source treatment description.",
-                    "pattern": "\\S",
                     "type": [
                         "string",
                         "null"
@@ -52826,6 +52807,14 @@
                         "null"
                     ]
                 },
+                "treatment_description": {
+                    "description": "Source treatment description.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "treatment_type_name": {
                     "description": "Term from phenotype treatment types.",
                     "pattern": "\\S",
@@ -52881,10 +52870,10 @@
                     },
                     {
                         "properties": {
-                            "description": {}
+                            "treatment_description": {}
                         },
                         "required": [
-                            "description"
+                            "treatment_description"
                         ]
                     }
                 ]
@@ -54557,14 +54546,6 @@
                         "null"
                     ]
                 },
-                "name": {
-                    "description": "Source QTL name.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "obsolete": {
                     "description": "Entity is no longer current.",
                     "type": [
@@ -54595,6 +54576,19 @@
                         "string",
                         "null"
                     ]
+                },
+                "qtl_full_name": {
+                    "description": "Source QTL name.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "qtl_symbol": {
+                    "description": "Source QTL symbol.",
+                    "pattern": "\\S",
+                    "type": "string"
                 },
                 "references": {
                     "description": "References supplied with the locus.",
@@ -54647,11 +54641,6 @@
                         "null"
                     ]
                 },
-                "symbol": {
-                    "description": "Source QTL symbol.",
-                    "pattern": "\\S",
-                    "type": "string"
-                },
                 "taxon": {
                     "description": "The taxon from which the biological entity derives.",
                     "type": "string"
@@ -54672,7 +54661,7 @@
                 }
             },
             "required": [
-                "symbol",
+                "qtl_symbol",
                 "taxon",
                 "data_provider",
                 "internal"
@@ -54781,14 +54770,6 @@
                         "null"
                     ]
                 },
-                "name": {
-                    "description": "Source QTL name.",
-                    "pattern": "\\S",
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
                 "note_dtos": {
                     "items": {
                         "$ref": "#/$defs/NoteDTO"
@@ -54828,6 +54809,19 @@
                         "string",
                         "null"
                     ]
+                },
+                "qtl_full_name": {
+                    "description": "Source QTL name.",
+                    "pattern": "\\S",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "qtl_symbol": {
+                    "description": "Source QTL symbol.",
+                    "pattern": "\\S",
+                    "type": "string"
                 },
                 "reference_curies": {
                     "description": "References supplied with the locus.",
@@ -54872,11 +54866,6 @@
                         "null"
                     ]
                 },
-                "symbol": {
-                    "description": "Source QTL symbol.",
-                    "pattern": "\\S",
-                    "type": "string"
-                },
                 "taxon_curie": {
                     "description": "Curie of the NCBITaxonTerm representing the taxon from which the biological entity derives",
                     "type": "string"
@@ -54897,7 +54886,7 @@
                 }
             },
             "required": [
-                "symbol",
+                "qtl_symbol",
                 "taxon_curie",
                 "data_provider_dto",
                 "internal"
