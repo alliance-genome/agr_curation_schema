@@ -33089,7 +33089,8 @@
                         {
                             "type": "null"
                         }
-                    ]
+                    ],
+                    "description": "The free text summary or description of the dataset. The note_type_name must be 'htp_expression_dataset_summary'."
                 },
                 "note_dtos": {
                     "items": {
@@ -33122,7 +33123,7 @@
                     ]
                 },
                 "reference_curies": {
-                    "description": "External reference curies used for ingest",
+                    "description": "The list of publications associated with this dataset",
                     "items": {
                         "type": "string"
                     },
@@ -33416,6 +33417,13 @@
                         "string",
                         "null"
                     ]
+                },
+                "where_expressed_statement": {
+                    "description": "The MOD's free-text description of where the sample was taken from (FMS whereExpressedStatement).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 }
             },
             "required": [
@@ -33542,11 +33550,11 @@
                     ]
                 },
                 "expression_assay_curie": {
-                    "description": "The assay used to experimentally determine gene expression.",
-                    "type": "string"
+                    "$ref": "#/$defs/HighThroughputExpressionAssayValues",
+                    "description": "ID of the type of assay used for this sample; sample or experiment property? See enumeration below."
                 },
                 "genetic_sex_name": {
-                    "description": "Name of term from the 'Genetic sexes' vocabulary",
+                    "description": "Name of the term from the 'Genetic sexes' vocabulary for the sex of the organism the sample came from",
                     "type": [
                         "string",
                         "null"
@@ -33610,7 +33618,7 @@
                 "microarray_sample_details_dto": {
                     "anyOf": [
                         {
-                            "$ref": "#/$defs/MicroarraySampleDetails"
+                            "$ref": "#/$defs/MicroarraySampleDetailsDTO"
                         },
                         {
                             "type": "null"
@@ -33626,6 +33634,7 @@
                     ]
                 },
                 "note_dtos": {
+                    "description": "Free text notes about the sample. The note_type_name must be 'htp_expression_dataset_sample_note'.",
                     "items": {
                         "$ref": "#/$defs/NoteDTO"
                     },
@@ -33675,6 +33684,13 @@
                         "string",
                         "null"
                     ]
+                },
+                "where_expressed_statement": {
+                    "description": "The MOD's free-text description of where the sample was taken from (FMS whereExpressedStatement).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 }
             },
             "required": [
@@ -33718,7 +33734,10 @@
                 "MMO:0000664",
                 "MMO:0000666",
                 "MMO:0000000",
-                "MMO:0000862"
+                "MMO:0000862",
+                "MMO:0000869",
+                "MMO:0000656",
+                "MMO:0000868"
             ],
             "title": "HighThroughputExpressionAssayValues",
             "type": "string"
@@ -36615,6 +36634,88 @@
                 "internal"
             ],
             "title": "MicroarraySampleDetails",
+            "type": "object"
+        },
+        "MicroarraySampleDetailsDTO": {
+            "additionalProperties": false,
+            "description": "A DTO entry with microarray-specific metadata",
+            "properties": {
+                "channel_id": {
+                    "description": "for microarray experiments, channel ID",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "channel_number": {
+                    "description": "for micorarray data, which channel this sample is in, 1 or 2",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "created_by_curie": {
+                    "description": "Curie of the Person object representing the individual that created the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_created": {
+                    "description": "The date on which an entity was created. This can be applied to nodes or edges.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "date_updated": {
+                    "description": "Date on which an entity was last modified.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_created": {
+                    "description": "The date on which an entity was created in the Alliance database.  This is distinct from date_created, which represents the date when the entity was originally created (i.e. at the MOD for imported data).",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "db_date_updated": {
+                    "description": "Date on which an entity was last modified in the Alliance database.  This is distinct from date_updated, which represents the date when the entity was last modified and may predate import into the Alliance database.",
+                    "format": "date-time",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "internal": {
+                    "description": "Classifies the entity as private (for internal use) or not (for public use).",
+                    "type": "boolean"
+                },
+                "obsolete": {
+                    "description": "Entity is no longer current.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "updated_by_curie": {
+                    "description": "Curie of the Person object representing the individual that updated the entity",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "internal"
+            ],
+            "title": "MicroarraySampleDetailsDTO",
             "type": "object"
         },
         "ModCorpusAssociation": {
@@ -47397,7 +47498,8 @@
                 "OBI:0000423",
                 "OBI:0000876",
                 "OBI:0002573",
-                "OBI:0002627"
+                "OBI:0002627",
+                "OBI:0000894"
             ],
             "title": "SampleTypeValues",
             "type": "string"
@@ -51217,8 +51319,8 @@
                         "null"
                     ]
                 },
-                "stage_uberon_slim_term_curies": {
-                    "description": "The high-level UBERON slim terms that apply to the developmental range of the TemporalContext component of an ExpressionPattern. The following UBERON terms are allowed: UBERON:0000068, UBERON:0000113. A non-UBERON term is also allowed: post embryonic, pre-adult.",
+                "stage_uberon_slim_term_names": {
+                    "description": "Names of terms from the 'stage_uberon_slim_terms' vocabulary: the high-level UBERON slim terms that apply to the developmental range of the TemporalContext component of an ExpressionPattern. The following UBERON terms are allowed: UBERON:0000068, UBERON:0000113. A non-UBERON term is also allowed: post embryonic, pre-adult.",
                     "items": {
                         "type": "string"
                     },
