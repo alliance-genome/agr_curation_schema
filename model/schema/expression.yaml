@@ -200,6 +200,7 @@ classes:
           TemporalContext terms of the expression_pattern together with
           when_expressed_free_text.
       where_expressed_statement:
+        required: true
         notes: >-
           Not submitted. Assembled programmatically after ingest from the
           AnatomicalSite terms of the expression_pattern together with
@@ -288,7 +289,7 @@ classes:
       - developmental_stage_stop_curie
       - age
       - temporal_qualifier_names
-      - stage_uberon_slim_term_curies
+      - stage_uberon_slim_term_names
 
   AnatomicalSite:
     is_a: AuditedObject
@@ -821,9 +822,10 @@ slots:
     range: VocabularyTerm
     multivalued: true
 
-  stage_uberon_slim_term_curies:
+  stage_uberon_slim_term_names:
     description: >-
-      The high-level UBERON slim terms that apply to the developmental range
+      Names of terms from the 'stage_uberon_slim_terms' vocabulary: the
+      high-level UBERON slim terms that apply to the developmental range
       of the TemporalContext component of an ExpressionPattern. The following
       UBERON terms are allowed: UBERON:0000068, UBERON:0000113. A non-UBERON
       term is also allowed: post embryonic, pre-adult.
@@ -876,14 +878,14 @@ slots:
       anatomical site ontology term labels and/or free text.
     notes: >-
       Corresponds to whereExpressedStatement in frozen JSON schema.
-      Not submitted: assembled programmatically after ingest from the
-      AnatomicalSite terms of the ExpressionPattern together with
-      where_expressed_free_text, and therefore absent from the expression
-      annotation DTOs.
-    domain: ExpressionAnnotation
+      On ExpressionAnnotation this slot is not submitted: it is assembled
+      programmatically after ingest from the AnatomicalSite terms of the
+      ExpressionPattern together with where_expressed_free_text, and is
+      therefore absent from the expression annotation DTOs. Other classes
+      that reuse this slot (e.g. HTPExpressionDatasetSampleAnnotation) do
+      accept it on submission.
     range: string
     multivalued: false
-    required: true
 
   where_expressed_free_text:
     description: >-

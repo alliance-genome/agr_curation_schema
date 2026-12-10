@@ -1,0 +1,27 @@
+{
+  "linkml_version": "2.4.0",
+  "high_throughput_expression_dataset_sample_annotation_ingest_set": [
+    {
+      "htp_expression_sample_title": "Adult brain, replicate 1",
+      "htp_expression_sample_type_curie": "OBI:0000869",
+      "expression_assay_curie": "MMO:0000648",
+      "dataset_ids": [
+        "GEO:GSE12345"
+      ],
+      "microarray_sample_details_dto": {
+        "channel_id": "GSM123456_ch1",
+        "channel_number": 1,
+        "data_provider": {
+          "abbreviation": "MGI",
+          "internal": false
+        },
+        "internal": false
+      },
+      "data_provider_dto": {
+        "source_organization_abbreviation": "MGI",
+        "internal": false
+      },
+      "internal": false
+    }
+  ]
+}

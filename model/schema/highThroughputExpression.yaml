@@ -103,10 +103,11 @@ classes:
         required: true
       date_created:
         required: true
-      related_note:
+      note_dto:
         description: >-
-          When using the "summary" note type, this is the free text summary or description of the dataset
-      references:
+          The free text summary or description of the dataset. The note_type_name
+          must be 'htp_expression_dataset_summary'.
+      reference_curies:
         description: >-
           The list of publications associated with this dataset
 
@@ -120,6 +121,7 @@ classes:
       - htp_expression_sample_type # sampleType in agr_schemas json
       - htp_expression_sample_age # sampleAge in agr_schemas json
       - htp_expression_sample_locations # sampleLocations in agr_schemas json
+      - where_expressed_statement # sampleLocations.whereExpressedStatement in agr_schemas json
       - abundance # abundance in agr_schemas json
       - genomic_information # genomicInformation in agr_schemas json
       - taxon # taxonId in agr_schemas json
@@ -137,6 +139,10 @@ classes:
       htp_expression_sample:
         description: >-
           The dataset for this sample object
+      where_expressed_statement:
+        description: >-
+          The MOD's free-text description of where the sample was taken from
+          (FMS whereExpressedStatement).
       genetic_sex:
         description: >-
           The sex of the organism the sample came from
@@ -172,6 +178,7 @@ classes:
       - htp_expression_sample_type_curie # sampleType in agr_schemas json
       - htp_expression_sample_age_dto # sampleAge in agr_schemas json
       - htp_expression_sample_location_dtos # sampleLocations in agr_schemas json
+      - where_expressed_statement # sampleLocations.whereExpressedStatement in agr_schemas json
       - abundance # abundance in agr_schemas json
       - genomic_information_dto # genomicInformation in agr_schemas json
       - taxon_curie # taxonId in agr_schemas json
@@ -190,14 +197,23 @@ classes:
         description: >-
           The ID for this sample object, MOD or external database ID (ex: GEO);
           primaryId and secondaryId
-      genetic_sex:
+      where_expressed_statement:
         description: >-
-          The sex of the organism the sample came from
-      expression_assay_used:
+          The MOD's free-text description of where the sample was taken from
+          (FMS whereExpressedStatement).
+      genetic_sex_name:
+        description: >-
+          Name of the term from the 'Genetic sexes' vocabulary for the sex of
+          the organism the sample came from
+      expression_assay_curie:
         description: >-
           ID of the type of assay used for this sample; sample or experiment property? See enumeration below.
         range: high_throughput_expression_assay_values
         required: true
+      note_dtos:
+        description: >-
+          Free text notes about the sample. The note_type_name must be
+          'htp_expression_dataset_sample_note'.
       htp_expression_sample_title:
         required: true
       dataset_ids:
@@ -214,8 +230,8 @@ classes:
                 htp_expression_sample_title:
                   required: true
           description: >-
-            At least htp_expression_sample_id, dataset_ids, expression_assay_used, and htp_expression_sample_type should be populated OR
-            at least htp_expression_sample_title, dataset_ids, expression_assay_used, and htp_expression_sample_type should be populated
+            At least htp_expression_sample_dto, dataset_ids, expression_assay_curie, and htp_expression_sample_type_curie should be populated OR
+            at least htp_expression_sample_title, dataset_ids, expression_assay_curie, and htp_expression_sample_type_curie should be populated
 
   ExternalDataBaseEntity: # htpId.json in agr_schemas
     is_a: CurieObject
@@ -272,6 +288,14 @@ classes:
     is_a: SubmittedObject
     description: >-
       An entry with microarray-specific metadata
+    slots:
+      - channel_id # channelId in agr_schemas json
+      - channel_number # channelNum in agr_schemas json
+
+  MicroarraySampleDetailsDTO:
+    is_a: AuditedObjectDTO
+    description: >-
+      A DTO entry with microarray-specific metadata
     slots:
       - channel_id # channelId in agr_schemas json
       - channel_number # channelNum in agr_schemas json
@@ -505,14 +529,12 @@ slots:
   channel_id: # channelId in agr_schemas json
     description: >-
       for microarray experiments, channel ID
-    domain: MicroarraySampleDetails
     range: string
     multivalued: false
 
   channel_number: # channelNum in agr_schemas json
     description: >-
       for micorarray data, which channel this sample is in, 1 or 2
-    domain: MicroarraySampleDetails
     range: integer # enum [1,2]
     multivalued: false
 
@@ -533,7 +555,7 @@ slots:
     description: >-
       A collection of information that represents the strain or genomic background of the sample, either an id or free text
     inlined: true
-    domain: HTPExpressionDatasetSampleAnnotation
+    domain: HTPExpressionDatasetSampleAnnotationDTO
     range: BioSampleGenomicInformationDTO
 
   htp_expression_dataset: # datasetId in agr_schemas datasetAnnotation.json
@@ -625,8 +647,8 @@ slots:
     description: >-
       collection of information that is specific for microarray samples
     inlined: true
-    domain: HTPExpressionDatasetSampleAnnotation
-    range: MicroarraySampleDetails
+    domain: HTPExpressionDatasetSampleAnnotationDTO
+    range: MicroarraySampleDetailsDTO
 
   number_of_channels:
     description: >-
@@ -696,6 +718,7 @@ enums:
       OBI:0000876:
       OBI:0002573:
       OBI:0002627:
+      OBI:0000894:
 
   sequencing_format_values:
     permissible_values:
@@ -712,3 +735,6 @@ enums:
       MMO:0000666:
       MMO:0000000:
       MMO:0000862:
+      MMO:0000869:
+      MMO:0000656:
+      MMO:0000868:

@@ -1,9 +1,144 @@
 {
   "linkml_version": "2.4.0",
   "high_throughput_expression_dataset_annotation_ingest_set": [
-
+    {
+      "htp_expression_dataset_dto": {
+        "curie": "GEO:GSE12345",
+        "secondary_identifiers": [
+          "ArrayExpress:E-GEOD-12345"
+        ],
+        "preferred_cross_reference_dto": {
+          "referenced_curie": "MGI:E-GEOD-12345",
+          "page_area": "htp/dataset",
+          "display_name": "E-GEOD-12345",
+          "prefix": "MGI",
+          "internal": false
+        },
+        "internal": false
+      },
+      "name": "Gene expression in adult mouse brain and liver",
+      "reference_curies": [
+        "PMID:12345678"
+      ],
+      "note_dto": {
+        "free_text": "Transcription profiling by array of adult C57BL/6J brain and liver.",
+        "note_type_name": "htp_expression_dataset_summary",
+        "internal": false
+      },
+      "number_of_channels": 1,
+      "category_tag_names": [
+        "tissue specific"
+      ],
+      "date_created": "2026-11-01T00:00:00+00:00",
+      "data_provider_dto": {
+        "source_organization_abbreviation": "MGI",
+        "internal": false
+      },
+      "created_by_curie": "MGI",
+      "updated_by_curie": "MGI",
+      "internal": false
+    }
   ],
   "high_throughput_expression_dataset_sample_annotation_ingest_set": [
-
+    {
+      "htp_expression_sample_dto": {
+        "curie": "GEO:GSM123456",
+        "internal": false
+      },
+      "htp_expression_sample_title": "Adult brain, replicate 1",
+      "htp_expression_sample_type_curie": "OBI:0000869",
+      "expression_assay_curie": "MMO:0000648",
+      "htp_expression_sample_age_dto": {
+        "age": "P56",
+        "when_expressed_stage_name": "TS28",
+        "stage_dto": {
+          "developmental_stage_start_curie": "MmusDv:0000110",
+          "stage_uberon_slim_term_names": [
+            "UBERON:0000113"
+          ],
+          "internal": false
+        },
+        "internal": false
+      },
+      "htp_expression_sample_location_dtos": [
+        {
+          "anatomical_structure_curie": "EMAPA:16894",
+          "anatomical_structure_uberon_term_curies": [
+            "UBERON:0001016"
+          ],
+          "internal": false
+        },
+        {
+          "anatomical_structure_curie": "EMAPA:35718",
+          "anatomical_structure_uberon_term_other": true,
+          "internal": false
+        }
+      ],
+      "where_expressed_statement": "adult brain",
+      "genomic_information_dto": {
+        "agm_identifier": "MGI:3028467",
+        "biosample_agm_type_name": "strain",
+        "internal": false
+      },
+      "taxon_curie": "NCBITaxon:10090",
+      "genetic_sex_name": "male",
+      "note_dtos": [
+        {
+          "free_text": "Pooled from three animals.",
+          "note_type_name": "htp_expression_dataset_sample_note",
+          "internal": false
+        }
+      ],
+      "dataset_ids": [
+        "GEO:GSE12345"
+      ],
+      "microarray_sample_details_dto": {
+        "channel_id": "GSM123456_ch1",
+        "channel_number": 1,
+        "internal": false
+      },
+      "data_provider_dto": {
+        "source_organization_abbreviation": "MGI",
+        "internal": false
+      },
+      "created_by_curie": "MGI",
+      "updated_by_curie": "MGI",
+      "internal": false
+    },
+    {
+      "htp_expression_sample_dto": {
+        "curie": "GEO:GSM654321",
+        "internal": false
+      },
+      "htp_expression_sample_title": "Mixed-stage hermaphrodites, whole organism",
+      "htp_expression_sample_type_curie": "OBI:0000894",
+      "expression_assay_curie": "MMO:0000869",
+      "htp_expression_sample_location_dtos": [
+        {
+          "anatomical_structure_curie": "WBbt:0007833",
+          "anatomical_structure_uberon_term_curies": [
+            "UBERON:0000468"
+          ],
+          "internal": false
+        }
+      ],
+      "where_expressed_statement": "whole organism",
+      "genomic_information_dto": {
+        "biosample_text": "N2",
+        "internal": false
+      },
+      "taxon_curie": "NCBITaxon:6239",
+      "sequencing_format": "single",
+      "dataset_ids": [
+        "GEO:GSE654321"
+      ],
+      "data_provider_dto": {
+        "source_organization_abbreviation": "WB",
+        "internal": false
+      },
+      "created_by_curie": "WB",
+      "updated_by_curie": "WB",
+      "internal": false
+    }
   ]
 }

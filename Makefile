@@ -259,6 +259,7 @@ SCHEMA_TEST_EXAMPLES_INVALID := \
 	allele_invalid \
 	disease_allele_invalid \
 	gene_expression_invalid \
+	htp_microarray_sample_details_entity_invalid \
 	missing_version \
 	variant_invalid \
 
