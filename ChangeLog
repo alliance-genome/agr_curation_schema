@@ -1,6 +1,21 @@
 CHANGES
 =======
 
+Unreleased
+----------
+
+* SCRUM-7070 BREAKING for submitters: TemporalContextDTO.stage_uberon_slim_term_curies renamed to
+  stage_uberon_slim_term_names (values are names from the stage_uberon_slim_terms vocabulary)
+* SCRUM-7070 BREAKING for submitters: HTPExpressionDatasetSampleAnnotationDTO.expression_assay_curie is
+  now restricted to high_throughput_expression_assay_values
+* SCRUM-7070 add where_expressed_statement to HTPExpressionDatasetSampleAnnotation and its DTO; the slot
+  no longer has an ExpressionAnnotation domain and is required only on ExpressionAnnotation
+* SCRUM-7070 add MicroarraySampleDetailsDTO as the range of microarray_sample_details_dto (no longer
+  requires data_provider)
+* SCRUM-7070 fix HTP DTO slot domains and slot_usage entries that pointed at entity slots
+* SCRUM-7070 add MMO:0000869, MMO:0000656, MMO:0000868 to high_throughput_expression_assay_values and
+  OBI:0000894 to sample_type_values
+
 * add disease examples
 * add allele set
 * add validator and example data
