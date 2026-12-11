@@ -1,0 +1,17 @@
+{
+  "linkml_version": "2.21.0",
+  "media_file_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "MGI:EXAMPLE_FILE",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "media_file_name": "example.jpg",
+      "media_availability": "withheld",
+      "media_width": -1,
+      "media_height": 100
+    }
+  ]
+}
