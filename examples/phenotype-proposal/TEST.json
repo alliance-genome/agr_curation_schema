@@ -1,0 +1,46 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "SYNTHETIC TEST ONLY",
+  "phenotype_gene_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "TEST:phenotype-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "MGI"
+      },
+      "gene_identifier": "TEST:gene-1",
+      "phenotype_statement": "Synthetic phenotype assertion; not biological evidence",
+      "negated": false,
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "TEST:reference-1",
+          "evidence_code_curies": [
+            "ECO:0000314"
+          ],
+          "evidence_text": "Synthetic testing fixture only",
+          "attributed_to_curies": [
+            "TEST:person-1"
+          ],
+          "with_from_identifiers": [
+            "TEST:evidence-1"
+          ]
+        }
+      ],
+      "comparison_context": "Synthetic comparator context",
+      "comparator_experiment_identifier": "TEST:experiment-2",
+      "measurement_dtos": [
+        {
+          "internal": false,
+          "measurement_type_name": "penetrance",
+          "numerator": 2,
+          "denominator": 10,
+          "value": 20,
+          "unit_label": "%",
+          "source_value": "2/10"
+        }
+      ]
+    }
+  ]
+}

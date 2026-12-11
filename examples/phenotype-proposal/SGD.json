@@ -1,0 +1,2237 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_experiment_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7627143-group-0-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000042926",
+      "laboratory_strain_text": "DUY4a",
+      "assay_term_curies": [
+        "APO:0000020"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274803",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "0"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7628378-group-1-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000058990",
+      "laboratory_strain_text": "YEK12",
+      "assay_term_curies": [
+        "APO:0000020"
+      ],
+      "mutant_type_curie": "APO:0000014",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "731663",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7628378",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "temperature",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "elevated temperature",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_value",
+              "value_text": "37",
+              "source_path": "nex.phenotypeannotation_cond.condition_value"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_unit",
+              "value_text": "\u00b0C",
+              "source_path": "nex.phenotypeannotation_cond.condition_unit"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "1",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "elevated temperature; 37; \u00b0C"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274910",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "1"
+        },
+        {
+          "internal": false,
+          "property_name": "allele_comment",
+          "value_text": "Q143R, S240P, S273P, L368Q"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-1-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "624567",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "1,10-phenanthroline",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "1",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "1,10-phenanthroline"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "1"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-2-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "653309",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "fluconazole",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "2",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "fluconazole"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "2"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-3-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "655857",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "clotrimazole",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "3",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "clotrimazole"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "3"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-4-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "665787",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "fenpropimorph",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "4",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "fenpropimorph"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "4"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-5-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "677713",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "macrolide antibiotic",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_value",
+              "value_text": "leucanicidin",
+              "source_path": "nex.phenotypeannotation_cond.condition_value"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "5",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "macrolide antibiotic; leucanicidin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "5"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-6-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "677754",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "hygrolidin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "6",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "hygrolidin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "6"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-7-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "678038",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "tubulozole",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "7",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "tubulozole"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "7"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-8-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "678079",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "triazoles",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_value",
+              "value_text": "cyproconazole analog",
+              "source_path": "nex.phenotypeannotation_cond.condition_value"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "8",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "triazoles; cyproconazole analog"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "8"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-9-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "678397",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "enniatin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_value",
+              "value_text": "enniatin derivative",
+              "source_path": "nex.phenotypeannotation_cond.condition_value"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "9",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "enniatin; enniatin derivative"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "9"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-10-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "678818",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "elaiophylin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_value",
+              "value_text": "azalomycin B",
+              "source_path": "nex.phenotypeannotation_cond.condition_value"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "10",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "elaiophylin; azalomycin B"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "10"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-11-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "678907",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "pramocaine",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "11",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "pramocaine"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "11"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-12-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "679006",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "voriconazole",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "12",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "voriconazole"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "12"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-13-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "682264",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "21-deoxyconcanamycin A",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "13",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "21-deoxyconcanamycin A"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "13"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-14-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "682408",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "alborixin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "14",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "alborixin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "14"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-15-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "682830",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "cleisthantin derivative",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "15",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "cleisthantin derivative"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "15"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-16-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "683096",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "concanamycin A",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "16",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "concanamycin A"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "16"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-17-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "683190",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "phleomycin D1",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "17",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "phleomycin D1"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "17"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-18-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "683445",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "nigericin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "18",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "nigericin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "18"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-19-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "683446",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "nigericin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "19",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "nigericin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "19"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-20-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "684126",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "ascomycin",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "20",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "ascomycin"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "20"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-21-experiment",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "reference_curie": "SGD:S000156575",
+      "assay_term_curies": [
+        "APO:0000237"
+      ],
+      "mutant_type_curie": "APO:0000011",
+      "treatment_dtos": [
+        {
+          "internal": false,
+          "treatment_type_name": "environmental condition",
+          "source_property_dtos": [
+            {
+              "internal": false,
+              "property_name": "condition_id",
+              "value_text": "684568",
+              "source_path": "nex.phenotypeannotation_cond.condition_id"
+            },
+            {
+              "internal": false,
+              "property_name": "annotation_id",
+              "value_text": "7786817",
+              "source_path": "nex.phenotypeannotation_cond.annotation_id"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_class",
+              "value_text": "chemical",
+              "source_path": "nex.phenotypeannotation_cond.condition_class"
+            },
+            {
+              "internal": false,
+              "property_name": "condition_name",
+              "value_text": "enniatin A1",
+              "source_path": "nex.phenotypeannotation_cond.condition_name"
+            },
+            {
+              "internal": false,
+              "property_name": "group_id",
+              "value_text": "21",
+              "source_path": "nex.phenotypeannotation_cond.group_id"
+            }
+          ],
+          "treatment_description": "enniatin A1"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "taxonomy_id",
+          "value_text": "274901",
+          "source_path": "nex.phenotypeannotation.taxonomy_id"
+        },
+        {
+          "internal": false,
+          "property_name": "group_id",
+          "value_text": "21"
+        }
+      ]
+    }
+  ],
+  "phenotype_gene_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7627143-group-0",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000042926",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000002620",
+      "phenotype_statement": "inviable",
+      "phenotype_term_curies": [
+        "APO:0000112"
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7627143-group-0-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000042926",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7627143"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:0"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7628378-group-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000058990",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006312",
+      "phenotype_statement": "heat sensitivity: increased",
+      "phenotype_term_curies": [
+        "APO:0000147"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000004"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7628378-group-1-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000058990",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7628378"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:1"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-1",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-1-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:1"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-2",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-2-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:2"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-3",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-3-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:3"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-4",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-4-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:4"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-5",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-5-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:5"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-6",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-6-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:6"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-7",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-7-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:7"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-8",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-8-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:8"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-9",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-9-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:9"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-10",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-10-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:10"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-11",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-11-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:11"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-12",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-12-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:12"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-13",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-13-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:13"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-14",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-14-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:14"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-15",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-15-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:15"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-16",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-16-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:16"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-17",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-17-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:17"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-18",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-18-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:18"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-19",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-19-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:19"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-20",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-20-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:20"
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "SGD:preview-phenotype-7786817-group-21",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "SGD"
+      },
+      "evidence_curie": "SGD:S000156575",
+      "phenotype_relation_name": "has_phenotype",
+      "gene_identifier": "SGD:S000006086",
+      "phenotype_statement": "resistance to chemicals: decreased",
+      "phenotype_term_curies": [
+        "APO:0000087"
+      ],
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "APO:0000003"
+        }
+      ],
+      "phenotype_experiment_identifier": "SGD:preview-phenotype-7786817-group-21-experiment",
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "SGD:S000156575",
+          "source_evidence_identifier": "SGD:phenotypeannotation:7786817"
+        }
+      ],
+      "source_record_identifiers": [
+        "SGD:condition-group:21"
+      ]
+    }
+  ]
+}

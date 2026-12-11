@@ -1,0 +1,199 @@
+{
+  "linkml_version": "phenotype-proposal-2026-12-04",
+  "alliance_member_release_version": "installed analysis snapshot; see provenance",
+  "phenotype_agm_ingest_set": [
+    {
+      "internal": false,
+      "mod_internal_id": "FB:preview-phenstatement-184626",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "evidence_curie": "FB:FBrf0039012",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "FB:preview-genotype-184626",
+      "phenotype_statement": "visible | dominant | homeotic",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000299"
+        },
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000316"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "FB:FBrf0039012",
+          "source_evidence_identifier": "FB:phenstatement:184626"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "genotype.uniquename",
+          "value_text": "Antp<up>72j</up>"
+        },
+        {
+          "internal": false,
+          "property_name": "genotype.description",
+          "value_text": "FBal0000572"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "FB:preview-phenstatement-185368",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "evidence_curie": "FB:FBrf0108148",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "FB:preview-genotype-185368",
+      "phenotype_statement": "visible | dominant | homeotic",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000299"
+        },
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000316"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "FB:FBrf0108148",
+          "source_evidence_identifier": "FB:phenstatement:185368"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "genotype.uniquename",
+          "value_text": "trx<up>JY25</up>"
+        },
+        {
+          "internal": false,
+          "property_name": "genotype.description",
+          "value_text": "FBal0096648"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "FB:preview-phenstatement-168564",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "evidence_curie": "FB:FBrf0090170",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "FB:preview-genotype-168564",
+      "phenotype_statement": "visible | recessive",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000298"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "FB:FBrf0090170",
+          "source_evidence_identifier": "FB:phenstatement:168564"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "genotype.uniquename",
+          "value_text": "Dhyd\\tb<up>A10238</up>"
+        },
+        {
+          "internal": false,
+          "property_name": "genotype.description",
+          "value_text": "FBal0054341"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "FB:preview-phenstatement-175009",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "evidence_curie": "FB:FBrf0157215",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "FB:preview-genotype-175009",
+      "phenotype_statement": "long lived | dominant",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000299"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "FB:FBrf0157215",
+          "source_evidence_identifier": "FB:phenstatement:175009"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "genotype.uniquename",
+          "value_text": "EcR<up>V559fs</up>"
+        },
+        {
+          "internal": false,
+          "property_name": "genotype.description",
+          "value_text": "FBal0083484"
+        }
+      ]
+    },
+    {
+      "internal": false,
+      "mod_internal_id": "FB:preview-phenstatement-206655",
+      "data_provider_dto": {
+        "internal": false,
+        "source_organization_abbreviation": "FB"
+      },
+      "evidence_curie": "FB:FBrf0068686",
+      "phenotype_relation_name": "has_phenotype",
+      "agm_identifier": "FB:preview-genotype-206655",
+      "phenotype_statement": "nurse cell | maternal effect",
+      "phenotype_qualifier_dtos": [
+        {
+          "internal": false,
+          "qualifier_term_curie": "FBcv:0000161"
+        }
+      ],
+      "phenotype_evidence_dtos": [
+        {
+          "internal": false,
+          "reference_curie": "FB:FBrf0068686",
+          "source_evidence_identifier": "FB:phenstatement:206655"
+        }
+      ],
+      "source_property_dtos": [
+        {
+          "internal": false,
+          "property_name": "genotype.uniquename",
+          "value_text": "psq<up>X1-36</up>"
+        },
+        {
+          "internal": false,
+          "property_name": "genotype.description",
+          "value_text": "FBal0032501"
+        }
+      ]
+    }
+  ]
+}
