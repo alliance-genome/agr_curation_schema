@@ -202,16 +202,6 @@ classes:
       - PANTHER.PATHWAY
       - KEGG.PATHWAY
 
-  ProteinComplex:
-    description: >-
-      A set of proteins that assemble into a stable complex to carry out a
-      biological function.
-    is_a: BiologicalEntitySet
-    slots:
-      - proteins
-    slot_usage:
-      parent_sets:
-        range: ProteinComplex
 
 
   GenePathwayAssociation:

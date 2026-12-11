@@ -187,6 +187,8 @@ deploy-testpypi:
 
 # datasets used test/validate the schema
 SCHEMA_TEST_EXAMPLES := \
+	molecular_complex_test \
+	molecular_complex_coverage_test \
 	nucleic_acid_amplification_outcome_test \
 	nucleic_acid_reagent_test \
 	nucleic_acid_library_sources_test \
@@ -229,6 +231,12 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+	molecular_complex_zero_stoichiometry_invalid \
+	molecular_complex_missing_provider_invalid \
+	molecular_complex_missing_kind_invalid \
+	molecular_complex_unqualified_identifier_invalid \
+	molecular_complex_missing_name_invalid \
+	molecular_complex_missing_occurrence_invalid \
 	nucleic_acid_library_sources_cardinality_invalid \
 	nucleic_acid_library_sources_pairing_invalid \
 	nucleic_acid_amplification_integer_invalid \
