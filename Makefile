@@ -229,6 +229,10 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+	agm_availability_cardinality_invalid \
+	agm_availability_type_invalid \
+	construct_availability_cardinality_invalid \
+	construct_availability_type_invalid \
 	nucleic_acid_library_sources_cardinality_invalid \
 	nucleic_acid_library_sources_pairing_invalid \
 	nucleic_acid_amplification_integer_invalid \

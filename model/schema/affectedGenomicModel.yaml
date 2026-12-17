@@ -4,6 +4,7 @@ title: Alliance Schema Prototype Affected Genomic Model
 
 imports:
   - core
+  - reagent
   - allele
   - linkml:types
 
@@ -43,6 +44,7 @@ classes:
       - agm_full_name
       - agm_symbol
       - subtype
+      - reagent_availability
       - agm_synonyms
       - agm_secondary_ids
       - components
@@ -74,6 +76,7 @@ classes:
       - agm_full_name_dto
       - agm_symbol_dto
       - subtype_name
+      - reagent_availability_name
       - agm_synonym_dtos
       - agm_secondary_id_dtos
       - reference_curies

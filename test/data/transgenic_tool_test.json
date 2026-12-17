@@ -4,6 +4,7 @@
     {
       "created_by_curie": "FB:FBPerson123",
       "updated_by_curie": "FB:FBPerson123",
+      "reagent_availability_name": "unknown",
       "internal": false,
       "obsolete": false,
       "primary_external_id": "FB:FBto0000428",

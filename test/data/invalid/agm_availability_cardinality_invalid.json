@@ -1,0 +1,64 @@
+{
+  "linkml_version": "2.16.0",
+  "agm_ingest_set": [
+    {
+      "primary_external_id": "ZFIN:ZDB-FISH-200601-1",
+      "taxon_curie": "NCBITaxon:7955",
+      "created_by_curie": "ZFIN",
+      "updated_by_curie": "ZFIN",
+      "reagent_availability_name": [
+        "available",
+        "not available"
+      ],
+      "internal": false,
+      "agm_symbol_dto": {
+        "name_type_name": "nomenclature_symbol",
+        "display_text": "CB1370",
+        "format_text": "CB1370",
+        "internal": false
+      },
+      "agm_synonym_dtos": [
+        {
+          "name_type_name": "unspecified",
+          "format_text": "WF.WKy-Mcs7",
+          "display_text": "WF.WKy-Mcs<sup>7</sup>",
+          "synonym_url": "https://synonym_url.com/wky",
+          "synonym_scope_name": "exact",
+          "evidence_curies": [
+            "PMID:01231001"
+          ],
+          "internal": false
+        }
+      ],
+      "agm_secondary_id_dtos": [
+        {
+          "secondary_id": "ZFIN:ZDB-FISH-123456-1",
+          "evidence_curies": [
+            "PMID:00020012"
+          ],
+          "internal": false
+        }
+      ],
+      "reference_curies": [],
+      "subtype_name": "fish",
+      "data_provider_dto": {
+        "source_organization_abbreviation": "ZFIN",
+        "cross_reference_dto": {
+          "referenced_curie": "ZFIN:ZDB-FISH-200601-1",
+          "prefix": "ZFIN",
+          "page_area": "fish",
+          "display_name": "ZFIN:ZDB-FISH-200601-1",
+          "internal": false
+        },
+        "internal": false
+      },
+      "note_dtos": [
+        {
+          "free_text": "note about AGM",
+          "note_type_name": "comment",
+          "internal": false
+        }
+      ]
+    }
+  ]
+}
