@@ -39,7 +39,6 @@ classes:
       - generated_by
       - nucleic_acid_sources
       - reagent_sequences
-      - reagent_availability
     slot_usage:
       taxon:
         required: false
@@ -70,7 +69,6 @@ classes:
       - generated_by_identifiers
       - nucleic_acid_source_dtos
       - reagent_sequence_dtos
-      - reagent_availability_name
     slot_usage:
       taxon_curie:
         required: false
@@ -585,18 +583,6 @@ slots:
     multivalued: true
     inlined: true
     inlined_as_list: true
-
-  reagent_availability:
-    description: 'Source-reported material availability. Proposed CV: Reagent Availability;
-      available, not available and unknown are distinct. Being unavailable does not make a
-      sequence record a material.'
-    range: VocabularyTerm
-
-  reagent_availability_name:
-    description: 'Name of the runtime VocabularyTerm for source-reported material availability.
-      Proposed CV: Reagent Availability; available, not available and unknown are distinct.
-      Being unavailable does not make a sequence record a material.'
-    range: string
 
   single_nucleic_acid_reagent:
     description: The nucleic-acid material or preparation to which a name applies.

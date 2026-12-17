@@ -1,0 +1,76 @@
+{
+  "linkml_version": "2.0.0",
+  "construct_ingest_set": [
+    {
+      "created_by_curie": "WB:WBPerson123",
+      "updated_by_curie": "WB:WBPerson123",
+      "reagent_availability_name": [
+        "available",
+        "not available"
+      ],
+      "internal": false,
+      "obsolete": false,
+      "primary_external_id": "WB:WBConstruct123",
+      "construct_symbol_dto": {
+        "name_type_name": "nomenclature_symbol",
+        "format_text": "const123",
+        "display_text": "const123",
+        "synonym_url": "https://synonym_url.com/const123",
+        "synonym_scope_name": "exact",
+        "evidence_curies": [
+          "PMID:01231002"
+        ],
+        "internal": false
+      },
+      "construct_full_name_dto": {
+        "name_type_name": "full_name",
+        "format_text": "Construct A",
+        "display_text": "Construct A",
+        "synonym_url": "https://synonym_url.com/a83",
+        "synonym_scope_name": "exact",
+        "evidence_curies": [
+          "PMID:01231002"
+        ],
+        "internal": false
+      },
+      "construct_synonym_dtos": [
+        {
+          "name_type_name": "synonym",
+          "format_text": "Construct Alpha",
+          "display_text": "Construct \u03b1",
+          "synonym_url": "https://synonym_url.com/ConstructAlpha",
+          "synonym_scope_name": "exact",
+          "evidence_curies": [
+            "PMID:01231002"
+          ],
+          "internal": false
+        }
+      ],
+      "secondary_identifiers": [
+        "AB:12345",
+        "ZY:4321"
+      ],
+      "reference_curies": [
+        "PMID:101231321"
+      ],
+      "data_provider_dto": {
+        "source_organization_abbreviation": "WB",
+        "cross_reference_dto": {
+          "referenced_curie": "WB:WBConstruct123",
+          "prefix": "WB",
+          "page_area": "construct",
+          "display_name": "WB:WBConstruct123",
+          "internal": false
+        },
+        "internal": false
+      },
+      "note_dtos": [
+        {
+          "free_text": "note about construct",
+          "note_type_name": "comment",
+          "internal": false
+        }
+      ]
+    }
+  ]
+}

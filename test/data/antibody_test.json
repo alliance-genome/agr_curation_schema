@@ -4,6 +4,7 @@
     {
       "created_by_curie": "WB:WBPerson123",
       "updated_by_curie": "WB:WBPerson123",
+      "reagent_availability_name": "not available",
       "internal": false,
       "obsolete": false,
       "primary_external_id": "WB:WBAntibody123",

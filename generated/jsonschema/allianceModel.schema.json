@@ -1798,6 +1798,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "references": {
                     "description": "holds between an object and a list of references",
                     "items": {
@@ -1989,6 +1996,13 @@
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
                     "type": "string"
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "reference_curies": {
                     "description": "External reference curies used for ingest",
@@ -9862,6 +9876,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "references": {
                     "description": "holds between an object and a list of references",
                     "items": {
@@ -10084,6 +10105,13 @@
                 },
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -14125,6 +14153,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "references": {
                     "description": "holds between an object and a list of references",
                     "items": {
@@ -14643,6 +14678,13 @@
                 },
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -17707,6 +17749,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "references": {
                     "description": "holds between an object and a list of references",
                     "items": {
@@ -18178,6 +18227,13 @@
                 },
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -20649,7 +20705,7 @@
                     ]
                 },
                 "reagent_availability": {
-                    "description": "Source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -20983,7 +21039,7 @@
                     ]
                 },
                 "reagent_availability_name": {
-                    "description": "Name of the runtime VocabularyTerm for source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -38603,7 +38659,7 @@
                     ]
                 },
                 "reagent_availability": {
-                    "description": "Source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -38904,7 +38960,7 @@
                     ]
                 },
                 "reagent_availability_name": {
-                    "description": "Name of the runtime VocabularyTerm for source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -39150,7 +39206,7 @@
                     ]
                 },
                 "reagent_availability": {
-                    "description": "Source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -39492,7 +39548,7 @@
                     ]
                 },
                 "reagent_availability_name": {
-                    "description": "Name of the runtime VocabularyTerm for source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -41082,7 +41138,7 @@
                     ]
                 },
                 "reagent_availability": {
-                    "description": "Source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -41356,7 +41412,7 @@
                     ]
                 },
                 "reagent_availability_name": {
-                    "description": "Name of the runtime VocabularyTerm for source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -42395,7 +42451,7 @@
                     ]
                 },
                 "reagent_availability": {
-                    "description": "Source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -42714,7 +42770,7 @@
                     ]
                 },
                 "reagent_availability_name": {
-                    "description": "Name of the runtime VocabularyTerm for source-reported material availability. Proposed CV: Reagent Availability; available, not available and unknown are distinct. Being unavailable does not make a sequence record a material.",
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -46293,6 +46349,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "related_notes": {
                     "description": "Valid note types are available for viewing in the A-Team curation tool (curation.alliancegenome.org) Controlled Vocabulary Terms Table (in the Note Type vocabulary).  The subset of terms applicable for a particular entity type are listed in the Vocabulary Term Sets table (e.g. Allele Note Type). New terms can be added as needed.",
                     "items": {
@@ -46417,6 +46480,13 @@
                 },
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
@@ -52169,6 +52239,13 @@
                         "null"
                     ]
                 },
+                "reagent_availability": {
+                    "description": "Source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "references": {
                     "description": "holds between an object and a list of references",
                     "items": {
@@ -52445,6 +52522,13 @@
                 },
                 "primary_external_id": {
                     "description": "The primary external (non-Alliance) database identifier/curie for the object. Note that this may be an external (non-Alliance member) identifier for an object, like a UniProt ID for a protein, and may act as the MOD's/Alliance member's primary key for the entity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reagent_availability_name": {
+                    "description": "Name of the runtime VocabularyTerm for source-reported availability of a reagent or affected genomic model. Uses the Reagent Availability vocabulary; available, not available and unknown are distinct.",
                     "type": [
                         "string",
                         "null"
