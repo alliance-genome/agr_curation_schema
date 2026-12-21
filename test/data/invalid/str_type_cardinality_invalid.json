@@ -1,0 +1,19 @@
+{
+  "linkml_version": "2.21.0",
+  "str_ingest_set": [
+    {
+      "primary_external_id": "FB:FBsf0000000001",
+      "name": "DRSC00003",
+      "str_type_curie": [
+        "SO:0000337",
+        "SO:0001998"
+      ],
+      "taxon_curie": "NCBITaxon:7227",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "FB",
+        "internal": false
+      }
+    }
+  ]
+}

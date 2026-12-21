@@ -1,0 +1,60 @@
+{
+  "linkml_version": "2.21.0",
+  "str_ingest_set": [
+    {
+      "primary_external_id": "FB:FBsf0000000001",
+      "name": "DRSC00003",
+      "str_type_curie": "SO:0000337",
+      "taxon_curie": "NCBITaxon:7227",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "FB",
+        "internal": false
+      }
+    },
+    {
+      "primary_external_id": "FB:FBsf0000587043",
+      "name": "sgRNA-GS00002.1",
+      "str_type_curie": "SO:0001998",
+      "taxon_curie": "NCBITaxon:7227",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "FB",
+        "internal": false
+      }
+    },
+    {
+      "primary_external_id": "ZFIN:ZDB-CRISPR-190628-10",
+      "name": "CRISPR10-adgra2",
+      "str_type_curie": "SO:0001429",
+      "taxon_curie": "NCBITaxon:7955",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "ZFIN",
+        "internal": false
+      }
+    },
+    {
+      "primary_external_id": "ZFIN:ZDB-MRPHLNO-240916-4",
+      "name": "MO10-aldh1a2",
+      "str_type_curie": "SO:0000034",
+      "taxon_curie": "NCBITaxon:7955",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "ZFIN",
+        "internal": false
+      }
+    },
+    {
+      "primary_external_id": "ZFIN:ZDB-TALEN-241106-10",
+      "name": "TALEN10-fus",
+      "str_type_curie": "SO:0000059",
+      "taxon_curie": "NCBITaxon:7955",
+      "internal": false,
+      "data_provider_dto": {
+        "source_organization_abbreviation": "ZFIN",
+        "internal": false
+      }
+    }
+  ]
+}
