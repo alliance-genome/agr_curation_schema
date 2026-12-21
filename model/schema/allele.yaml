@@ -170,6 +170,7 @@ classes:
     is_a: GenomicEntity
     slots:
       - name
+      - str_type
       - references
       - synonyms
       - secondary_identifiers
@@ -182,6 +183,7 @@ classes:
     is_a: GenomicEntityDTO
     slots:
       - name
+      - str_type_curie
       - reference_curies
       - synonyms
       - secondary_identifiers
@@ -1135,6 +1137,24 @@ slots:
     description: >-
       The primary image for an allele that is used to represent the allele on a page.
     range: boolean
+
+  str_type:
+    description: >-
+      Sequence Ontology classification of the sequence-targeting reagent or
+      sequence feature represented by this record.
+    domain: SequenceTargetingReagent
+    range: SOTerm
+    required: false
+    multivalued: false
+
+  str_type_curie:
+    description: >-
+      Curie of the SOTerm classifying the sequence-targeting reagent or sequence
+      feature represented by this record.
+    domain: SequenceTargetingReagentDTO
+    range: string
+    required: false
+    multivalued: false
 
   str_gene_association_object:
     range: Gene

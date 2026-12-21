@@ -4,6 +4,7 @@
     {
       "primary_external_id": "ZFIN:ZDB-TALEN-200601-1",
       "name": "TALEN2-eftud2",
+      "str_type_curie": "SO:0000059",
       "synonyms" : [ "CXCR7mo1", "MO1-cxcr7b" ],
       "secondary_identifiers" : [ "ZFIN:ZDB-MRKRSEQ-071105-1" ],
       "taxon_curie": "NCBITaxon:7955",

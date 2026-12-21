@@ -221,6 +221,7 @@ SCHEMA_TEST_EXAMPLES := \
 	sgd_disease_test \
 	str_association_ingest_test \
 	str_test \
+	str_type_test \
 	transcript_test \
 	transgenic_tool_test \
 	variant_allele_association_test \
@@ -229,6 +230,9 @@ SCHEMA_TEST_EXAMPLES := \
 	wb_disease_test \
 
 SCHEMA_TEST_EXAMPLES_INVALID := \
+	str_type_type_invalid \
+	str_type_cardinality_invalid \
+	str_type_object_invalid \
 	agm_availability_cardinality_invalid \
 	agm_availability_type_invalid \
 	construct_availability_cardinality_invalid \
