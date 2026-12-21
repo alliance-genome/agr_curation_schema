@@ -47880,6 +47880,13 @@
                         "null"
                     ]
                 },
+                "str_type": {
+                    "description": "Sequence Ontology classification of the sequence-targeting reagent or sequence feature represented by this record.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "synonyms": {
                     "description": "A generic free-text field for objects that only have string representation of one or more synonyms and do not require meta data or attribution; if meta data or attribution are required to be captured for individual synonyms, consider the NameSlotAnnotation class",
                     "items": {
@@ -48021,6 +48028,13 @@
                     },
                     "type": [
                         "array",
+                        "null"
+                    ]
+                },
+                "str_type_curie": {
+                    "description": "Curie of the SOTerm classifying the sequence-targeting reagent or sequence feature represented by this record.",
+                    "type": [
+                        "string",
                         "null"
                     ]
                 },
